@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 570" width="940" height="570" role="img" aria-labelledby="t d">
+<title id="t">What did the forest find important?</title><desc id="d">Feature importances of the tuned random forest from the slide.</desc>
+<defs></defs>
+<rect width="940" height="570" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">What did the forest find important?</text>
+<text xml:space="preserve" x="240" y="75" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">median income</text>
+<rect x="254" y="61" width="475.8" height="19" rx="3" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="737.8" y="76" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">36.6%</text>
+<text xml:space="preserve" x="240" y="102" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">INLAND</text>
+<rect x="254" y="88" width="214.5" height="19" rx="3" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="476.5" y="103" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">16.5%</text>
+<text xml:space="preserve" x="240" y="129" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">people per household</text>
+<rect x="254" y="115" width="141.7" height="19" rx="3" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="403.7" y="130" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">10.9%</text>
+<text xml:space="preserve" x="240" y="156" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">longitude</text>
+<rect x="254" y="142" width="94.9" height="19" rx="3" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="356.9" y="157" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">7.3%</text>
+<text xml:space="preserve" x="240" y="183" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">latitude</text>
+<rect x="254" y="169" width="81.9" height="19" rx="3" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="343.9" y="184" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">6.3%</text>
+<text xml:space="preserve" x="240" y="210" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">rooms per household</text>
+<rect x="254" y="196" width="72.8" height="19" rx="3" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="334.8" y="211" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">5.6%</text>
+<text xml:space="preserve" x="240" y="237" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">bedrooms per room</text>
+<rect x="254" y="223" width="68.9" height="19" rx="3" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="330.9" y="238" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">5.3%</text>
+<text xml:space="preserve" x="240" y="264" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">median age of houses</text>
+<rect x="254" y="250" width="53.3" height="19" rx="3" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="315.3" y="265" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">4.1%</text>
+<text xml:space="preserve" x="240" y="291" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">population</text>
+<rect x="254" y="277" width="19.5" height="19" rx="3" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="281.5" y="292" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1.5%</text>
+<text xml:space="preserve" x="240" y="318" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">total rooms</text>
+<rect x="254" y="304" width="19.5" height="19" rx="3" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="281.5" y="319" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1.5%</text>
+<text xml:space="preserve" x="240" y="345" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">households</text>
+<rect x="254" y="331" width="18.2" height="19" rx="3" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="280.2" y="346" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1.4%</text>
+<text xml:space="preserve" x="240" y="372" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">total bedrooms</text>
+<rect x="254" y="358" width="18.2" height="19" rx="3" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="280.2" y="373" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1.4%</text>
+<text xml:space="preserve" x="240" y="399" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">&lt;1H OCEAN</text>
+<rect x="254" y="385" width="13" height="19" rx="3" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="275" y="400" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1.0%</text>
+<text xml:space="preserve" x="240" y="426" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">NEAR OCEAN</text>
+<rect x="254" y="412" width="3.9" height="19" rx="3" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="265.9" y="427" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.3%</text>
+<text xml:space="preserve" x="240" y="453" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">NEAR BAY</text>
+<rect x="254" y="439" width="2.6" height="19" rx="3" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="264.6" y="454" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.2%</text>
+<text xml:space="preserve" x="240" y="480" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">ISLAND</text>
+<rect x="254" y="466" width="1.5" height="19" rx="3" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="262.13" y="481" font-size="13.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.0%</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><rect x="80" y="56" width="730" height="28" rx="6" fill="none" stroke="#F5C542" stroke-width="3" opacity="1" ></rect></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><rect x="80" y="83" width="500" height="28" rx="6" fill="none" stroke="#F5C542" stroke-width="3" opacity="1" ></rect><text xml:space="preserve" x="560" y="300" font-size="15.5" fill="#f6a54c" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">orange: categories of</text><text xml:space="preserve" x="560" y="322" font-size="15.5" fill="#f6a54c" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">ocean proximity</text><text xml:space="preserve" x="560" y="352" font-size="15.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">&quot;inland or not&quot; is enough</text></g>
+<rect x="20" y="504" width="900" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="470" y="532" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The importances add up to 100%</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="470" y="532" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Median income again, as in the correlations</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="470" y="532" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Of the five location categories only INLAND matters</text></g>
+</svg>

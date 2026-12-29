@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-labelledby="t d">
+<title id="t">Learning = searching for the best line</title><desc id="d">Three candidate lines through two groups of points with their number of mistakes and the distance to the nearest point.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="900" height="470" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Learning = searching for the best line</text>
+<line x1="60" y1="370" x2="396" y2="370" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="60" y1="370" x2="60" y2="73.2" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<text xml:space="preserve" x="404" y="375" font-size="15" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">x₁</text>
+<text xml:space="preserve" x="50" y="69.2" font-size="15" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">x₂</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0;0" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><line x1="71.2" y1="90.0" x2="384.8" y2="286.0" stroke="#7fd073" stroke-width="4" stroke-dasharray=""/></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;1" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><line x1="83.5" y1="370.0" x2="257.1" y2="90.0" stroke="#7aa5f5" stroke-width="4" stroke-dasharray=""/></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;1" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><line x1="60.0" y1="336.4" x2="368.0" y2="90.0" stroke="#f27a74" stroke-width="4" stroke-dasharray=""/></g>
+<circle cx="116.0" cy="146.0" r="8" fill="#7d55c7" />
+<circle cx="138.4" cy="185.2" r="8" fill="#7d55c7" />
+<circle cx="172.0" cy="151.6" r="8" fill="#7d55c7" />
+<circle cx="121.6" cy="207.6" r="8" fill="#7d55c7" />
+<circle cx="183.2" cy="190.8" r="8" fill="#7d55c7" />
+<circle cx="155.2" cy="118.0" r="8" fill="#7d55c7" />
+<circle cx="104.8" cy="168.4" r="8" fill="#7d55c7" />
+<circle cx="239.2" cy="302.8" r="8" fill="#fff" stroke="#a3aec8" stroke-width="2"/>
+<circle cx="284.0" cy="258.0" r="8" fill="#fff" stroke="#a3aec8" stroke-width="2"/>
+<circle cx="317.6" cy="297.2" r="8" fill="#fff" stroke="#a3aec8" stroke-width="2"/>
+<circle cx="267.2" cy="336.4" r="8" fill="#fff" stroke="#a3aec8" stroke-width="2"/>
+<circle cx="340.0" cy="241.2" r="8" fill="#fff" stroke="#a3aec8" stroke-width="2"/>
+<circle cx="306.4" cy="330.8" r="8" fill="#fff" stroke="#a3aec8" stroke-width="2"/>
+<circle cx="250.4" cy="263.6" r="8" fill="#fff" stroke="#a3aec8" stroke-width="2"/>
+<circle cx="500.0" cy="92.0" r="8" fill="#7d55c7" />
+<text xml:space="preserve" x="516" y="97" font-size="14" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">knows ML</text>
+<circle cx="620.0" cy="92.0" r="8" fill="#fff" />
+<text xml:space="preserve" x="636" y="97" font-size="14" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">does not</text>
+<text xml:space="preserve" x="500" y="140" font-size="13" fill="#a3aec8" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">candidate</text>
+<text xml:space="preserve" x="630" y="140" font-size="13" fill="#a3aec8" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">mistakes</text>
+<text xml:space="preserve" x="735" y="140" font-size="13" fill="#a3aec8" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">nearest point</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;1;1" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><rect x="492" y="150" width="370" height="38" rx="6" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect><text xml:space="preserve" x="510" y="174" font-size="15" fill="#7fd073" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">green line</text><text xml:space="preserve" x="660" y="174" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">8</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><text xml:space="preserve" x="780" y="174" font-size="16" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.02</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;1" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><rect x="492" y="196" width="370" height="38" rx="6" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect><text xml:space="preserve" x="510" y="220" font-size="15" fill="#7aa5f5" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">blue line</text><text xml:space="preserve" x="660" y="220" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><text xml:space="preserve" x="780" y="220" font-size="16" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.17</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;1" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><rect x="492" y="242" width="370" height="38" rx="6" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect><text xml:space="preserve" x="510" y="266" font-size="15" fill="#f27a74" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">red line</text><text xml:space="preserve" x="660" y="266" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><text xml:space="preserve" x="780" y="266" font-size="16" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.66</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><rect x="490" y="240" width="374" height="42" rx="8" fill="none" stroke="#f27a74" stroke-width="3" opacity="1" ></rect></g>
+<text xml:space="preserve" x="500" y="322" font-size="16" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">score = w₁x₁ + w₂x₂ + w₀</text>
+<rect x="20" y="404" width="860" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0;0" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="432" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Each person is a point. We look for a line that separates the two groups</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0;0" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="432" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Green line: 8 points on the wrong side. A large loss</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="432" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Blue line: no mistakes, but it passes very close to a point</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;0" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="432" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Red line: no mistakes either. Counting mistakes cannot tell them apart</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="432" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">A better loss also uses the distance: red wins. The optimizer does this search</text></g>
+</svg>

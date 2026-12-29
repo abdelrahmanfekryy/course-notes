@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-labelledby="t d">
+<title id="t">The normal equation in one step (data of the course notebook)</title><desc id="d">100 points generated from y = 4 + 3x plus noise and the line found by the normal equation.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="900" height="430" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The normal equation in one step (data of the course notebook)</text>
+<line x1="60" y1="335" x2="504" y2="335" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="60" y1="335" x2="60" y2="66" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<text xml:space="preserve" x="508" y="340" font-size="14" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">x</text>
+<text xml:space="preserve" x="56" y="60" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">y</text>
+<circle cx="221.1" cy="227.3" r="4" fill="#3b6fd4" />
+<circle cx="468.8" cy="175.1" r="4" fill="#3b6fd4" />
+<circle cx="374.8" cy="190.8" r="4" fill="#3b6fd4" />
+<circle cx="317.4" cy="239.7" r="4" fill="#3b6fd4" />
+<circle cx="127.1" cy="254.8" r="4" fill="#3b6fd4" />
+<circle cx="127.1" cy="245.0" r="4" fill="#3b6fd4" />
+<circle cx="85.0" cy="236.0" r="4" fill="#3b6fd4" />
+<circle cx="432.5" cy="187.5" r="4" fill="#3b6fd4" />
+<circle cx="318.5" cy="219.4" r="4" fill="#3b6fd4" />
+<circle cx="364.5" cy="203.3" r="4" fill="#3b6fd4" />
+<circle cx="68.9" cy="249.3" r="4" fill="#3b6fd4" />
+<circle cx="477.1" cy="162.5" r="4" fill="#3b6fd4" />
+<circle cx="418.0" cy="191.1" r="4" fill="#3b6fd4" />
+<circle cx="151.3" cy="236.6" r="4" fill="#3b6fd4" />
+<circle cx="138.2" cy="246.8" r="4" fill="#3b6fd4" />
+<circle cx="138.9" cy="231.8" r="4" fill="#3b6fd4" />
+<circle cx="190.8" cy="247.9" r="4" fill="#3b6fd4" />
+<circle cx="285.6" cy="219.0" r="4" fill="#3b6fd4" />
+<circle cx="245.7" cy="229.6" r="4" fill="#3b6fd4" />
+<circle cx="185.2" cy="262.2" r="4" fill="#3b6fd4" />
+<circle cx="323.1" cy="199.6" r="4" fill="#3b6fd4" />
+<circle cx="120.0" cy="248.3" r="4" fill="#3b6fd4" />
+<circle cx="185.6" cy="237.1" r="4" fill="#3b6fd4" />
+<circle cx="217.5" cy="233.6" r="4" fill="#3b6fd4" />
+<circle cx="256.1" cy="244.5" r="4" fill="#3b6fd4" />
+<circle cx="397.6" cy="194.1" r="4" fill="#3b6fd4" />
+<circle cx="145.9" cy="252.5" r="4" fill="#3b6fd4" />
+<circle cx="281.1" cy="228.2" r="4" fill="#3b6fd4" />
+<circle cx="314.7" cy="209.3" r="4" fill="#3b6fd4" />
+<circle cx="80.0" cy="255.4" r="4" fill="#3b6fd4" />
+<circle cx="321.2" cy="173.0" r="4" fill="#3b6fd4" />
+<circle cx="133.3" cy="246.6" r="4" fill="#3b6fd4" />
+<circle cx="88.0" cy="256.0" r="4" fill="#3b6fd4" />
+<circle cx="468.0" cy="171.5" r="4" fill="#3b6fd4" />
+<circle cx="475.2" cy="201.1" r="4" fill="#3b6fd4" />
+<circle cx="407.6" cy="185.0" r="4" fill="#3b6fd4" />
+<circle cx="191.0" cy="234.9" r="4" fill="#3b6fd4" />
+<circle cx="102.0" cy="215.2" r="4" fill="#3b6fd4" />
+<circle cx="354.2" cy="200.5" r="4" fill="#3b6fd4" />
+<circle cx="249.3" cy="217.0" r="4" fill="#3b6fd4" />
+<circle cx="112.5" cy="255.1" r="4" fill="#3b6fd4" />
+<circle cx="272.9" cy="236.4" r="4" fill="#3b6fd4" />
+<circle cx="74.8" cy="244.1" r="4" fill="#3b6fd4" />
+<circle cx="451.0" cy="161.5" r="4" fill="#3b6fd4" />
+<circle cx="171.3" cy="227.2" r="4" fill="#3b6fd4" />
+<circle cx="344.9" cy="214.9" r="4" fill="#3b6fd4" />
+<circle cx="194.0" cy="211.4" r="4" fill="#3b6fd4" />
+<circle cx="283.6" cy="237.8" r="4" fill="#3b6fd4" />
+<circle cx="295.1" cy="201.3" r="4" fill="#3b6fd4" />
+<circle cx="139.5" cy="210.9" r="4" fill="#3b6fd4" />
+<circle cx="476.9" cy="184.9" r="4" fill="#3b6fd4" />
+<circle cx="393.3" cy="197.6" r="4" fill="#3b6fd4" />
+<circle cx="464.0" cy="169.5" r="4" fill="#3b6fd4" />
+<circle cx="444.8" cy="184.3" r="4" fill="#3b6fd4" />
+<circle cx="317.1" cy="232.4" r="4" fill="#3b6fd4" />
+<circle cx="456.4" cy="171.8" r="4" fill="#3b6fd4" />
+<circle cx="98.1" cy="276.0" r="4" fill="#3b6fd4" />
+<circle cx="144.3" cy="239.0" r="4" fill="#3b6fd4" />
+<circle cx="79.4" cy="278.0" r="4" fill="#3b6fd4" />
+<circle cx="199.9" cy="207.5" r="4" fill="#3b6fd4" />
+<circle cx="227.1" cy="240.7" r="4" fill="#3b6fd4" />
+<circle cx="176.7" cy="244.8" r="4" fill="#3b6fd4" />
+<circle cx="416.4" cy="168.6" r="4" fill="#3b6fd4" />
+<circle cx="213.4" cy="251.5" r="4" fill="#3b6fd4" />
+<circle cx="180.8" cy="234.5" r="4" fill="#3b6fd4" />
+<circle cx="293.4" cy="189.4" r="4" fill="#3b6fd4" />
+<circle cx="120.6" cy="280.0" r="4" fill="#3b6fd4" />
+<circle cx="404.9" cy="182.0" r="4" fill="#3b6fd4" />
+<circle cx="92.1" cy="255.0" r="4" fill="#3b6fd4" />
+<circle cx="484.4" cy="153.0" r="4" fill="#3b6fd4" />
+<circle cx="392.1" cy="209.3" r="4" fill="#3b6fd4" />
+<circle cx="145.4" cy="269.2" r="4" fill="#3b6fd4" />
+<circle cx="62.4" cy="257.6" r="4" fill="#3b6fd4" />
+<circle cx="410.6" cy="178.8" r="4" fill="#3b6fd4" />
+<circle cx="363.9" cy="190.6" r="4" fill="#3b6fd4" />
+<circle cx="373.5" cy="186.8" r="4" fill="#3b6fd4" />
+<circle cx="391.6" cy="199.9" r="4" fill="#3b6fd4" />
+<circle cx="91.8" cy="255.5" r="4" fill="#3b6fd4" />
+<circle cx="214.1" cy="225.5" r="4" fill="#3b6fd4" />
+<circle cx="109.8" cy="267.3" r="4" fill="#3b6fd4" />
+<circle cx="431.1" cy="147.2" r="4" fill="#3b6fd4" />
+<circle cx="328.0" cy="195.4" r="4" fill="#3b6fd4" />
+<circle cx="202.3" cy="253.5" r="4" fill="#3b6fd4" />
+<circle cx="87.3" cy="249.4" r="4" fill="#3b6fd4" />
+<circle cx="193.7" cy="251.8" r="4" fill="#3b6fd4" />
+<circle cx="199.8" cy="220.5" r="4" fill="#3b6fd4" />
+<circle cx="373.7" cy="172.9" r="4" fill="#3b6fd4" />
+<circle cx="334.1" cy="215.9" r="4" fill="#3b6fd4" />
+<circle cx="441.5" cy="160.1" r="4" fill="#3b6fd4" />
+<circle cx="263.1" cy="211.8" r="4" fill="#3b6fd4" />
+<circle cx="111.4" cy="240.8" r="4" fill="#3b6fd4" />
+<circle cx="366.7" cy="162.0" r="4" fill="#3b6fd4" />
+<circle cx="387.1" cy="193.6" r="4" fill="#3b6fd4" />
+<circle cx="301.3" cy="222.6" r="4" fill="#3b6fd4" />
+<circle cx="391.5" cy="203.5" r="4" fill="#3b6fd4" />
+<circle cx="272.3" cy="230.5" r="4" fill="#3b6fd4" />
+<circle cx="284.8" cy="215.0" r="4" fill="#3b6fd4" />
+<circle cx="243.8" cy="217.6" r="4" fill="#3b6fd4" />
+<circle cx="70.9" cy="259.7" r="4" fill="#3b6fd4" />
+<circle cx="106.4" cy="241.9" r="4" fill="#3b6fd4" />
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><polyline points="60.0,263.3 67.2,261.8 74.3,260.2 81.5,258.6 88.7,257.1 95.8,255.5 103.0,253.9 110.2,252.4 117.3,250.8 124.5,249.2 131.7,247.6 138.8,246.1 146.0,244.5 153.2,242.9 160.3,241.4 167.5,239.8 174.7,238.2 181.8,236.7 189.0,235.1 196.2,233.5 203.3,231.9 210.5,230.4 217.7,228.8 224.8,227.2 232.0,225.7 239.2,224.1 246.3,222.5 253.5,221.0 260.7,219.4 267.8,217.8 275.0,216.3 282.2,214.7 289.3,213.1 296.5,211.5 303.7,210.0 310.8,208.4 318.0,206.8 325.2,205.3 332.3,203.7 339.5,202.1 346.7,200.6 353.8,199.0 361.0,197.4 368.2,195.8 375.3,194.3 382.5,192.7 389.7,191.1 396.8,189.6 404.0,188.0 411.2,186.4 418.3,184.9 425.5,183.3 432.7,181.7 439.8,180.1 447.0,178.6 454.2,177.0 461.3,175.4 468.5,173.9 475.7,172.3 482.8,170.7 490.0,169.2" fill="none" stroke="#f27a74" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray=""></polyline></g>
+<text xml:space="preserve" x="560" y="96" font-size="24" fill="#b596f2" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">θ = (XᵀX)⁻¹ Xᵀ y</text>
+<text xml:space="preserve" x="560" y="124" font-size="14" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">X and y in, all weights out</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="560" y="176" font-size="19" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">θ₀ = 4.215</text><text xml:space="preserve" x="560" y="204" font-size="19" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">θ₁ = 2.770</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="560" y="252" font-size="14" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">true values used to make the data:</text><text xml:space="preserve" x="560" y="278" font-size="18" fill="#35d0b4" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">θ₀ = 4,  θ₁ = 3</text></g>
+<rect x="20" y="366" width="860" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="394" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">100 noisy points</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="394" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">No trials, no iterations: the line with the smallest MSE</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="394" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Not exactly 4 and 3, because of the noise in the points</text></g>
+</svg>

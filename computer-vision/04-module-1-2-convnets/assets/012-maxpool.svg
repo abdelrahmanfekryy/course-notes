@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 390" width="860" height="390" role="img" aria-labelledby="t d">
+<title id="t">Max pooling 2×2: keep one value out of every four</title><desc id="d">Each 2x2 window outputs its maximum, halving height and width.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="860" height="390" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Max pooling 2×2: keep one value out of every four</text>
+<rect x="60" y="86" width="52" height="52" rx="0" fill="#543b1c" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="86" y="118.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">1</text>
+<rect x="112" y="86" width="52" height="52" rx="0" fill="#543b1c" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="138" y="118.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">3</text>
+<rect x="164" y="86" width="52" height="52" rx="0" fill="#1e5247" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="190" y="118.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">2</text>
+<rect x="216" y="86" width="52" height="52" rx="0" fill="#1e5247" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="242" y="118.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">1</text>
+<rect x="60" y="138" width="52" height="52" rx="0" fill="#543b1c" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="86" y="170.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">4</text>
+<rect x="112" y="138" width="52" height="52" rx="0" fill="#543b1c" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="138" y="170.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">6</text>
+<rect x="164" y="138" width="52" height="52" rx="0" fill="#1e5247" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="190" y="170.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">5</text>
+<rect x="216" y="138" width="52" height="52" rx="0" fill="#1e5247" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="242" y="170.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">2</text>
+<rect x="60" y="190" width="52" height="52" rx="0" fill="#2d1a4e" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="86" y="222.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">7</text>
+<rect x="112" y="190" width="52" height="52" rx="0" fill="#2d1a4e" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="138" y="222.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">2</text>
+<rect x="164" y="190" width="52" height="52" rx="0" fill="#1a2d4f" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="190" y="222.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">1</text>
+<rect x="216" y="190" width="52" height="52" rx="0" fill="#1a2d4f" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="242" y="222.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">0</text>
+<rect x="60" y="242" width="52" height="52" rx="0" fill="#2d1a4e" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="86" y="274.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">3</text>
+<rect x="112" y="242" width="52" height="52" rx="0" fill="#2d1a4e" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="138" y="274.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">1</text>
+<rect x="164" y="242" width="52" height="52" rx="0" fill="#1a2d4f" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="190" y="274.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">4</text>
+<rect x="216" y="242" width="52" height="52" rx="0" fill="#1a2d4f" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="242" y="274.12" font-size="17" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">8</text>
+<line x1="290" y1="190" x2="380" y2="190" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<text xml:space="preserve" x="335" y="176" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">max</text>
+<rect x="410" y="138" width="52" height="52" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="462" y="138" width="52" height="52" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="410" y="190" width="52" height="52" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="462" y="190" width="52" height="52" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<g opacity="1"><rect x="410" y="138" width="52" height="52" rx="0" fill="#543b1c" stroke="#3d4963" stroke-width="1" opacity="1" ></rect><text xml:space="preserve" x="436" y="171" font-size="19" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">6</text></g>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0;0" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><rect x="60" y="86" width="104" height="104" rx="3" fill="none" stroke="#f6a54c" stroke-width="4" opacity="1" ></rect></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;1;1" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><rect x="462" y="138" width="52" height="52" rx="0" fill="#1e5247" stroke="#3d4963" stroke-width="1" opacity="1" ></rect><text xml:space="preserve" x="488" y="171" font-size="19" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">5</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0;0" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><rect x="164" y="86" width="104" height="104" rx="3" fill="none" stroke="#f6a54c" stroke-width="4" opacity="1" ></rect></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;1" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><rect x="410" y="190" width="52" height="52" rx="0" fill="#2d1a4e" stroke="#3d4963" stroke-width="1" opacity="1" ></rect><text xml:space="preserve" x="436" y="223" font-size="19" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">7</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><rect x="60" y="190" width="104" height="104" rx="3" fill="none" stroke="#f6a54c" stroke-width="4" opacity="1" ></rect></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;1" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><rect x="462" y="190" width="52" height="52" rx="0" fill="#1a2d4f" stroke="#3d4963" stroke-width="1" opacity="1" ></rect><text xml:space="preserve" x="488" y="223" font-size="19" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">8</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;0" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><rect x="164" y="190" width="104" height="104" rx="3" fill="none" stroke="#f6a54c" stroke-width="4" opacity="1" ></rect></g>
+<text xml:space="preserve" x="580" y="140" font-size="18" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">26×26 → 13×13</text>
+<text xml:space="preserve" x="580" y="168" font-size="14" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">each side is divided by 2</text>
+<text xml:space="preserve" x="580" y="200" font-size="15" fill="#35d0b4" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0 learnable parameters</text>
+<text xml:space="preserve" x="580" y="226" font-size="14" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">channels are pooled separately</text>
+<rect x="20" y="322" width="820" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0;0" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="350" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">max(1, 3, 4, 6) = 6</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0;0" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="350" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">max(2, 1, 5, 2) = 5</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="350" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">max(7, 2, 3, 1) = 7</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;0" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="350" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">max(1, 0, 4, 8) = 8</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="350" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Neighbouring pixels are usually alike, so little is lost: it acts like zooming out</text></g>
+</svg>

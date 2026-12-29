@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-labelledby="t d">
+<title id="t">Labels for free: the next value in a sequence</title><desc id="d">A sliding window over a price series gives X and y without annotation.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="900" height="430" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Labels for free: the next value in a sequence</text>
+<line x1="60" y1="320" x2="834" y2="320" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="60" y1="320" x2="60" y2="86" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<text xml:space="preserve" x="838" y="325" font-size="14" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">day</text>
+<text xml:space="preserve" x="56" y="80" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">price</text>
+<polyline points="70.6,156.5 91.7,135.3 112.8,127.1 133.9,193.6 155.0,199.6 176.1,208.5 197.2,207.1 218.3,226.4 239.4,223.5 260.6,237.2 281.7,282.7 302.8,244.4 323.9,206.2 345.0,136.4 366.1,129.9 387.2,140.8 408.3,157.0 429.4,211.4 450.6,169.4 471.7,206.8 492.8,247.4 513.9,250.7 535.0,189.4 556.1,175.8 577.2,210.3 598.3,232.9 619.4,204.5 640.6,206.0 661.7,230.8 682.8,235.0 703.9,202.0 725.0,122.0 746.1,164.9 767.2,184.2 788.3,210.3 809.4,298.0" fill="none" stroke="#7aa5f5" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" ></polyline>
+<circle cx="70.6" cy="156.5" r="4" fill="#3b6fd4" />
+<circle cx="91.7" cy="135.3" r="4" fill="#3b6fd4" />
+<circle cx="112.8" cy="127.1" r="4" fill="#3b6fd4" />
+<circle cx="133.9" cy="193.6" r="4" fill="#3b6fd4" />
+<circle cx="155.0" cy="199.6" r="4" fill="#3b6fd4" />
+<circle cx="176.1" cy="208.5" r="4" fill="#3b6fd4" />
+<circle cx="197.2" cy="207.1" r="4" fill="#3b6fd4" />
+<circle cx="218.3" cy="226.4" r="4" fill="#3b6fd4" />
+<circle cx="239.4" cy="223.5" r="4" fill="#3b6fd4" />
+<circle cx="260.6" cy="237.2" r="4" fill="#3b6fd4" />
+<circle cx="281.7" cy="282.7" r="4" fill="#3b6fd4" />
+<circle cx="302.8" cy="244.4" r="4" fill="#3b6fd4" />
+<circle cx="323.9" cy="206.2" r="4" fill="#3b6fd4" />
+<circle cx="345.0" cy="136.4" r="4" fill="#3b6fd4" />
+<circle cx="366.1" cy="129.9" r="4" fill="#3b6fd4" />
+<circle cx="387.2" cy="140.8" r="4" fill="#3b6fd4" />
+<circle cx="408.3" cy="157.0" r="4" fill="#3b6fd4" />
+<circle cx="429.4" cy="211.4" r="4" fill="#3b6fd4" />
+<circle cx="450.6" cy="169.4" r="4" fill="#3b6fd4" />
+<circle cx="471.7" cy="206.8" r="4" fill="#3b6fd4" />
+<circle cx="492.8" cy="247.4" r="4" fill="#3b6fd4" />
+<circle cx="513.9" cy="250.7" r="4" fill="#3b6fd4" />
+<circle cx="535.0" cy="189.4" r="4" fill="#3b6fd4" />
+<circle cx="556.1" cy="175.8" r="4" fill="#3b6fd4" />
+<circle cx="577.2" cy="210.3" r="4" fill="#3b6fd4" />
+<circle cx="598.3" cy="232.9" r="4" fill="#3b6fd4" />
+<circle cx="619.4" cy="204.5" r="4" fill="#3b6fd4" />
+<circle cx="640.6" cy="206.0" r="4" fill="#3b6fd4" />
+<circle cx="661.7" cy="230.8" r="4" fill="#3b6fd4" />
+<circle cx="682.8" cy="235.0" r="4" fill="#3b6fd4" />
+<circle cx="703.9" cy="202.0" r="4" fill="#3b6fd4" />
+<circle cx="725.0" cy="122.0" r="4" fill="#3b6fd4" />
+<circle cx="746.1" cy="164.9" r="4" fill="#3b6fd4" />
+<circle cx="767.2" cy="184.2" r="4" fill="#3b6fd4" />
+<circle cx="788.3" cy="210.3" r="4" fill="#3b6fd4" />
+<circle cx="809.4" cy="298.0" r="4" fill="#3b6fd4" />
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><rect x="60" y="90" width="612.222" height="230" rx="4" fill="#12a58c" stroke="#35d0b4" stroke-width="2" opacity="0.18" ></rect><text xml:space="preserve" x="366.111" y="112" font-size="16" fill="#35d0b4" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">X = 29 days</text><rect x="672.222" y="90" width="21.1111" height="230" rx="4" fill="#e8871e" stroke="#f6a54c" stroke-width="2" opacity="0.35" ></rect><circle cx="682.8" cy="235.0" r="8" fill="#e8871e" /><text xml:space="preserve" x="682.778" y="82" font-size="18" fill="#f6a54c" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">y</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><rect x="102.222" y="90" width="612.222" height="230" rx="4" fill="#12a58c" stroke="#35d0b4" stroke-width="2" opacity="0.18" ></rect><text xml:space="preserve" x="408.333" y="112" font-size="16" fill="#35d0b4" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">X = 29 days</text><rect x="714.444" y="90" width="21.1111" height="230" rx="4" fill="#e8871e" stroke="#f6a54c" stroke-width="2" opacity="0.35" ></rect><circle cx="725.0" cy="122.0" r="8" fill="#e8871e" /><text xml:space="preserve" x="725" y="82" font-size="18" fill="#f6a54c" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">y</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><rect x="144.444" y="90" width="612.222" height="230" rx="4" fill="#12a58c" stroke="#35d0b4" stroke-width="2" opacity="0.18" ></rect><text xml:space="preserve" x="450.556" y="112" font-size="16" fill="#35d0b4" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">X = 29 days</text><rect x="756.667" y="90" width="21.1111" height="230" rx="4" fill="#e8871e" stroke="#f6a54c" stroke-width="2" opacity="0.35" ></rect><circle cx="767.2" cy="184.2" r="8" fill="#e8871e" /><text xml:space="preserve" x="767.222" y="82" font-size="18" fill="#f6a54c" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">y</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><rect x="186.667" y="90" width="612.222" height="230" rx="4" fill="#12a58c" stroke="#35d0b4" stroke-width="2" opacity="0.18" ></rect><text xml:space="preserve" x="492.778" y="112" font-size="16" fill="#35d0b4" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">X = 29 days</text><rect x="798.889" y="90" width="21.1111" height="230" rx="4" fill="#e8871e" stroke="#f6a54c" stroke-width="2" opacity="0.35" ></rect><circle cx="809.4" cy="298.0" r="8" fill="#e8871e" /><text xml:space="preserve" x="809.444" y="82" font-size="18" fill="#f6a54c" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">y</text></g>
+<rect x="20" y="360" width="860" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="388" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Days 1 to 29 are the input, day 30 is the label</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="388" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Slide the window: another training pair</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="388" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">No human annotator is needed</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="388" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">This is self-supervised learning</text></g>
+</svg>

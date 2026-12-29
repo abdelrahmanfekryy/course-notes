@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 548" width="980" height="548" role="img" aria-labelledby="t d">
+<title id="t">The areas of the Godot editor (4.4)</title><desc id="d">Docks and main views.</desc>
+<defs></defs>
+<rect width="980" height="548" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The areas of the Godot editor (4.4)</text>
+<rect x="40" y="56" width="900" height="410" rx="8" fill="#1D2229" stroke="#3D4963" stroke-width="1.5" opacity="1" ></rect>
+<rect x="50" y="96" width="190" height="170" rx="6" fill="#262C36" stroke="#3D4963" stroke-width="1.5" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0;0" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><rect x="50" y="96" width="190" height="170" rx="6" fill="none" stroke="#F5C542" stroke-width="3.5" opacity="1" ></rect></g>
+<text xml:space="preserve" x="145" y="177" font-size="17" fill="#E8ECF6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Scene</text>
+<text xml:space="preserve" x="145" y="199" font-size="12.5" fill="#A3AEC8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">the nodes of the open scene</text>
+<rect x="50" y="276" width="190" height="180" rx="6" fill="#262C36" stroke="#3D4963" stroke-width="1.5" opacity="1" ></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0;0" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><rect x="50" y="276" width="190" height="180" rx="6" fill="none" stroke="#F5C542" stroke-width="3.5" opacity="1" ></rect></g>
+<text xml:space="preserve" x="145" y="362" font-size="17" fill="#E8ECF6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">FileSystem</text>
+<text xml:space="preserve" x="145" y="384" font-size="12.5" fill="#A3AEC8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">all files: res://</text>
+<rect x="250" y="96" width="470" height="260" rx="6" fill="#262C36" stroke="#3D4963" stroke-width="1.5" opacity="1" ></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><rect x="250" y="96" width="470" height="260" rx="6" fill="none" stroke="#F5C542" stroke-width="3.5" opacity="1" ></rect></g>
+<text xml:space="preserve" x="485" y="222" font-size="17" fill="#E8ECF6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Main view</text>
+<text xml:space="preserve" x="485" y="244" font-size="12.5" fill="#A3AEC8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">2D, 3D, Script, Game, AssetLib</text>
+<rect x="730" y="96" width="200" height="360" rx="6" fill="#262C36" stroke="#3D4963" stroke-width="1.5" opacity="1" ></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;0" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><rect x="730" y="96" width="200" height="360" rx="6" fill="none" stroke="#F5C542" stroke-width="3.5" opacity="1" ></rect></g>
+<text xml:space="preserve" x="830" y="272" font-size="17" fill="#E8ECF6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Inspector</text>
+<text xml:space="preserve" x="830" y="294" font-size="12.5" fill="#A3AEC8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">properties of the selected node</text>
+<rect x="250" y="366" width="470" height="90" rx="6" fill="#262C36" stroke="#3D4963" stroke-width="1.5" opacity="1" ></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><rect x="250" y="366" width="470" height="90" rx="6" fill="none" stroke="#F5C542" stroke-width="3.5" opacity="1" ></rect></g>
+<text xml:space="preserve" x="485" y="407" font-size="17" fill="#E8ECF6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Output, Debugger, …</text>
+<text xml:space="preserve" x="485" y="429" font-size="12.5" fill="#A3AEC8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">printed text, errors, tools</text>
+<text xml:space="preserve" x="340" y="82" font-size="14.5" fill="#7AA5F5" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">2D</text>
+<text xml:space="preserve" x="410" y="82" font-size="14.5" fill="#A3AEC8" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">3D</text>
+<text xml:space="preserve" x="480" y="82" font-size="14.5" fill="#7AA5F5" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Script</text>
+<text xml:space="preserve" x="550" y="82" font-size="14.5" fill="#A3AEC8" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Game</text>
+<text xml:space="preserve" x="620" y="82" font-size="14.5" fill="#A3AEC8" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">AssetLib</text>
+<text xml:space="preserve" x="900" y="83" font-size="15" fill="#7FD073" text-anchor="end" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">▶  F5</text>
+<rect x="20" y="484" width="940" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0;0" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="512" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Scene: the tree of nodes that you build</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0;0" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="512" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">FileSystem: scenes, scripts and pictures of the project</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="512" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">In the middle you work. We only need 2D and Script</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;0" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="512" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Inspector: here you change positions, sizes, textures, …</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1" calcMode="discrete" dur="22.5s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="512" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">At the bottom: output of print, error messages and special editors</text></g>
+</svg>

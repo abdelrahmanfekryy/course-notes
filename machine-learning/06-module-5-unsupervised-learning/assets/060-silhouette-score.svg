@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 430" width="940" height="430" role="img" aria-labelledby="t d">
+<title id="t">Silhouette score for each k</title><desc id="d">Mean silhouette for different numbers of clusters.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="940" height="430" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Silhouette score for each k</text>
+<line x1="90" y1="320" x2="584" y2="320" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="90" y1="320" x2="90" y2="76" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<text xml:space="preserve" x="588" y="325" font-size="14" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">k</text>
+<text xml:space="preserve" x="86" y="70" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">score</text>
+<text xml:space="preserve" x="124.286" y="340" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">2</text>
+<text xml:space="preserve" x="192.857" y="340" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">3</text>
+<text xml:space="preserve" x="261.429" y="340" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">4</text>
+<text xml:space="preserve" x="330" y="340" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">5</text>
+<text xml:space="preserve" x="398.571" y="340" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">6</text>
+<text xml:space="preserve" x="467.143" y="340" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">7</text>
+<text xml:space="preserve" x="535.714" y="340" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">8</text>
+<polyline points="124.3,222.3 192.9,243.5 261.4,120.6 330.0,152.9 398.6,208.6 467.1,199.5 535.7,279.2" fill="none" stroke="#7aa5f5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" ></polyline>
+<circle cx="124.3" cy="222.3" r="6" fill="#3b6fd4" />
+<circle cx="192.9" cy="243.5" r="6" fill="#3b6fd4" />
+<circle cx="261.4" cy="120.6" r="6" fill="#3b6fd4" />
+<circle cx="330.0" cy="152.9" r="6" fill="#3b6fd4" />
+<circle cx="398.6" cy="208.6" r="6" fill="#3b6fd4" />
+<circle cx="467.1" cy="199.5" r="6" fill="#3b6fd4" />
+<circle cx="535.7" cy="279.2" r="6" fill="#3b6fd4" />
+<text xml:space="preserve" x="124.286" y="200.294" font-size="13.5" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.59</text>
+<text xml:space="preserve" x="192.857" y="221.508" font-size="13.5" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.57</text>
+<text xml:space="preserve" x="261.429" y="98.5964" font-size="13.5" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.69</text>
+<text xml:space="preserve" x="330" y="130.925" font-size="13.5" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.66</text>
+<text xml:space="preserve" x="398.571" y="186.642" font-size="13.5" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.60</text>
+<text xml:space="preserve" x="467.143" y="177.48" font-size="13.5" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.61</text>
+<text xml:space="preserve" x="535.714" y="257.205" font-size="13.5" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.54</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><circle cx="261" cy="121" r="15" fill="none" stroke="#7fd073" stroke-width="3.5"/></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><circle cx="330" cy="153" r="15" fill="none" stroke="#f6a54c" stroke-width="3.5"/></g>
+<rect x="20" y="362" width="900" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="470" y="390" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Unlike the inertia, this curve rises and falls</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="470" y="390" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">k = 4 is the best</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="470" y="390" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">k = 5 is almost as good</text></g>
+</svg>

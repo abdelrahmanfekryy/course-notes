@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" aria-labelledby="t d">
+<title id="t">Garbage in, garbage out: three kinds of bad labels</title><desc id="d">Incorrect, ambiguous and missing labels.</desc>
+<defs></defs>
+<rect width="860" height="400" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Garbage in, garbage out: three kinds of bad labels</text>
+<rect x="30" y="74" width="250" height="200" rx="10" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<text xml:space="preserve" x="155" y="104" font-size="16" fill="#f27a74" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Incorrect label</text>
+<g transform="translate(148 160) scale(1)"><path d="M20 -8Q38 -8 36 6Q34 18 18 16" fill="none" stroke="#1FA3B5" stroke-width="6"/><path d="M-22 -20H22L18 22Q0 28 -18 22z" fill="#1FA3B5"/></g>
+<text xml:space="preserve" x="155" y="212" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">the mug is fine</text>
+<text xml:space="preserve" x="155" y="236" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">label: defect</text>
+<text xml:space="preserve" x="155" y="257" font-size="13" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">you say &quot;ok&quot; and lose a point</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><rect x="27" y="71" width="256" height="206" rx="12" fill="none" stroke="#f27a74" stroke-width="3.5" opacity="1" ></rect></g>
+<rect x="305" y="74" width="250" height="200" rx="10" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<text xml:space="preserve" x="430" y="104" font-size="16" fill="#f6a54c" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Ambiguous label</text>
+<g transform="translate(423 160) scale(1)"><path d="M20 -8Q38 -8 36 6Q34 18 18 16" fill="none" stroke="#E0556E" stroke-width="6"/><path d="M-22 -20H22L18 22Q0 28 -18 22z" fill="#E0556E"/><path d="M-6 -20L2 -8L-5 0L4 12" fill="none" stroke="#05070D" stroke-width="3"/></g>
+<text xml:space="preserve" x="430" y="212" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">a tiny mark</text>
+<text xml:space="preserve" x="430" y="236" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">person A: ok</text>
+<text xml:space="preserve" x="430" y="257" font-size="13" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">person B: defect</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><rect x="302" y="71" width="256" height="206" rx="12" fill="none" stroke="#f6a54c" stroke-width="3.5" opacity="1" ></rect></g>
+<rect x="580" y="74" width="250" height="200" rx="10" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<text xml:space="preserve" x="705" y="104" font-size="16" fill="#b596f2" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Missing label</text>
+<g transform="translate(698 160) scale(1)"><path d="M20 -8Q38 -8 36 6Q34 18 18 16" fill="none" stroke="#8FA0E8" stroke-width="6"/><path d="M-22 -20H22L18 22Q0 28 -18 22z" fill="#8FA0E8"/></g>
+<text xml:space="preserve" x="705" y="212" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">input without a y</text>
+<text xml:space="preserve" x="705" y="236" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">label: ?</text>
+<text xml:space="preserve" x="705" y="257" font-size="13" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">nothing to learn from</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><rect x="577" y="71" width="256" height="206" rx="12" fill="none" stroke="#b596f2" stroke-width="3.5" opacity="1" ></rect></g>
+<rect x="20" y="318" width="820" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="346" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Worst of all in the test set: a correct answer is counted as a mistake</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="346" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Very common in text: is this sentence sarcastic or not?</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="346" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Whoever labelled the data forgot this one</text></g>
+</svg>

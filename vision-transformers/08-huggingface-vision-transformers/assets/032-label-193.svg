@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 426" width="980" height="426" role="img" aria-labelledby="t d">
+<title id="t">LABEL_193 is not “unknown”</title><desc id="d">Panoptic result for two dogs on grass.</desc>
+<defs></defs>
+<rect width="980" height="426" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">LABEL_193 is not “unknown”</text>
+<rect x="40" y="70" width="250" height="230" rx="4" fill="#3E7D3A" stroke="none" stroke-width="0" opacity="1" ></rect>
+<line x1="48.0" y1="294.0" x2="51.0" y2="284.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="60.0" y1="257.0" x2="63.0" y2="247.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="72.0" y1="220.0" x2="75.0" y2="210.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="84.0" y1="183.0" x2="87.0" y2="173.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="96.0" y1="146.0" x2="99.0" y2="136.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="108.0" y1="109.0" x2="111.0" y2="99.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="120.0" y1="272.0" x2="123.0" y2="262.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="132.0" y1="235.0" x2="135.0" y2="225.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="144.0" y1="198.0" x2="147.0" y2="188.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="156.0" y1="161.0" x2="159.0" y2="151.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="168.0" y1="124.0" x2="171.0" y2="114.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="180.0" y1="287.0" x2="183.0" y2="277.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="192.0" y1="250.0" x2="195.0" y2="240.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="204.0" y1="213.0" x2="207.0" y2="203.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="216.0" y1="176.0" x2="219.0" y2="166.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="228.0" y1="139.0" x2="231.0" y2="129.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="240.0" y1="102.0" x2="243.0" y2="92.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="252.0" y1="265.0" x2="255.0" y2="255.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="264.0" y1="228.0" x2="267.0" y2="218.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<line x1="276.0" y1="191.0" x2="279.0" y2="181.0" stroke="#5FA657" stroke-width="2.5" stroke-dasharray=""/>
+<g fill="#D9B27A"><ellipse cx="120" cy="220" rx="34" ry="46"/><circle cx="120" cy="164" r="27"/><ellipse cx="94" cy="166" rx="9" ry="20"/><ellipse cx="146" cy="166" rx="9" ry="20"/></g>
+<g fill="#C9A066"><ellipse cx="212" cy="212" rx="34" ry="46"/><circle cx="212" cy="156" r="27"/><ellipse cx="186" cy="158" rx="9" ry="20"/><ellipse cx="238" cy="158" rx="9" ry="20"/></g>
+<text xml:space="preserve" x="165" y="324" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">two dogs on grass</text>
+<g opacity="1"><rect x="340" y="90" width="170" height="190" rx="3" fill="#05070D" stroke="none" stroke-width="0" opacity="1" ></rect><g transform="translate(313,34) scale(.68)"><g fill="#FFFFFF"><ellipse cx="120" cy="220" rx="34" ry="46"/><circle cx="120" cy="164" r="27"/><ellipse cx="94" cy="166" rx="9" ry="20"/><ellipse cx="146" cy="166" rx="9" ry="20"/></g><g fill="#05070D"><ellipse cx="212" cy="212" rx="34" ry="46"/><circle cx="212" cy="156" r="27"/><ellipse cx="186" cy="158" rx="9" ry="20"/><ellipse cx="238" cy="158" rx="9" ry="20"/></g></g><text xml:space="preserve" x="425" y="306" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">“dog”  0.999</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><rect x="550" y="90" width="170" height="190" rx="3" fill="#05070D" stroke="none" stroke-width="0" opacity="1" ></rect><g transform="translate(523,34) scale(.68)"><g fill="#05070D"><ellipse cx="120" cy="220" rx="34" ry="46"/><circle cx="120" cy="164" r="27"/><ellipse cx="94" cy="166" rx="9" ry="20"/><ellipse cx="146" cy="166" rx="9" ry="20"/></g><g fill="#FFFFFF"><ellipse cx="212" cy="212" rx="34" ry="46"/><circle cx="212" cy="156" r="27"/><ellipse cx="186" cy="158" rx="9" ry="20"/><ellipse cx="238" cy="158" rx="9" ry="20"/></g></g><text xml:space="preserve" x="635" y="306" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">“dog”  0.998</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><rect x="760" y="90" width="170" height="190" rx="3" fill="#FFFFFF" stroke="none" stroke-width="0" opacity="1" ></rect><g transform="translate(733,34) scale(.68)"><g fill="#05070D"><ellipse cx="120" cy="220" rx="34" ry="46"/><circle cx="120" cy="164" r="27"/><ellipse cx="94" cy="166" rx="9" ry="20"/><ellipse cx="146" cy="166" rx="9" ry="20"/></g><g fill="#05070D"><ellipse cx="212" cy="212" rx="34" ry="46"/><circle cx="212" cy="156" r="27"/><ellipse cx="186" cy="158" rx="9" ry="20"/><ellipse cx="238" cy="158" rx="9" ry="20"/></g></g><text xml:space="preserve" x="845" y="306" font-size="15" fill="#F5C542" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">“LABEL_193”  0.998</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="845" y="328" font-size="15.5" fill="#7fd073" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">= class 193: grass</text></g>
+<rect x="20" y="346" width="940" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="374" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">First object with its own mask</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="374" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Second object, second mask</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="374" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">And a third mask: everything around the dogs. The course calls it “unknown”</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="374" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">In the COCO list number 193 is “grass-merged”. The model knows it, only the name is missing in its file</text></g>
+<text xml:space="preserve" x="40" y="418" font-size="13" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Drawing in place of the photo on the slide, scores as there. The list: panoptic_coco_categories.json (cocodataset/panopticapi).</text>
+</svg>

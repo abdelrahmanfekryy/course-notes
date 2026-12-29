@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" width="860" height="430" role="img" aria-labelledby="t d">
+<title id="t">Why we need the bias term w₀</title><desc id="d">Without bias every line passes through the origin. The bias shifts it.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="860" height="430" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Why we need the bias term w₀</text>
+<line x1="70" y1="340" x2="358" y2="340" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="70" y1="340" x2="70" y2="80.8" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<circle cx="118.0" cy="167.2" r="8" fill="#7d55c7" />
+<circle cx="146.8" cy="128.8" r="8" fill="#7d55c7" />
+<circle cx="175.6" cy="152.8" r="8" fill="#7d55c7" />
+<circle cx="127.6" cy="119.2" r="8" fill="#7d55c7" />
+<circle cx="108.4" cy="287.2" r="8" fill="#fff" />
+<circle cx="156.4" cy="263.2" r="8" fill="#fff" />
+<circle cx="204.4" cy="282.4" r="8" fill="#fff" />
+<circle cx="242.8" cy="258.4" r="8" fill="#fff" />
+<circle cx="132.4" cy="306.4" r="8" fill="#fff" />
+<g opacity="1"><animate attributeName="opacity" values="1;1;0;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><line x1="70.0" y1="340.0" x2="338.8" y2="224.8" stroke="#f6a54c" stroke-width="4" stroke-dasharray=""/></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><line x1="70.0" y1="340.0" x2="175.6" y2="90.4" stroke="#f6a54c" stroke-width="3" stroke-dasharray="7 6"/><line x1="70.0" y1="340.0" x2="290.8" y2="119.2" stroke="#f6a54c" stroke-width="3" stroke-dasharray="7 6"/></g>
+<g opacity="1"><animate attributeName="opacity" values="1;1;0;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><circle cx="70.0" cy="340.0" r="8" fill="#d6403a" /></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><line x1="70.0" y1="210.4" x2="338.8" y2="181.6" stroke="#35d0b4" stroke-width="4" stroke-dasharray=""/><line x1="56.0" y1="340.0" x2="56.0" y2="210.4" stroke="#35d0b4" stroke-width="3" stroke-dasharray=""/><text xml:space="preserve" x="46" y="277.6" font-size="15" fill="#35d0b4" text-anchor="end" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">w₀</text></g>
+<g opacity="1"><animate attributeName="opacity" values="1;1;0;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="440" y="130" font-size="20" fill="#f6a54c" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">score = w₁x₁ + w₂x₂</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="440" y="130" font-size="20" fill="#35d0b4" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">score = w₁x₁ + w₂x₂ + w₀</text></g>
+<g opacity="1"><animate attributeName="opacity" values="1;1;0;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="440" y="164" font-size="15" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">x₁ = 0, x₂ = 0  →  score = 0, always</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="440" y="164" font-size="15" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">x₁ = 0, x₂ = 0  →  score = w₀</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><rect x="430" y="196" width="390" height="84" rx="8" fill="#1b2438" stroke="#35d0b4" stroke-width="2" opacity="1" ></rect><text xml:space="preserve" x="450" y="226" font-size="14.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Meaning: what I believe before any answer</text><text xml:space="preserve" x="450" y="250" font-size="14.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">arrives. My prior knowledge.</text></g>
+<rect x="20" y="366" width="820" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="394" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Without a bias the line must pass through the origin</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="394" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Changing the weights only rotates it around that point</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="394" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The bias moves the line away from the origin</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="394" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Even if all answers are zero, w₀ still says something</text></g>
+</svg>

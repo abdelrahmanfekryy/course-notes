@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 560" width="940" height="560" role="img" aria-labelledby="t d">
+<title id="t">Correlation with the house value</title><desc id="d">Correlation coefficients from the slide.</desc>
+<defs></defs>
+<rect width="940" height="560" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Correlation with the house value</text>
+<text xml:space="preserve" x="270" y="86" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">median income</text>
+<rect x="430" y="69" width="316.094" height="24" rx="3" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="754.094" y="86" font-size="14.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.69</text>
+<text xml:space="preserve" x="270" y="122" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">rooms per household</text>
+<rect x="430" y="105" width="67.2911" height="24" rx="3" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="505.291" y="122" font-size="14.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.15</text>
+<text xml:space="preserve" x="270" y="158" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">total rooms</text>
+<rect x="430" y="141" width="62.1446" height="24" rx="3" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="500.145" y="158" font-size="14.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.14</text>
+<text xml:space="preserve" x="270" y="194" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">median age of houses</text>
+<rect x="430" y="177" width="52.4906" height="24" rx="3" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="490.491" y="194" font-size="14.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.11</text>
+<text xml:space="preserve" x="270" y="230" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">households</text>
+<rect x="430" y="213" width="29.6728" height="24" rx="3" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="467.673" y="230" font-size="14.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.06</text>
+<text xml:space="preserve" x="270" y="266" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">total bedrooms</text>
+<rect x="430" y="249" width="21.9369" height="24" rx="3" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="459.937" y="266" font-size="14.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.05</text>
+<text xml:space="preserve" x="270" y="302" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">population per household</text>
+<rect x="419.887" y="285" width="10.1131" height="24" rx="3" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="438" y="302" font-size="14.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">−0.02</text>
+<text xml:space="preserve" x="270" y="338" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">population</text>
+<rect x="417.617" y="321" width="12.3832" height="24" rx="3" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="438" y="338" font-size="14.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">−0.03</text>
+<text xml:space="preserve" x="270" y="374" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">longitude</text>
+<rect x="408.181" y="357" width="21.8187" height="24" rx="3" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="438" y="374" font-size="14.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">−0.05</text>
+<text xml:space="preserve" x="270" y="410" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">latitude</text>
+<rect x="364.347" y="393" width="65.653" height="24" rx="3" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="438" y="410" font-size="14.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">−0.14</text>
+<text xml:space="preserve" x="270" y="446" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">bedrooms per room</text>
+<rect x="310.407" y="429" width="119.593" height="24" rx="3" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="438" y="446" font-size="14.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">−0.26</text>
+<line x1="430.0" y1="62.0" x2="430.0" y2="464.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><rect x="110" y="62" width="730" height="34" rx="7" fill="none" stroke="#F5C542" stroke-width="3" opacity="1" ></rect></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><rect x="110" y="424" width="430" height="34" rx="7" fill="none" stroke="#F5C542" stroke-width="3" opacity="1" ></rect><rect x="110" y="100" width="430" height="34" rx="7" fill="none" stroke="#F5C542" stroke-width="3" opacity="1" ></rect><text xml:space="preserve" x="560" y="300" font-size="16" fill="#F5C542" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">two derived features beat</text><text xml:space="preserve" x="560" y="324" font-size="16" fill="#F5C542" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">most original ones</text></g>
+<rect x="20" y="490" width="900" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="470" y="518" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Sorted from the strongest positive to the strongest negative</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="470" y="518" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Median income is by far the best single predictor</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="470" y="518" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Look at the size, not the sign: values near 0 are the weak ones, not the negative ones</text></g>
+</svg>

@@ -1,0 +1,2587 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="suppose you are part of an AI team. What is the life cycle of a project? How do you define the performance requirements? What data do you need, how do you get it, and why is 100% n">
+      
+      
+      
+        <link rel="canonical" href="https://abdelrahmanfekryy.github.io/course-notes/machine-learning/02-module-1-introduction-to-ai/003-working-in-an-ai-team/">
+      
+      
+        <link rel="prev" href="../002-what-is-ai/">
+      
+      
+        <link rel="next" href="../004-ai-and-society/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>003 · Working in an AI team - Course notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../../static/katex/katex.min.css">
+    
+      <link rel="stylesheet" href="../../../static/site.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#003--working-in-an-ai-team" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="Course notes" class="md-header__button md-logo" aria-label="Course notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 4v6l-2-2-2 2V4H9v16h10V4zM3 7V5h2V4a2 2 0 0 1 2-2h12c1.05 0 2 .95 2 2v16c0 1.05-.95 2-2 2H7c-1.05 0-2-.95-2-2v-1H3v-2h2v-4H3v-2h2V7zm2-2v2h2V5zm0 14h2v-2H5zm0-6h2v-2H5z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Course notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              003 · Working in an AI team
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="amber"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-orange"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/abdelrahmanfekryy/course-notes" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    course-notes
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Machine learning and AI
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../godot-multiplayer/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Game development
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  About
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Course notes" class="md-nav__button md-logo" aria-label="Course notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 4v6l-2-2-2 2V4H9v16h10V4zM3 7V5h2V4a2 2 0 0 1 2-2h12c1.05 0 2 .95 2 2v16c0 1.05-.95 2-2 2H7c-1.05 0-2-.95-2-2v-1H3v-2h2v-4H3v-2h2V7zm2-2v2h2V5zm0 14h2v-2H5zm0-6h2v-2H5z"/></svg>
+
+    </a>
+    Course notes
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/abdelrahmanfekryy/course-notes" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    course-notes
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Machine learning and AI
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Machine learning and AI
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practical Machine Learning
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_1" id="__nav_2_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Practical Machine Learning
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../01-introduction/001-introduction/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 · Introduction
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 · Module 1 Introduction to AI
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_1_3" id="__nav_2_1_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_1_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_1_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    2 · Module 1 Introduction to AI
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../002-what-is-ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    002 · What is AI?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    003 · Working in an AI team
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    003 · Working in an AI team
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-life-cycle-of-an-ai-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. The life cycle of an AI project
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. The life cycle of an AI project">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#example-autonomous-driving" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example: autonomous driving
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-defining-the-performance-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Defining the performance requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-how-to-acquire-the-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. How to acquire the data
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. How to acquire the data">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#where-does-the-raw-data-come-from" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where does the raw data come from?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#labelling-annotation-the-expensive-part" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Labelling (annotation): the expensive part
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#learning-from-user-experience" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Learning from user experience
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tips-from-the-slide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips from the slide
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-how-much-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. How much data?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-which-data-sets-does-the-team-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Which data sets does the team need?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-why-100-is-not-possible" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Why 100% is not possible
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-technical-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Technical tools
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-make-or-buy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Make or buy?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key takeaways
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../004-ai-and-society/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    004 · AI and society
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../005-how-ai-works/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    005 · How AI works
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../03-module-2-supervised-learning/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 · Module 2 Supervised Learning
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../04-module-3-universal-supervised-machine-learning-process/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4 · Module 3 Universal Supervised Machine Learning Process
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../05-module-4-machine-learning-meta-algorithms/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5 · Module 4 Machine Learning Meta Algorithms
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../06-module-5-unsupervised-learning/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6 · Module 5 Unsupervised Learning
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../computer-vision/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deep Learning for Computer Vision
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../vision-transformers/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Transformers in Computer Vision
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../nlp/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deep Learning for NLP
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../genai-basics/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basics of Practical GenAI
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../multimodal-rag/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Multimodal GenAI RAG Apps
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../genai-advanced/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced Practical GenAI
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../generative-ai/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generative AI: the Next Frontier
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../reinforcement-learning/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reinforcement Learning
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../ml-deployment/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment of ML Models
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    
+  
+  
+  
+    <a href="../../../godot-multiplayer/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game development
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-life-cycle-of-an-ai-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. The life cycle of an AI project
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. The life cycle of an AI project">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#example-autonomous-driving" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example: autonomous driving
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-defining-the-performance-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Defining the performance requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-how-to-acquire-the-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. How to acquire the data
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. How to acquire the data">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#where-does-the-raw-data-come-from" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where does the raw data come from?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#labelling-annotation-the-expensive-part" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Labelling (annotation): the expensive part
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#learning-from-user-experience" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Learning from user experience
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tips-from-the-slide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips from the slide
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-how-much-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. How much data?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-which-data-sets-does-the-team-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Which data sets does the team need?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-why-100-is-not-possible" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Why 100% is not possible
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-technical-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Technical tools
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-make-or-buy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Make or buy?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key takeaways
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="003--working-in-an-ai-team">003 · Working in an AI team<a class="headerlink" href="#003--working-in-an-ai-team" title="Permanent link">&para;</a></h1>
+<p><strong>In this lecture:</strong> suppose you are part of an AI team. What is the life cycle of a project? How do you define the performance requirements? What data do you need, how do you get it, and why is 100% never possible?</p>
+
+
+<h2 id="1-the-life-cycle-of-an-ai-project">1. The life cycle of an AI project<a class="headerlink" href="#1-the-life-cycle-of-an-ai-project" title="Permanent link">&para;</a></h2>
+<p>There can be more, but three main phases always appear.</p>
+<figure><img loading="lazy" src="../assets/003-project-lifecycle.svg" alt="Project life cycle" /></figure>
+<p><strong>1. Data collection.</strong> The most important element. Without data we cannot work in a learning-based way, because there is nothing to learn from.</p>
+<p><strong>2. Training.</strong> We teach the algorithm, which we call the <strong>model</strong>. We use the word <em>training</em> because we make it practise on the solved examples. This is <strong>iterative</strong>: it never works in one shot. You train, then <strong>evaluate</strong> whether it does the job well. If not, you retrain, or go back and collect more data.</p>
+<p><strong>3. Deployment.</strong> The performance you saw during training is not always what you get in the <strong>real world</strong>, so you may have to iterate again. This phase is often neglected. The course does not cover it in detail, but keep it in mind on any project, even if you are not responsible for the project from A to Z.</p>
+
+
+<h3 id="example-autonomous-driving">Example: autonomous driving<a class="headerlink" href="#example-autonomous-driving" title="Permanent link">&para;</a></h3>
+<figure><img loading="lazy" src="../assets/003-self-driving-pipeline.svg" alt="Self-driving pipeline" /></figure>
+<p>The inputs are the car's sensors: images, radar and lidar, plus GPS and maps. Many algorithms process them, and at the end there is an <strong>action</strong>: steer, accelerate or brake. Is the action right? Does each module do its own task well? If not, go back and retrain.</p>
+<p>The slide makes a useful point: <strong>each box is an AI project in itself</strong>, a mapping A → B with its own data collection, training and deployment.</p>
+
+
+<h2 id="2-defining-the-performance-requirements">2. Defining the performance requirements<a class="headerlink" href="#2-defining-the-performance-requirements" title="Permanent link">&para;</a></h2>
+<p><strong>In a normal software project</strong> or a rule-based one, the relation is known. If you know how to get the speed from distance and time, there is no reason ever to output the wrong answer. So the requirement is naturally <strong>100%</strong>: every test case must pass, because you have all the information you need.</p>
+<p><strong>In a learning-based project this is not true.</strong> Be aware of it, and if a stakeholder sets such a requirement, explain clearly that <strong>100% is not possible</strong>, so that you both understand it.</p>
+<p>Why? Because we learn from data, from solved examples, and the data is not always right and not always enough. Take the task of looking at pictures of mugs and deciding whether each is okay or defective. Sometimes a mug has a defect but the data says it does not, or the reverse. Sometimes the label is missing. And the algorithm itself has limits to what it can learn.</p>
+<p>So we state the goal <strong>statistically</strong>:</p>
+<figure><img loading="lazy" src="../assets/003-statistical-requirement.svg" alt="Statistical requirement" /></figure>
+<p>&quot;Detect defects with <strong>95% accuracy</strong>&quot; means: out of 1000 mugs it judges 950 correctly and may be wrong on 50. More than that is fine. But we cannot say it will never make a mistake.</p>
+<p><strong>If the task is simple for a human, why accept mistakes?</strong> Because, although it is simple for humans, <strong>we have not discovered the rule</strong> that would let us program it. So we accept this gap in accuracy.</p>
+
+
+<h2 id="3-how-to-acquire-the-data">3. How to acquire the data<a class="headerlink" href="#3-how-to-acquire-the-data" title="Permanent link">&para;</a></h2>
+<p>There are two parts: the <strong>raw data</strong> (<span class="katex-src">\(X\)</span>) and its <strong>labels</strong> (<span class="katex-src">\(y\)</span>).</p>
+
+
+<h3 id="where-does-the-raw-data-come-from">Where does the raw data come from?<a class="headerlink" href="#where-does-the-raw-data-come-from" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Public data.</strong> You are very lucky if both inputs and outputs can be found online. This happens in course projects or university research.</li>
+<li><strong>Your own data.</strong> Usual in practice: the data is customised to your problem. You collect it, or a sub-team is responsible for it. It may come from your users or from public places.</li>
+<li><strong>User experience,</strong> through early deployment (below).</li>
+</ul>
+
+
+<h3 id="labelling-annotation-the-expensive-part">Labelling (annotation): the expensive part<a class="headerlink" href="#labelling-annotation-the-expensive-part" title="Permanent link">&para;</a></h3>
+<p>You can download as many cat pictures as you like. But who will tell me that this one is a cat, this one a dog and that one a duck? That is the <strong>label</strong>, also called the <strong>annotation</strong>. <span class="katex-src">\(x\)</span> is the image, the table, the speech or the text, and <span class="katex-src">\(y\)</span> is the answer you want to learn.</p>
+<p><strong>Manual.</strong> Humans, called <strong>annotators</strong>, write the labels. This is the worst case, because it is <strong>very costly</strong> in both effort and money.</p>
+<p><strong>A smart automatic way.</strong> Search for &quot;cat&quot; on Google and all the results come with the label &quot;cat&quot;. It is not always that simple: with photos taken in the street, for example, no search engine tells you which objects are in them.</p>
+<p><strong>Semi-automatic.</strong> Suppose you have a simple algorithm that can detect the object, but is still weak. Let it propose the labels it can, knowing that some are wrong. Humans then only <strong>correct the mistakes</strong> instead of labelling from scratch. Feed the corrected data back to the weak algorithm. Next time it is a little stronger, makes fewer mistakes, and needs less human effort.</p>
+<figure><img loading="lazy" src="../assets/003-semi-automatic-labelling.svg" alt="Semi-automatic labelling" /></figure>
+
+
+<h3 id="learning-from-user-experience">Learning from user experience<a class="headerlink" href="#learning-from-user-experience" title="Permanent link">&para;</a></h3>
+<p>Companies use a well-known trick: <strong>your interaction is the label</strong>.</p>
+<ul>
+<li>When you register on a website and it asks &quot;which of these pictures contain cars?&quot;, part of it checks that you are human, and another part lets them learn. You are annotating as you go.</li>
+<li>Suppose a company such as Facebook wants a system that knows what you like. At the start the system does not exist. But every <strong>like</strong> you give to a post, video or image provides an input (the post) and an output (your like). <em>That like is the annotation.</em></li>
+</ul>
+<p>This works through <strong>early deployment</strong>. In the beginning the app may contain no AI at all. It simply gives you a service, and your interactions are signals that may become labels. After a year or two it knows what you like and starts recommending. By now that learning has happened over years, so the system can recommend from day one.</p>
+<p>Another example is <strong>Tesla</strong>. Its autopilot can drive, but the human must remain in control. It still makes mistakes, and unfortunately accidents have happened. It learns from this data, so early deployment helps it learn later.</p>
+<blockquote class="box note">
+<p><strong>Precision note.</strong> The lecture calls Tesla's system &quot;level 3&quot;. Tesla's Autopilot has been classed as <strong>level 2</strong> driver assistance: the driver must supervise at all times.</p>
+</blockquote>
+
+
+<h3 id="tips-from-the-slide">Tips from the slide<a class="headerlink" href="#tips-from-the-slide" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Involve the AI team early,</strong> for quick feedback and to set the requirements and quality of the data being collected.</li>
+<li><strong>Deploy early</strong> (the Tesla model). Do not wait years to collect all the data; get quick feedback.</li>
+</ul>
+
+
+<h2 id="4-how-much-data">4. How much data?<a class="headerlink" href="#4-how-much-data" title="Permanent link">&para;</a></h2>
+<p>We are no longer talking about megabytes or even gigabytes, but terabytes, petabytes and exabytes. In general the bigger the better, but it <strong>depends on the problem</strong>. There is no rule that says &quot;this project needs exactly 10.532 terabytes&quot;.</p>
+<p>There is a rule of thumb mentioned in some books: for <strong>classification</strong>, especially image classification, about <strong>5000 examples per class</strong>. With cat, dog and duck that means 5000 of each, each with <span class="katex-src">\(x\)</span> <em>and</em> <span class="katex-src">\(y\)</span>. It gives a sense of scale. Do not lean on it too heavily or generalise it.</p>
+<p><strong>The real lesson:</strong> what matters is reducing the amount of <strong>labelled</strong> data. That does not mean replacing petabytes with megabytes. You may still use petabytes, but obtain the labels in smart ways. Later we will also see <strong>transfer learning</strong>, where you build on someone else's experience and need less data of your own.</p>
+
+
+<h2 id="5-which-data-sets-does-the-team-need">5. Which data sets does the team need?<a class="headerlink" href="#5-which-data-sets-does-the-team-need" title="Permanent link">&para;</a></h2>
+<figure><img loading="lazy" src="../assets/003-train-validation-test.svg" alt="Train, validation and test" /></figure>
+<ul>
+<li><strong>Training data:</strong> what the model learns from.</li>
+<li><strong>Test data:</strong> must be <em>different</em> from the training data. You cannot test on what it learned from; that would be cheating.</li>
+<li><strong>Validation data:</strong> covered later in the universal process. As the <em>designer</em> you also need to see how good your algorithm is on something other than the training data. Validation data is like test data, but it is used <strong>by the developer</strong>.</li>
+</ul>
+<p>You, the designer, are also under test. The test data is <strong>external</strong>, and you may never see it. On <strong>Kaggle</strong>, the competition platform we will use, you submit your code, it runs in the background, and you are only told your accuracy. Why not give it to you? So that you do not tune yourself to it.</p>
+<p>The simplest measure is <strong>accuracy</strong>. With three test mugs, of which two are judged correctly and one wrongly, accuracy is <span class="katex-src">\(2/3 = 66.7\%\)</span>. Many other metrics exist, and we will meet them.</p>
+
+
+<h2 id="6-why-100-is-not-possible">6. Why 100% is not possible<a class="headerlink" href="#6-why-100-is-not-possible" title="Permanent link">&para;</a></h2>
+<p>A famous phrase: <strong>garbage in, garbage out</strong>. If you feed the model wrong data, it learns wrong things. Where does the garbage come from?</p>
+<figure><img loading="lazy" src="../assets/003-garbage-in.svg" alt="Garbage in, garbage out" /></figure>
+<ul>
+<li><strong>Incorrect labels,</strong> in training or, worse, in testing. A mug is labelled defective although it is fine. You answer &quot;okay&quot;, and that is counted as your mistake.</li>
+<li><strong>Ambiguous labels.</strong> Even the humans disagree. One says there is a defect, another says there is not. It is clearer still with <strong>sarcasm</strong> in text: one annotator sees it and another does not.</li>
+<li><strong>Missing labels.</strong> The input arrived, but someone forgot to add <span class="katex-src">\(y\)</span>.</li>
+</ul>
+<p>In addition, these are <strong>statistical methods</strong>, so mistakes are always possible in some cases.</p>
+<p><strong>Then why not use classical programming, where 100% <em>is</em> possible?</strong> Because you cannot write an <code>if</code>–<code>else</code> program that says whether a mug is defective. The cases are too many, and you do not have the rules that link the image to &quot;okay&quot; or &quot;defective&quot;. So we have to learn from data, so we have to accept garbage in, garbage out, and so 100% is not possible. What <em>is</em> possible is to get as close to 100% as we can.</p>
+
+
+<h2 id="7-technical-tools">7. Technical tools<a class="headerlink" href="#7-technical-tools" title="Permanent link">&para;</a></h2>
+<figure><img loading="lazy" src="../assets/003-tool-stack.svg" alt="Tool stack" /></figure>
+<p><strong>Frameworks</strong> (TensorFlow, PyTorch, Keras, CNTK…) sit usually on top of Python, sometimes C++. They are a high-level wrapper that gives you access to the hardware. They shield you from the details underneath: you write high-level code and they translate it quickly to low level.</p>
+<p><strong>Hardware</strong> is mostly <strong>GPUs</strong>, best known from Nvidia, with Intel, AMD and others also present; sometimes ordinary <strong>CPUs</strong>. GPUs speed up the work a great deal and shorten training time.</p>
+<p><strong>Cloud or on-premises?</strong> Do you buy your own GPU, or use AWS, Google Colab or Microsoft Azure? This is a decision made within each project. One company buys its own server; another prefers the cloud.</p>
+<p>The slide adds <strong>Linux</strong> and <strong>open source</strong>: GitHub is critical for fast prototyping, since most ideas come from research papers.</p>
+<blockquote class="box info">
+<p><strong>Since the recording.</strong> Microsoft no longer develops CNTK. TensorFlow, PyTorch and Keras remain in use.</p>
+</blockquote>
+
+
+<h2 id="8-make-or-buy">8. Make or buy?<a class="headerlink" href="#8-make-or-buy" title="Permanent link">&para;</a></h2>
+<p>The video ends by raising the question: do we build it in-house or buy it? The slide gives the guidance:</p>
+<ul>
+<li><strong>ML</strong> can be done in-house or outsourced. Much of it will probably become an industry standard.</li>
+<li><strong>Data science (analytics)</strong> is better in-house, because it is specific to your business.</li>
+<li><strong>Embrace industry standards</strong> and reuse what exists. Do not reinvent the wheel.</li>
+</ul>
+
+
+<h2 id="key-takeaways">Key takeaways<a class="headerlink" href="#key-takeaways" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Data → train → deploy, with loops between them. Do not forget deployment.</li>
+<li>State requirements statistically, and make sure the stakeholder understands why.</li>
+<li>Labels, not raw data, are the main cost. Look for smart ways to obtain them.</li>
+<li>Keep training, validation and test data separate.</li>
+</ul>
+<p><em>Figure sources on the slides: deeplearning.ai (Andrew Ng) and Stanford CS231n. The figures here are redrawn.</em></p>
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../002-what-is-ai/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 002 · What is AI?">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                002 · What is AI?
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../004-ai-and-society/" class="md-footer__link md-footer__link--next" aria-label="Next: 004 · AI and society">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                004 · AI and society
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Unofficial study notes. The courses belong to their instructors.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.prune", "navigation.tracking", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../static/katex/katex.min.js"></script>
+      
+        <script src="../../../static/site.js"></script>
+      
+    
+  </body>
+</html>

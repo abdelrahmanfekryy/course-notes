@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440" role="img" aria-labelledby="t d">
+<title id="t">Waiting or working in parallel</title><desc id="d">Sequential RNN and parallel convolution.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="980" height="440" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Waiting or working in parallel</text>
+<text xml:space="preserve" x="40" y="86" font-size="18" fill="#f27a74" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">LSTM</text>
+<text xml:space="preserve" x="40" y="196" font-size="18" fill="#7fd073" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Conv1D</text>
+<rect x="140" y="64" width="78" height="38" rx="6" fill="none" stroke="#f27a74" stroke-width="1.8" opacity="1" ></rect>
+<rect x="140" y="174" width="78" height="38" rx="6" fill="none" stroke="#7fd073" stroke-width="1.8" opacity="1" ></rect>
+<g opacity="1"><rect x="140" y="64" width="78" height="38" rx="6" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect></g>
+<text xml:space="preserve" x="179" y="89" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">word 1</text>
+<rect x="232" y="64" width="78" height="38" rx="6" fill="none" stroke="#f27a74" stroke-width="1.8" opacity="1" ></rect>
+<rect x="232" y="174" width="78" height="38" rx="6" fill="none" stroke="#7fd073" stroke-width="1.8" opacity="1" ></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;1;1;1" calcMode="discrete" dur="16.2s" repeatCount="indefinite"/><rect x="232" y="64" width="78" height="38" rx="6" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect></g>
+<text xml:space="preserve" x="271" y="89" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">word 2</text>
+<line x1="219" y1="83" x2="230" y2="83" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="324" y="64" width="78" height="38" rx="6" fill="none" stroke="#f27a74" stroke-width="1.8" opacity="1" ></rect>
+<rect x="324" y="174" width="78" height="38" rx="6" fill="none" stroke="#7fd073" stroke-width="1.8" opacity="1" ></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;1;1" calcMode="discrete" dur="16.2s" repeatCount="indefinite"/><rect x="324" y="64" width="78" height="38" rx="6" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect></g>
+<text xml:space="preserve" x="363" y="89" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">word 3</text>
+<line x1="311" y1="83" x2="322" y2="83" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="416" y="64" width="78" height="38" rx="6" fill="none" stroke="#f27a74" stroke-width="1.8" opacity="1" ></rect>
+<rect x="416" y="174" width="78" height="38" rx="6" fill="none" stroke="#7fd073" stroke-width="1.8" opacity="1" ></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;1;1" calcMode="discrete" dur="16.2s" repeatCount="indefinite"/><rect x="416" y="64" width="78" height="38" rx="6" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect></g>
+<text xml:space="preserve" x="455" y="89" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">word 4</text>
+<line x1="403" y1="83" x2="414" y2="83" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="508" y="64" width="78" height="38" rx="6" fill="none" stroke="#f27a74" stroke-width="1.8" opacity="1" ></rect>
+<rect x="508" y="174" width="78" height="38" rx="6" fill="none" stroke="#7fd073" stroke-width="1.8" opacity="1" ></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1;1" calcMode="discrete" dur="16.2s" repeatCount="indefinite"/><rect x="508" y="64" width="78" height="38" rx="6" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect></g>
+<text xml:space="preserve" x="547" y="89" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">word 5</text>
+<line x1="495" y1="83" x2="506" y2="83" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="600" y="64" width="78" height="38" rx="6" fill="none" stroke="#f27a74" stroke-width="1.8" opacity="1" ></rect>
+<rect x="600" y="174" width="78" height="38" rx="6" fill="none" stroke="#7fd073" stroke-width="1.8" opacity="1" ></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;0;1" calcMode="discrete" dur="16.2s" repeatCount="indefinite"/><rect x="600" y="64" width="78" height="38" rx="6" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect></g>
+<text xml:space="preserve" x="639" y="89" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">word 6</text>
+<line x1="587" y1="83" x2="598" y2="83" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<g opacity="1"><rect x="140" y="174" width="78" height="38" rx="6" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect><rect x="232" y="174" width="78" height="38" rx="6" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect><rect x="324" y="174" width="78" height="38" rx="6" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect><rect x="416" y="174" width="78" height="38" rx="6" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect><rect x="508" y="174" width="78" height="38" rx="6" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect><rect x="600" y="174" width="78" height="38" rx="6" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect></g>
+<text xml:space="preserve" x="179" y="199" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">word 1</text>
+<text xml:space="preserve" x="271" y="199" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">word 2</text>
+<text xml:space="preserve" x="363" y="199" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">word 3</text>
+<text xml:space="preserve" x="455" y="199" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">word 4</text>
+<text xml:space="preserve" x="547" y="199" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">word 5</text>
+<text xml:space="preserve" x="639" y="199" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">word 6</text>
+<g opacity="1"><text xml:space="preserve" x="710" y="199" font-size="16" fill="#7fd073" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">finished after 1 step</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;0;1" calcMode="discrete" dur="16.2s" repeatCount="indefinite"/><text xml:space="preserve" x="710" y="89" font-size="16" fill="#f27a74" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">finished after 6 steps</text></g>
+<text xml:space="preserve" x="140" y="262" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">measured (NumPy, 8 sentences, 64 features):</text>
+<text xml:space="preserve" x="230" y="292" font-size="14.5" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">50 words</text>
+<rect x="240" y="278" width="2" height="9" rx="2" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="240" y="289" width="23.8" height="9" rx="2" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="275.8" y="295" font-size="14" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.1 ms / 1.7 ms</text>
+<text xml:space="preserve" x="230" y="320" font-size="14.5" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">200 words</text>
+<rect x="240" y="306" width="2.8" height="9" rx="2" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="240" y="317" width="103.6" height="9" rx="2" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="355.6" y="323" font-size="14" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.2 ms / 7.4 ms</text>
+<text xml:space="preserve" x="230" y="348" font-size="14.5" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">800 words</text>
+<rect x="240" y="334" width="28" height="9" rx="2" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="240" y="345" width="429.8" height="9" rx="2" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="681.8" y="351" font-size="14" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">2.0 ms / 30.7 ms</text>
+<rect x="20" y="376" width="940" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0;0;0" calcMode="discrete" dur="16.2s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="404" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The convolution handles all positions at once</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0;0;0" calcMode="discrete" dur="16.2s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="404" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The LSTM needs the state of the word before</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0;0" calcMode="discrete" dur="16.2s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="404" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">… one after the other …</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;0;0" calcMode="discrete" dur="16.2s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="404" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">… and additional processors do not help</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1;0" calcMode="discrete" dur="16.2s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="404" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">…</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;0;1" calcMode="discrete" dur="16.2s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="404" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">That is why recurrent networks are slow on long texts</text></g>
+</svg>

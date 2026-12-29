@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 308" width="960" height="308" role="img" aria-labelledby="t d">
+<title id="t">The important word was thrown away</title><desc id="d">A 4-gram model sees only three words of context.</desc>
+<defs></defs>
+<rect width="960" height="308" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The important word was thrown away</text>
+<rect x="40" y="86" width="42" height="42" rx="6" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="61" y="113" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">as</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><line x1="44.0" y1="107.0" x2="78.0" y2="107.0" stroke="#f27a74" stroke-width="3" stroke-dasharray=""/></g>
+<rect x="88" y="86" width="52" height="42" rx="6" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="114" y="113" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">the</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><line x1="92.0" y1="107.0" x2="136.0" y2="107.0" stroke="#f27a74" stroke-width="3" stroke-dasharray=""/></g>
+<rect x="146" y="86" width="92" height="42" rx="6" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="192" y="113" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">proctor</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><line x1="150.0" y1="107.0" x2="234.0" y2="107.0" stroke="#f27a74" stroke-width="3" stroke-dasharray=""/></g>
+<rect x="244" y="86" width="92" height="42" rx="6" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="290" y="113" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">started</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><line x1="248.0" y1="107.0" x2="332.0" y2="107.0" stroke="#f27a74" stroke-width="3" stroke-dasharray=""/></g>
+<rect x="342" y="86" width="52" height="42" rx="6" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="368" y="113" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">the</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><line x1="346.0" y1="107.0" x2="390.0" y2="107.0" stroke="#f27a74" stroke-width="3" stroke-dasharray=""/></g>
+<rect x="400" y="86" width="82" height="42" rx="6" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="441" y="113" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">clock,</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><line x1="404.0" y1="107.0" x2="478.0" y2="107.0" stroke="#f27a74" stroke-width="3" stroke-dasharray=""/></g>
+<rect x="488" y="86" width="52" height="42" rx="6" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="514" y="113" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">the</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><line x1="492.0" y1="107.0" x2="536.0" y2="107.0" stroke="#f27a74" stroke-width="3" stroke-dasharray=""/></g>
+<rect x="546" y="86" width="102" height="42" rx="6" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="597" y="113" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">students</text>
+<rect x="654" y="86" width="82" height="42" rx="6" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="695" y="113" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">opened</text>
+<rect x="742" y="86" width="72" height="42" rx="6" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="778" y="113" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">their</text>
+<rect x="820" y="86" width="90" height="42" rx="8" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="865" y="114" font-size="20" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">?</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="180" font-size="18" fill="#7fd073" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">a proctor, a clock: this is an exam!</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="180" font-size="18" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">the model sees only: students opened their …</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="216" font-size="19" fill="#f27a74" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">books 0.4   exams 0.1   →   &quot;books&quot;</text></g>
+<rect x="20" y="244" width="920" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="272" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">We know what must follow</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="272" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The window has 4 words. Everything before is lost</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="272" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The frequent word wins, although it is wrong here</text></g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-labelledby="t d">
+<title id="t">Inside gradient descent: two loops, three steps</title><desc id="d">Epoch loop around feed forward, feedback and update.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker><marker id="a7d55c7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b596f2"/></marker></defs>
+<rect width="900" height="430" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Inside gradient descent: two loops, three steps</text>
+<rect x="30" y="70" width="840" height="250" rx="14" fill="none" stroke="#b596f2" stroke-width="3" opacity="1" ></rect>
+<text xml:space="preserve" x="50" y="96" font-size="15" fill="#b596f2" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">repeat for each epoch</text>
+<rect x="70" y="130" width="230" height="76" rx="8" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="185" y="166" font-size="17" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1  feed forward</text>
+<text xml:space="preserve" x="185" y="184" font-size="15" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">predictions and loss</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0" calcMode="discrete" dur="16.8s" repeatCount="indefinite"/><rect x="65" y="125" width="240" height="86" rx="11" fill="none" stroke="#e8ecf6" stroke-width="3" opacity="1" ></rect></g>
+<line x1="302" y1="168" x2="336" y2="168" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="340" y="130" width="230" height="76" rx="8" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="455" y="166" font-size="17" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">2  feedback</text>
+<text xml:space="preserve" x="455" y="184" font-size="15" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">gradient of the loss</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0" calcMode="discrete" dur="16.8s" repeatCount="indefinite"/><rect x="335" y="125" width="240" height="86" rx="11" fill="none" stroke="#e8ecf6" stroke-width="3" opacity="1" ></rect></g>
+<line x1="572" y1="168" x2="606" y2="168" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="610" y="130" width="230" height="76" rx="8" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="725" y="166" font-size="17" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">3  update</text>
+<text xml:space="preserve" x="725" y="184" font-size="15" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">θ ← θ − α · gradient</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0" calcMode="discrete" dur="16.8s" repeatCount="indefinite"/><rect x="605" y="125" width="240" height="86" rx="11" fill="none" stroke="#e8ecf6" stroke-width="3" opacity="1" ></rect></g>
+<path d="M725 210V262H185V214" fill="none" stroke="#b596f2" stroke-width="3" marker-end="url(#a7d55c7)"/>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="16.8s" repeatCount="indefinite"/><text xml:space="preserve" x="455" y="290" font-size="14" fill="#b596f2" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">all m samples again</text></g>
+<text xml:space="preserve" x="76" y="234" font-size="13" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">all m samples</text>
+<rect x="20" y="346" width="860" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0" calcMode="discrete" dur="16.8s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="374" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Put the data through the model and compare with the truth</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0" calcMode="discrete" dur="16.8s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="374" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">How does the loss react to each weight?</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0" calcMode="discrete" dur="16.8s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="374" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Move all the weights a little, each in its own downhill direction</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="16.8s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="374" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">One pass over all the data = one epoch. One step is never enough</text></g>
+</svg>

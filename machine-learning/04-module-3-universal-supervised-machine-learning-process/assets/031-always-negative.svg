@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" width="900" height="410" role="img" aria-labelledby="t d">
+<title id="t">A classifier that learned nothing: 99.8% accuracy</title><desc id="d">Always answering &quot;no fraud&quot; on the credit card data.</desc>
+<defs></defs>
+<rect width="900" height="410" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">A classifier that learned nothing: 99.8% accuracy</text>
+<text xml:space="preserve" x="320" y="86" font-size="14.5" fill="#a3aec8" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">predicted</text>
+<text xml:space="preserve" x="255" y="108" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">negative</text>
+<text xml:space="preserve" x="385" y="108" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">positive</text>
+<text xml:space="preserve" x="180" y="158" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">negative</text>
+<text xml:space="preserve" x="180" y="224" font-size="14" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">positive</text>
+<text xml:space="preserve" x="112" y="191" font-size="14.5" fill="#a3aec8" text-anchor="end" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">truth</text>
+<rect x="190" y="120" width="130" height="66" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<rect x="320" y="120" width="130" height="66" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<rect x="190" y="186" width="130" height="66" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<rect x="320" y="186" width="130" height="66" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<rect x="190" y="120" width="130" height="66" rx="0" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="0.85" ></rect>
+<text xml:space="preserve" x="255" y="154" font-size="19" fill="#fff" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">284,315</text>
+<text xml:space="preserve" x="255" y="174" font-size="13" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">true negatives</text>
+<rect x="320" y="120" width="130" height="66" rx="0" fill="#5b6785" stroke="none" stroke-width="0" opacity="0.85" ></rect>
+<text xml:space="preserve" x="385" y="154" font-size="19" fill="#fff" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0</text>
+<text xml:space="preserve" x="385" y="174" font-size="13" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">false positives</text>
+<rect x="190" y="186" width="130" height="66" rx="0" fill="#d6403a" stroke="none" stroke-width="0" opacity="0.85" ></rect>
+<text xml:space="preserve" x="255" y="220" font-size="19" fill="#fff" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">492</text>
+<text xml:space="preserve" x="255" y="240" font-size="13" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">false negatives</text>
+<rect x="320" y="186" width="130" height="66" rx="0" fill="#5b6785" stroke="none" stroke-width="0" opacity="0.85" ></rect>
+<text xml:space="preserve" x="385" y="220" font-size="19" fill="#fff" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0</text>
+<text xml:space="preserve" x="385" y="240" font-size="13" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">true positives</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="500" y="140" font-size="16" fill="#7fd073" text-anchor="start" font-weight="600" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">accuracy = 284,315 / 284,807</text><text xml:space="preserve" x="500" y="172" font-size="22" fill="#7fd073" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">= 99.8%</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="500" y="218" font-size="16" fill="#f27a74" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">recall = 0 / 492 = 0</text><text xml:space="preserve" x="500" y="246" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">not one fraud was found</text></g>
+<rect x="20" y="330" width="860" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="358" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The model always says &quot;negative&quot;, whatever the input</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="358" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Accuracy looks excellent, because almost everything is negative</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="358" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Recall reveals it: the only thing we wanted to find was never found</text></g>
+</svg>

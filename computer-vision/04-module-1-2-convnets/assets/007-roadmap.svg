@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" aria-labelledby="t d">
+<title id="t">Module 1.2 roadmap: from one filter to a full ConvNet</title><desc id="d">Four stages of the module, highlighted in order.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="860" height="330" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Module 1.2 roadmap: from one filter to a full ConvNet</text>
+<rect x="24" y="80" width="188" height="140" rx="10" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<rect x="24" y="80" width="188" height="8" rx="4" fill="#3b6fd4"/>
+<text xml:space="preserve" x="118" y="118" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1  Convolution basics</text>
+<text xml:space="preserve" x="118" y="148" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">filtering, dot product,</text>
+<text xml:space="preserve" x="118" y="167" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">learnable kernels</text>
+<text xml:space="preserve" x="118" y="203" font-size="13" fill="#7aa5f5" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Lectures 008 – 009</text>
+<line x1="213" y1="150" x2="230" y2="150" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><rect x="21" y="77" width="194" height="146" rx="12" fill="none" stroke="#7aa5f5" stroke-width="4" opacity="1" ></rect></g>
+<rect x="232" y="80" width="188" height="140" rx="10" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<rect x="232" y="80" width="188" height="8" rx="4" fill="#7d55c7"/>
+<text xml:space="preserve" x="326" y="118" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">2  Sizes and tensors</text>
+<text xml:space="preserve" x="326" y="148" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">3D input, 4D kernels,</text>
+<text xml:space="preserve" x="326" y="167" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">3D output</text>
+<text xml:space="preserve" x="326" y="203" font-size="13" fill="#b596f2" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Lecture 010</text>
+<line x1="421" y1="150" x2="438" y2="150" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><rect x="229" y="77" width="194" height="146" rx="12" fill="none" stroke="#b596f2" stroke-width="4" opacity="1" ></rect></g>
+<rect x="440" y="80" width="188" height="140" rx="10" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<rect x="440" y="80" width="188" height="8" rx="4" fill="#12a58c"/>
+<text xml:space="preserve" x="534" y="118" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">3  Vanilla ConvNet</text>
+<text xml:space="preserve" x="534" y="148" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">feature block + decision</text>
+<text xml:space="preserve" x="534" y="167" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">block, MNIST in Keras</text>
+<text xml:space="preserve" x="534" y="203" font-size="13" fill="#35d0b4" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Lecture 011</text>
+<line x1="629" y1="150" x2="646" y2="150" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><rect x="437" y="77" width="194" height="146" rx="12" fill="none" stroke="#35d0b4" stroke-width="4" opacity="1" ></rect></g>
+<rect x="648" y="80" width="188" height="140" rx="10" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<rect x="648" y="80" width="188" height="8" rx="4" fill="#e8871e"/>
+<text xml:space="preserve" x="742" y="118" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">4  Hyperparameters</text>
+<text xml:space="preserve" x="742" y="148" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">padding, stride, pooling,</text>
+<text xml:space="preserve" x="742" y="167" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">why it is efficient</text>
+<text xml:space="preserve" x="742" y="203" font-size="13" fill="#f6a54c" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Lectures 012 – 013</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><rect x="645" y="77" width="194" height="146" rx="12" fill="none" stroke="#f6a54c" stroke-width="4" opacity="1" ></rect></g>
+<rect x="20" y="260" width="820" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="288" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">What does a filter do, and how do we learn its weights instead of designing them?</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="288" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">What shapes go in, what shapes come out, and how many weights is that?</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="288" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Stack the pieces into the simplest complete image classifier</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="288" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Which choices does the designer make, and what does each one cost?</text></g>
+</svg>

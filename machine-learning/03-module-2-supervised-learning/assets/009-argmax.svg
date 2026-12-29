@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" aria-labelledby="t d">
+<title id="t">From ten probabilities to one answer: argmax</title><desc id="d">Bar chart of the ten output probabilities from the slide. The largest is at position 3.</desc>
+<defs></defs>
+<rect width="860" height="400" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">From ten probabilities to one answer: argmax</text>
+<rect x="70" y="211.458" width="40" height="88.5422" rx="4" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="90" y="203.458" font-size="13" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.08</text>
+<text xml:space="preserve" x="90" y="322" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0</text>
+<rect x="126" y="219.229" width="40" height="80.7709" rx="4" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="146" y="211.229" font-size="13" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.07</text>
+<text xml:space="preserve" x="146" y="322" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1</text>
+<rect x="182" y="195.804" width="40" height="104.196" rx="4" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="202" y="187.804" font-size="13" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.09</text>
+<text xml:space="preserve" x="202" y="322" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">2</text>
+<rect x="238" y="100.31" width="40" height="199.69" rx="4" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="258" y="92.3101" font-size="13" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.17</text>
+<text xml:space="preserve" x="258" y="322" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">3</text>
+<rect x="294" y="209.257" width="40" height="90.7425" rx="4" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="314" y="201.257" font-size="13" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.08</text>
+<text xml:space="preserve" x="314" y="322" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">4</text>
+<rect x="350" y="192.469" width="40" height="107.531" rx="4" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="370" y="184.469" font-size="13" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.09</text>
+<text xml:space="preserve" x="370" y="322" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">5</text>
+<rect x="406" y="207.217" width="40" height="92.7829" rx="4" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="426" y="199.217" font-size="13" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.08</text>
+<text xml:space="preserve" x="426" y="322" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">6</text>
+<rect x="462" y="185.842" width="40" height="114.158" rx="4" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="482" y="177.842" font-size="13" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.10</text>
+<text xml:space="preserve" x="482" y="322" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">7</text>
+<rect x="518" y="186.182" width="40" height="113.818" rx="4" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="538" y="178.182" font-size="13" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.10</text>
+<text xml:space="preserve" x="538" y="322" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">8</text>
+<rect x="574" y="142.232" width="40" height="157.768" rx="4" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="594" y="134.232" font-size="13" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.14</text>
+<text xml:space="preserve" x="594" y="322" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">9</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><rect x="238" y="100.31" width="40" height="199.69" rx="4" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="650" y="130" font-size="18" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">max(p)</text><text xml:space="preserve" x="650" y="160" font-size="20" fill="#f27a74" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">→ 0.17</text><text xml:space="preserve" x="650" y="184" font-size="13" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">how sure, not which digit</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="650" y="130" font-size="18" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">argmax(p)</text><text xml:space="preserve" x="650" y="160" font-size="24" fill="#7fd073" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">→ 3</text><text xml:space="preserve" x="650" y="184" font-size="13" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">the position: the digit</text></g>
+<rect x="20" y="336" width="820" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="364" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">network.predict returns one probability per digit; they add up to 1</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="364" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">max gives the largest probability itself</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="364" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">argmax gives its position, and that is the predicted class</text></g>
+</svg>

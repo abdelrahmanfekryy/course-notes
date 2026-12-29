@@ -1,0 +1,3353 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Study notes with animated figures on machine learning, AI and game development">
+      
+      
+      
+        <link rel="canonical" href="https://abdelrahmanfekryy.github.io/course-notes/machine-learning/02-module-1-introduction-to-ai/005-how-ai-works/">
+      
+      
+        <link rel="prev" href="../004-ai-and-society/">
+      
+      
+        <link rel="next" href="../../03-module-2-supervised-learning/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>005 · How AI works - Course notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../../static/katex/katex.min.css">
+    
+      <link rel="stylesheet" href="../../../static/site.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#005--how-ai-works" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="Course notes" class="md-header__button md-logo" aria-label="Course notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 4v6l-2-2-2 2V4H9v16h10V4zM3 7V5h2V4a2 2 0 0 1 2-2h12c1.05 0 2 .95 2 2v16c0 1.05-.95 2-2 2H7c-1.05 0-2-.95-2-2v-1H3v-2h2v-4H3v-2h2V7zm2-2v2h2V5zm0 14h2v-2H5zm0-6h2v-2H5z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Course notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              005 · How AI works
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="amber"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-orange"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/abdelrahmanfekryy/course-notes" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    course-notes
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Machine learning and AI
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../godot-multiplayer/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Game development
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  About
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Course notes" class="md-nav__button md-logo" aria-label="Course notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 4v6l-2-2-2 2V4H9v16h10V4zM3 7V5h2V4a2 2 0 0 1 2-2h12c1.05 0 2 .95 2 2v16c0 1.05-.95 2-2 2H7c-1.05 0-2-.95-2-2v-1H3v-2h2v-4H3v-2h2V7zm2-2v2h2V5zm0 14h2v-2H5zm0-6h2v-2H5z"/></svg>
+
+    </a>
+    Course notes
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/abdelrahmanfekryy/course-notes" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    course-notes
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Machine learning and AI
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Machine learning and AI
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practical Machine Learning
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_1" id="__nav_2_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Practical Machine Learning
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../01-introduction/001-introduction/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 · Introduction
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 · Module 1 Introduction to AI
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_1_3" id="__nav_2_1_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_1_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_1_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    2 · Module 1 Introduction to AI
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../002-what-is-ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    002 · What is AI?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../003-working-in-an-ai-team/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    003 · Working in an AI team
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../004-ai-and-society/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    004 · AI and society
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    005 · How AI works
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    005 · How AI works
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-function-approximation-and-the-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Function approximation and the model
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Function approximation and the model">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#classification-and-regression" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classification and regression
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-a-decision-you-already-make-features-and-weights" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. A decision you already make: features and weights
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. A decision you already make: features and weights">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#two-design-decisions-before-any-data-exists" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Two design decisions, before any data exists
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Features
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weights" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Weights
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#in-symbols" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        In symbols
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#this-is-a-linear-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        This is a linear model
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-semantic-gap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. The semantic gap
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. The semantic gap">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-gap-in-text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The gap in text
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-invariant-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Invariant features
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-rules-machine-learning-deep-learning-who-decides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Rules, machine learning, deep learning: who decides?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Rules, machine learning, deep learning: who decides?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#rule-based-too-many-cases" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rule-based: too many cases
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#this-is-how-a-child-learns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        This is how a child learns
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#back-to-the-survey-two-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Back to the survey: two questions
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-how-machine-learning-finds-the-weights" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. How machine learning finds the weights
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. How machine learning finds the weights">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#drawing-the-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Drawing the data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-bias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The bias
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#many-models-which-one-is-best" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Many models: which one is best?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-optimizer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The optimizer
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-four-ingredients-of-supervised-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The four ingredients of supervised learning
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-better-features-by-hand" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Better features by hand
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-how-deep-learning-finds-the-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. How deep learning finds the features
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. How deep learning finds the features">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-same-on-a-face" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The same on a face
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-why-representation-matters-so-much" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Why representation matters so much
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-what-deep-means" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. What "deep" means
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. What &#34;deep&#34; means">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ai-machine-learning-deep-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI, machine learning, deep learning
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-why-now" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Why now?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-three-ways-of-learning-and-transfer-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Three ways of learning, and transfer learning
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. Three ways of learning, and transfer learning">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#transfer-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transfer learning
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-where-does-data-science-fit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Where does data science fit?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#module-1-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Module 1 summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#assignment-1-from-the-slides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Assignment 1 (from the slides)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../03-module-2-supervised-learning/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 · Module 2 Supervised Learning
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../04-module-3-universal-supervised-machine-learning-process/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4 · Module 3 Universal Supervised Machine Learning Process
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../05-module-4-machine-learning-meta-algorithms/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5 · Module 4 Machine Learning Meta Algorithms
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../06-module-5-unsupervised-learning/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6 · Module 5 Unsupervised Learning
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../computer-vision/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deep Learning for Computer Vision
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../vision-transformers/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Transformers in Computer Vision
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../nlp/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deep Learning for NLP
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../genai-basics/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basics of Practical GenAI
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../multimodal-rag/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Multimodal GenAI RAG Apps
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../genai-advanced/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced Practical GenAI
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../generative-ai/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generative AI: the Next Frontier
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../reinforcement-learning/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reinforcement Learning
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../ml-deployment/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment of ML Models
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    
+  
+  
+  
+    <a href="../../../godot-multiplayer/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game development
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-function-approximation-and-the-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Function approximation and the model
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Function approximation and the model">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#classification-and-regression" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classification and regression
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-a-decision-you-already-make-features-and-weights" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. A decision you already make: features and weights
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. A decision you already make: features and weights">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#two-design-decisions-before-any-data-exists" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Two design decisions, before any data exists
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Features
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weights" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Weights
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#in-symbols" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        In symbols
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#this-is-a-linear-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        This is a linear model
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-semantic-gap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. The semantic gap
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. The semantic gap">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-gap-in-text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The gap in text
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-invariant-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Invariant features
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-rules-machine-learning-deep-learning-who-decides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Rules, machine learning, deep learning: who decides?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Rules, machine learning, deep learning: who decides?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#rule-based-too-many-cases" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rule-based: too many cases
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#this-is-how-a-child-learns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        This is how a child learns
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#back-to-the-survey-two-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Back to the survey: two questions
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-how-machine-learning-finds-the-weights" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. How machine learning finds the weights
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. How machine learning finds the weights">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#drawing-the-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Drawing the data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-bias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The bias
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#many-models-which-one-is-best" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Many models: which one is best?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-optimizer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The optimizer
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-four-ingredients-of-supervised-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The four ingredients of supervised learning
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-better-features-by-hand" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Better features by hand
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-how-deep-learning-finds-the-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. How deep learning finds the features
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. How deep learning finds the features">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-same-on-a-face" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The same on a face
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-why-representation-matters-so-much" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Why representation matters so much
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-what-deep-means" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. What "deep" means
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. What &#34;deep&#34; means">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ai-machine-learning-deep-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI, machine learning, deep learning
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-why-now" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Why now?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-three-ways-of-learning-and-transfer-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Three ways of learning, and transfer learning
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. Three ways of learning, and transfer learning">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#transfer-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transfer learning
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-where-does-data-science-fit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Where does data science fit?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#module-1-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Module 1 summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#assignment-1-from-the-slides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Assignment 1 (from the slides)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="005--how-ai-works">005 · How AI works<a class="headerlink" href="#005--how-ai-works" title="Permanent link">&para;</a></h1>
+<p>So far we discussed <em>what</em> AI is and what to watch out for. Now we go into the <strong>how</strong>: we open the model and look inside. This is the longest lecture of the module, and it introduces almost every idea the rest of the course builds on.</p>
+<p><strong>Contents</strong></p>
+<ol>
+<li><a href="#1-function-approximation-and-the-model">Function approximation and the model</a></li>
+<li><a href="#2-a-decision-you-already-make-features-and-weights">A decision you already make: features and weights</a></li>
+<li><a href="#3-the-semantic-gap">The semantic gap</a></li>
+<li><a href="#4-invariant-features">Invariant features</a></li>
+<li><a href="#5-rules-machine-learning-deep-learning-who-decides">Rules, machine learning, deep learning: who decides?</a></li>
+<li><a href="#6-how-machine-learning-finds-the-weights">How machine learning finds the weights</a></li>
+<li><a href="#7-better-features-by-hand">Better features by hand</a></li>
+<li><a href="#8-how-deep-learning-finds-the-features">How deep learning finds the features</a></li>
+<li><a href="#9-why-representation-matters-so-much">Why representation matters so much</a></li>
+<li><a href="#10-what-deep-means">What &quot;deep&quot; means</a></li>
+<li><a href="#11-why-now">Why now?</a></li>
+<li><a href="#12-three-ways-of-learning-and-transfer-learning">Three ways of learning, and transfer learning</a></li>
+<li><a href="#13-where-does-data-science-fit">Where does data science fit?</a></li>
+</ol>
+<hr />
+
+
+<h2 id="1-function-approximation-and-the-model">1. Function approximation and the model<a class="headerlink" href="#1-function-approximation-and-the-model" title="Permanent link">&para;</a></h2>
+<p>AI can do a simple mapping from <span class="katex-src">\(X\)</span> to <span class="katex-src">\(y\)</span>. We now call this mapping <strong>function approximation</strong>, <span class="katex-src">\(y = f(X)\)</span>.</p>
+<p>Why <em>approximation</em>? Because we do not have the <strong>true function</strong>. For distance, time and speed we have the exact rule. Here we do not, so we approximate it.</p>
+<p>The technical name for this approximating function is the <strong>model</strong>. The model is the computer's idea of the relation between input and output. In supervised learning we are <em>given</em> <span class="katex-src">\(X\)</span> and <span class="katex-src">\(y\)</span>, and we want to obtain the model. The model <em>is</em> the rules.</p>
+
+
+<h3 id="classification-and-regression">Classification and regression<a class="headerlink" href="#classification-and-regression" title="Permanent link">&para;</a></h3>
+<figure><img loading="lazy" src="../assets/005-classification-regression.svg" alt="Classification and regression" /></figure>
+<p><strong>Classification</strong> chooses one of a limited number of outputs. If I ask who is in the picture, I must know the options in advance: Ahmed, Mohamed or Hassan. No name from outside the list, and nothing &quot;in between&quot;. The output is a <strong>discrete</strong> or <strong>categorical</strong> value, one of <span class="katex-src">\(k\)</span> categories.</p>
+<p><strong>Regression</strong> outputs a <strong>continuous</strong> value. The input can be the same kind, structured or unstructured. From the data of many houses (floor space, rooms, lot size…) and their prices, we learn to estimate the price of a new house. It could be 100 thousand, 101 thousand, or 101 and a half.</p>
+<p><strong>Why &quot;supervised&quot;?</strong> Because you must have both <span class="katex-src">\(X\)</span> <em>and</em> <span class="katex-src">\(y\)</span>, the data and the answers, in order to learn. In unsupervised learning, below, <span class="katex-src">\(y\)</span> is not required.</p>
+
+
+<h2 id="2-a-decision-you-already-make-features-and-weights">2. A decision you already make: features and weights<a class="headerlink" href="#2-a-decision-you-already-make-features-and-weights" title="Permanent link">&para;</a></h2>
+<p>We use the idea of supervised learning in daily life without noticing. The instructor's example: before giving a course, I want to know the background of the participants, so I send out a <strong>survey</strong> with yes/no questions. Do you know linear algebra and matrices? Differentiation and the chain rule? Overfitting and underfitting? For each person I want to decide: <strong>does this person know machine learning or not?</strong></p>
+
+
+<h3 id="two-design-decisions-before-any-data-exists">Two design decisions, before any data exists<a class="headerlink" href="#two-design-decisions-before-any-data-exists" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Which questions do I ask?</strong> I choose them before sending the survey.</li>
+<li><strong>What do I want out of it?</strong> The objective. Here it is &quot;knows machine learning, yes or no&quot;.</li>
+</ol>
+<p>&quot;Yes or no&quot; has two categories, so this is <strong>binary classification</strong>. If I asked <em>how much</em> they know, say 80% or 90.5%, it would be <strong>regression</strong>.</p>
+<p>It is the same when you buy a phone. You are choosing between Samsung and Apple, and you first set your criteria. With several candidate models instead of two, it becomes <strong>multi-class classification</strong>.</p>
+
+
+<h3 id="features">Features<a class="headerlink" href="#features" title="Permanent link">&para;</a></h3>
+<p>The criteria, or questions, are called <strong>features</strong>: the characteristics on which you base the output. This word will stay with us for the entire course. Do not confuse:</p>
+<ul>
+<li>the <strong>features</strong>: <em>which</em> questions we ask;</li>
+<li>the <strong>feature values</strong>, or <strong>feature vector</strong>: the actual answers of one person.</li>
+</ul>
+<p>The first person is described by seven numbers, for example <span class="katex-src">\([1,0,0,0,0,0,1]\)</span>, and the second by <span class="katex-src">\([1,1,1,1,1,0,1]\)</span>. Since I defined the questions, I know what each number means. That is what we called <em>structured data</em>.</p>
+
+
+<h3 id="weights">Weights<a class="headerlink" href="#weights" title="Permanent link">&para;</a></h3>
+<p>Are all questions equally important? No. &quot;Do you know overfitting and underfitting?&quot; is a specialised machine learning term. Someone who knows it probably knows more machine learning than someone who only knows linear algebra. So each question has an <strong>importance</strong>, and that number is the <strong>weight</strong>.</p>
+<p>If someone answers yes to everything except the last question, but the last question has a very large weight, the result may still be &quot;does not know&quot;. So we cannot simply count the answers. We need the <strong>weighted sum</strong>: multiply each answer by its weight, and add.</p>
+<figure><img loading="lazy" src="../assets/005-weighted-score.svg" alt="Weighted score" /></figure>
+<blockquote>
+<p>The weights in the figure are an example chosen for these notes. They are not from the video.</p>
+</blockquote>
+<p>The same goes for the phones. Samsung scores 9 out of 10 on price and Apple 8. Do I add the numbers as they are? No, because price may matter more to me than speed. So I multiply by my weights, get one <strong>score</strong> per phone, and buy the one with the higher score.</p>
+
+
+<h3 id="in-symbols">In symbols<a class="headerlink" href="#in-symbols" title="Permanent link">&para;</a></h3>
+<p>From the slides, for person <span class="katex-src">\(i\)</span> and question <span class="katex-src">\(j\)</span>:</p>
+<p><span class="katex-src">\[s^i = \sum_{j=1}^{N} w_j \, q^i_j\]</span></p>
+<p>This score can take any value, so it is better to <strong>normalise</strong> it. Divide by the sum of the weights, and divide each answer by its range <span class="katex-src">\(L_j\)</span> (1 for yes/no questions, or the maximum for a scale):</p>
+<p><span class="katex-src">\[s^i = \sum_{j=1}^{N} \frac{w_j}{\sum_{k=1}^{N} w_k} \cdot \frac{q^i_j}{L_j}\]</span></p>
+<p>Now the score lies between 0 and 1. If all weights are equal, it is simply the average of the normalised answers.</p>
+<p>The score is a <em>continuous</em> number, but I want yes or no, so I need a <strong>threshold</strong>, for example 0.5:</p>
+<p><span class="katex-src">\[y^i = \begin{cases}1 &amp; s^i &gt; 0.5\\ 0 &amp; \text{otherwise}\end{cases}\]</span></p>
+
+
+<h3 id="this-is-a-linear-model">This is a linear model<a class="headerlink" href="#this-is-a-linear-model" title="Permanent link">&para;</a></h3>
+<p>It consists only of multiplying and adding. There are no squares and no sine or cosine, so it is a <strong>linear equation</strong>, and we call it a <strong>linear model</strong>. It is the first and simplest model we meet, and it already solves many problems.</p>
+<p><strong>There is no learning here yet.</strong> I chose the questions, the weights and the threshold from my own experience. But what if this is the first course I ever teach and I do not know how important each question is? Or even which questions to ask?</p>
+
+
+<h2 id="3-the-semantic-gap">3. The semantic gap<a class="headerlink" href="#3-the-semantic-gap" title="Permanent link">&para;</a></h2>
+<p>In the survey each number has a clear meaning. That is not always so. Take images.</p>
+<p>An image is represented by numbers, the <strong>intensity</strong> at each position in space. One number for the pixel in the top left corner, one for the top right, and so on. For colour we have three such matrices, red, green and blue, and mixing the three gives any other colour. So an image is a three-dimensional matrix: width × length × number of colours.</p>
+<p>That is what the <strong>computer sees</strong>. But we humans do not see these numbers and do not care about them. What we want the computer to know is: <strong>this is a cat</strong>.</p>
+<figure><img loading="lazy" src="../assets/005-semantic-gap.svg" alt="Semantic gap" /></figure>
+<p>The large difference between what the computer sees and what we want it to see is the <strong>semantic gap</strong>. It also exists in the table: the computer sees ones and zeros, while we want &quot;knows machine learning&quot;. But in images the gap is much bigger, because pixels are <strong>very sensitive to variations</strong>:</p>
+<div class="md-typeset__scrollwrap"><div class="md-typeset__table"><table>
+<thead>
+<tr>
+<th>Variation</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Viewpoint</strong></td>
+<td>The camera moves. All pixels change, but it is the same cat</td>
+</tr>
+<tr>
+<td><strong>Illumination</strong></td>
+<td>The light changes. The pixels are completely different</td>
+</tr>
+<tr>
+<td><strong>Deformation</strong></td>
+<td>The cat sits, stretches or lies on its back. Still a cat</td>
+</tr>
+<tr>
+<td><strong>Occlusion</strong></td>
+<td>Only the tail or part of the face is visible. We still know there is a cat</td>
+</tr>
+</tbody>
+</table></div></div>
+<p>If I showed you only the numbers and hid the picture, you would not know it was a cat either. That is the computer's situation. <strong>The whole aim of machine learning and AI is to close this gap.</strong></p>
+<blockquote class="box warning">
+<p><strong>Correction to the video.</strong> The instructor says white is 0 and black is 255. In the usual 8-bit representation it is the other way round: <strong>0 is black and 255 is white</strong>. (Unsigned 8-bit integers, as he says.)</p>
+</blockquote>
+
+
+<h3 id="the-gap-in-text">The gap in text<a class="headerlink" href="#the-gap-in-text" title="Permanent link">&para;</a></h3>
+<p>The same problem exists in text. We want a function that takes a word and says whether it means &quot;cat&quot;:</p>
+<div class="highlight"><pre><code><span class="k">def</span> <span class="nf">is_cat</span><span class="p">(</span><span class="n">word</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">word</span> <span class="o">==</span> <span class="s1">&#39;cat&#39;</span>
+
+<span class="n">is_cat</span><span class="p">(</span><span class="s1">&#39;cat&#39;</span><span class="p">)</span>   <span class="c1"># True</span>
+<span class="n">is_cat</span><span class="p">(</span><span class="s1">&#39;Cat&#39;</span><span class="p">)</span>   <span class="c1"># False</span>
+</code></pre></div>
+<p>To the computer a word is a sequence of characters. A capital C breaks the rule, although it is the same thing. It is just like the camera moving in the image.</p>
+<p>We could list the cases: <code>word in ['cat', 'Cat', 'CAT', …]</code>. That solves a few. But then someone enters a synonym such as <em>kitten</em>. And what if I also consider a lion to be a cat, since it is in the same family? The cases never end. The core problem is that <strong>the input varies</strong>.</p>
+
+
+<h2 id="4-invariant-features">4. Invariant features<a class="headerlink" href="#4-invariant-features" title="Permanent link">&para;</a></h2>
+<p>The key idea: find <strong>invariant features</strong>, characteristics that are <em>not affected</em> by the changes in the input.</p>
+<p>For the text example, instead of listing upper and lower case variants, convert everything to lower case first and compare once:</p>
+<div class="highlight"><pre><code><span class="k">def</span> <span class="nf">is_cat</span><span class="p">(</span><span class="n">word</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">word</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="o">==</span> <span class="s1">&#39;cat&#39;</span>
+</code></pre></div>
+<figure><img loading="lazy" src="../assets/005-invariant-text.svg" alt="Invariant feature in text" /></figure>
+<p>It is a simple feature, but it no longer cares about capital letters.</p>
+<p>The gap between a real-world signal and what the computer should understand is an old problem in signal processing. Sound vibrations enter the microphone and are turned into digital levels by an <strong>analog-to-digital converter</strong>. Light falls on a sensitive material in the camera and becomes digital signals.</p>
+<p>For the cat images, instead of the pixels, ask: <em>where are the ears? the eyes? the tail?</em> If I find any of these, I say &quot;cat&quot;. Now the light is no longer a problem.</p>
+<figure><img loading="lazy" src="../assets/005-invariant-parts.svg" alt="Look for parts" /></figure>
+<p>But suppose I chose only the eyes, and in one picture they are hidden. I add the ears. In another only the tail is visible, so I add the tail. The game comes down to two questions:</p>
+<ol>
+<li>What are the <strong>invariant features</strong>, those not affected by all these variations?</li>
+<li>What is the right <strong>set</strong> of features? When designing them I may forget one, like the tail, and get cases wrong until I correct myself.</li>
+</ol>
+<p>This is what drives machine learning and deep learning.</p>
+
+
+<h2 id="5-rules-machine-learning-deep-learning-who-decides">5. Rules, machine learning, deep learning: who decides?<a class="headerlink" href="#5-rules-machine-learning-deep-learning-who-decides" title="Permanent link">&para;</a></h2>
+<h3 id="rule-based-too-many-cases">Rule-based: too many cases<a class="headerlink" href="#rule-based-too-many-cases" title="Permanent link">&para;</a></h3>
+<p>Say we want to recognise a face using rules. A naive rule: &quot;if the face has this length and width, it is this person&quot;. It breaks immediately. Same face, different <strong>scale</strong>. Fine, we handle scale. Then the <strong>pose</strong> changes. Then colours, then clutter. There are too many cases to encode as <code>if</code>–<code>else</code>. Such problems were tackled with rule-based AI, with strong limitations, and that is one reason AI was not widespread.</p>
+<p>So: <strong>let us learn the rule.</strong></p>
+<figure><img loading="lazy" src="../assets/005-who-decides.svg" alt="Who decides" /></figure>
+<p><strong>Rule-based AI.</strong> <em>I</em> write the rules: &quot;if pixel 1 has this value and pixel 2 that value, it is a cat&quot;. We saw that this does not work.</p>
+<p><strong>Machine learning.</strong> <em>I</em> decide the <strong>features</strong>, and leave the <strong>weights</strong> to the algorithm. This is <strong>manual feature engineering</strong>.</p>
+<p>For the cat, instead of raw pixels, look at the <strong>edges</strong>, the places where the intensity changes. They are less sensitive to light, or to whether the image is colour or black and white. The viewpoint can still change them, so look further, for instance at <strong>corners</strong>: a corner pointing down may be the chin, a sideways one the side of the eye, one pointing up an ear. From that decision on, the problem has become <em>the same as the survey table</em>: known features, unknown weights.</p>
+<p><strong>Deep learning.</strong> Why should I go to the trouble of choosing the features? How do I know they are right, and what if I forget the tail? Leave that to the algorithm as well. Deep learning tells you <strong>what the good features are</strong> <em>and</em> their weights.</p>
+<div class="md-typeset__scrollwrap"><div class="md-typeset__table"><table>
+<thead>
+<tr>
+<th></th>
+<th>Features</th>
+<th>Weights</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rule-based AI</td>
+<td>human</td>
+<td>human</td>
+</tr>
+<tr>
+<td>Machine learning</td>
+<td>human</td>
+<td><strong>learned</strong></td>
+</tr>
+<tr>
+<td>Deep learning</td>
+<td><strong>learned</strong></td>
+<td><strong>learned</strong></td>
+</tr>
+</tbody>
+</table></div></div>
+
+
+<h3 id="this-is-how-a-child-learns">This is how a child learns<a class="headerlink" href="#this-is-how-a-child-learns" title="Permanent link">&para;</a></h3>
+<p>Nobody tells a child &quot;if you see an ear of this colour and a nose of that colour, it is a cat&quot;. You say: this is a cat, this is a dog. The child looks, and forms a <strong>mental image</strong>, the distinguishing characteristics of cats. Then they match those characteristics to any new image. A cat of a breed they have never seen may confuse them, unless it has the characteristics they are used to. The mental image <em>is</em> the features. That is why deep learning is often compared to the human brain.</p>
+
+
+<h3 id="back-to-the-survey-two-questions">Back to the survey: two questions<a class="headerlink" href="#back-to-the-survey-two-questions" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>How do I find the weights and the threshold?</strong> Machine learning answers this. It looks at your past: last year you bought phones with these specifications at this price, and did not buy those. From that it learns whether price or processor matters more to you.</li>
+<li><strong>How do I decide on the questions?</strong> Deep learning answers this, or more precisely: <em>how to use</em> these questions internally, inside its layers. It will not tell you which columns to put in your table. It tells you how to combine the columns you have in order to obtain the best output.</li>
+</ol>
+<p>The slide sums it up: if you set the weights &quot;by experience or a predefined rule&quot;, you are doing rule-based AI. If the answer is &quot;we learn them&quot;, you are doing machine learning.</p>
+
+
+<h2 id="6-how-machine-learning-finds-the-weights">6. How machine learning finds the weights<a class="headerlink" href="#6-how-machine-learning-finds-the-weights" title="Permanent link">&para;</a></h2>
+<p>Let us get a little more technical. Take only <strong>two</strong> features, <span class="katex-src">\(x_1\)</span> and <span class="katex-src">\(x_2\)</span>, and combine them linearly as before:</p>
+<p><span class="katex-src">\[\text{score} = a\,x_1 + b\,x_2\]</span></p>
+
+
+<h3 id="drawing-the-data">Drawing the data<a class="headerlink" href="#drawing-the-data" title="Permanent link">&para;</a></h3>
+<p>Suppose each answer is on a scale from 1 to 5. Person 1 answered (1, 4), person 2 answered (2, 3), person 10 answered (5, 1). Each person is <strong>one point</strong> in the plane.</p>
+<p>And the colours? To learn, I need the true answer. So I also gave these people a <strong>test</strong>, corrected it, and now know who really knows machine learning. Those who do are drawn black, the others white (purple and white in the figure). That is the <strong>label</strong>.</p>
+<p>The goal: next time I give no test. I only ask the survey questions, and the answers tell me the category. For that I need a <strong>line</strong> such that points on one side belong to one class and points on the other side to the other.</p>
+
+
+<h3 id="the-bias">The bias<a class="headerlink" href="#the-bias" title="Permanent link">&para;</a></h3>
+<p>There is a problem with <span class="katex-src">\(a x_1 + b x_2\)</span>. Set <span class="katex-src">\(x_1 = 0\)</span> and <span class="katex-src">\(x_2 = 0\)</span> and you always get 0. So the line <strong>always passes through the origin</strong>, whatever <span class="katex-src">\(a\)</span> and <span class="katex-src">\(b\)</span> are. To move it away we must add a term that is not multiplied by any feature:</p>
+<p><span class="katex-src">\[\text{score} = w_1 x_1 + w_2 x_2 + w_0\]</span></p>
+<figure><img loading="lazy" src="../assets/005-bias.svg" alt="Bias" /></figure>
+<p><span class="katex-src">\(w_0\)</span> is the <strong>bias</strong>. Mathematically it moves the line away from the origin. In meaning, it represents your <strong>prior knowledge</strong>: what I assume about someone <em>before</em> they answer anything. Even if all answers are zero, I still have some information, such as &quot;they have surely heard of machine learning at least once&quot;.</p>
+<p>With <span class="katex-src">\(n\)</span> features:</p>
+<p><span class="katex-src">\[\text{score} = \sum_{i=1}^{n} w_i x_i + w_0\]</span></p>
+<blockquote class="box note">
+<p><strong>Precision note.</strong> This &quot;bias&quot; is a term in the model. It is different from the <em>bias</em> (unfairness) of the previous lecture, and from the bias in &quot;bias and variance&quot;, which comes later.</p>
+</blockquote>
+
+
+<h3 id="many-models-which-one-is-best">Many models: which one is best?<a class="headerlink" href="#many-models-which-one-is-best" title="Permanent link">&para;</a></h3>
+<p>Is there only one line that separates the two groups? No, there are <strong>infinitely many</strong>. Each time you change the weights you get another line, which means <strong>another model</strong>. So we do not have one model but a <strong>family of models</strong>, and the job of machine learning is to choose among them.</p>
+<figure><img loading="lazy" src="../assets/005-search-best-line.svg" alt="Searching for the best line" /></figure>
+<p>To choose, we need a <strong>criterion</strong>: the <strong>loss</strong>, a measure of error. Lower is better.</p>
+<p><strong>First idea: count the mistakes.</strong> The green line puts many points on the wrong side, so its loss is large. The red and the blue line both make 0 mistakes, so the loss is 0 for both.</p>
+<p>But they are not equally good. The blue line passes very close to one of the points. If that point moved slightly, it would be on the wrong side. Counting mistakes cannot tell red from blue.</p>
+<p><strong>Better idea: use the distance</strong> of the points from the line. Now red is better than blue.</p>
+<blockquote class="box tip">
+<p><strong>Added detail.</strong> The points and the three lines in the figure are made up for these notes, following the drawing in the video; the mistakes and distances are computed from them. The &quot;distance&quot; idea returns in Module 2 as the <em>margin</em> of support vector machines.</p>
+</blockquote>
+
+
+<h3 id="the-optimizer">The optimizer<a class="headerlink" href="#the-optimizer" title="Permanent link">&para;</a></h3>
+<p>Something has to try the models, evaluate the loss, and say &quot;model 1 is better than model 2&quot;. That is the <strong>optimizer</strong>. The simplest approach would be to try every possible value of <span class="katex-src">\(w_0\)</span>, <span class="katex-src">\(w_1\)</span>, <span class="katex-src">\(w_2\)</span> from zero to infinity. It never does that; it searches in a <em>smart</em> way, which we will study in detail. Its goal is to <strong>minimise the loss</strong>.</p>
+
+
+<h3 id="the-four-ingredients-of-supervised-learning">The four ingredients of supervised learning<a class="headerlink" href="#the-four-ingredients-of-supervised-learning" title="Permanent link">&para;</a></h3>
+<p>This is very important and stays with us:</p>
+<ol>
+<li><strong>Data</strong>, <span class="katex-src">\(X\)</span> and <span class="katex-src">\(y\)</span>. The most important one.</li>
+<li><strong>Model</strong>, defined by its weights. Here a linear model; many other types follow.</li>
+<li><strong>Loss</strong>, the criterion used to compare models.</li>
+<li><strong>Optimizer</strong>, which uses the loss to change the model intelligently.</li>
+</ol>
+<p>Finding the <strong>best model</strong> and finding the <strong>best weights</strong> are exactly the same thing.</p>
+
+
+<h2 id="7-better-features-by-hand">7. Better features by hand<a class="headerlink" href="#7-better-features-by-hand" title="Permanent link">&para;</a></h2>
+<p>What are the features for an image? The slide gives a rule: feeding raw pixels means deep learning; defining specific features yourself means machine learning. Here is a traditional pipeline (built with OpenCV in the lab), where <em>you</em> design the features.</p>
+<figure><img loading="lazy" src="../assets/005-hand-made-features.svg" alt="Hand-made features" /></figure>
+<ul>
+<li><strong>Pixels.</strong> Very noisy; any variation changes them.</li>
+<li><strong>Edges.</strong> They show where the eyes and ears are.</li>
+<li><strong>Dilation.</strong> Like a drop of ink spreading on paper: where there is an edge, thicken it. The eyes become very clear. In exchange, the details inside the eye disappear, and that is fine. It is called <strong>abstraction</strong>: I care about the eye as a whole, not the pupil.</li>
+<li><strong>Contours.</strong> Draw the boundaries around these features. They describe the characteristic outline of the object.</li>
+</ul>
+<p>Moving along, we abstract more and more, and the features change less when the input varies. <strong>That is your job when you do machine learning: design good features that are affected as little as possible by changes in the input.</strong></p>
+
+
+<h2 id="8-how-deep-learning-finds-the-features">8. How deep learning finds the features<a class="headerlink" href="#8-how-deep-learning-finds-the-features" title="Permanent link">&para;</a></h2>
+<p>Deep learning still needs an input. How does it produce good features from it? A toy example: predict the <strong>demand</strong> for a product from its price, shipping cost, marketing and material.</p>
+<p>We could build one linear model directly from <span class="katex-src">\(X\)</span> to <span class="katex-src">\(y\)</span>. But let us be smarter:</p>
+<figure><img loading="lazy" src="../assets/005-neurons-demand.svg" alt="Neurons create features" /></figure>
+<ul>
+<li><strong>Affordability.</strong> If the price is high, or the shipping cost is high, people cannot afford the product. Combine both into a <em>new feature</em>.</li>
+<li><strong>Awareness.</strong> The product may be affordable, but do people know about it? Mostly affected by marketing.</li>
+<li><strong>Perceived quality.</strong> Affected most by the material, somewhat by the price, and also by marketing, which can make people <em>feel</em> that the quality is high.</li>
+</ul>
+<p>These three new features were created from the original ones and predict the demand better. Each combines the inputs with certain weights, and <strong>the algorithm decides these weights, not me</strong>. A last step then combines the new features into the output.</p>
+<p>These intermediate units are called <strong>neurons</strong>. They light up when the feature they look for is present in the input, as nerve cells fire when you see or hear something you know. To hold them, we had to insert a <strong>layer</strong> between <span class="katex-src">\(X\)</span> and <span class="katex-src">\(y\)</span>.</p>
+<p><strong>The survey again.</strong> Instead of predicting directly from &quot;knows linear algebra&quot; and &quot;knows differentiation&quot;, combine the two into &quot;knows <strong>mathematics</strong>&quot;. Combine &quot;has heard of batch size&quot; and &quot;has heard of gradient descent&quot; into &quot;has heard of <strong>machine learning</strong>&quot;. These are more <em>abstract</em> and are better predictors than the original questions.</p>
+<p>Note that I did give it features, or pixels for an image. It does not start from nothing. It <strong>transforms</strong> the input features into better ones in order to close the semantic gap.</p>
+
+
+<h3 id="the-same-on-a-face">The same on a face<a class="headerlink" href="#the-same-on-a-face" title="Permanent link">&para;</a></h3>
+<figure><img loading="lazy" src="../assets/005-layers-close-the-gap.svg" alt="Layers close the gap" /></figure>
+<p>Layer 1 finds edges: horizontal, vertical and slanted. Layer 2 combines edges: where is an eye? A nose? A mouth? Notice what happens to the information. The input was full of pixels. In the end only a few spots light up. <strong>The amount of information goes down, and its value goes up.</strong> Those few spots represent the face much better than the raw pixels.</p>
+<p>Who decides what layer 1, 2 and 3 look for? The deep neural network. In machine learning I would have said &quot;I will take the edges and predict the face directly from them&quot;. That is better than looking for rules, but better features are possible.</p>
+<p>The slide makes the same point for the cat (edges → eye, nose, ear → &quot;cat&quot;): <strong>handcrafted = ML, automatic = DL. In both cases it is hierarchical.</strong></p>
+
+
+<h2 id="9-why-representation-matters-so-much">9. Why representation matters so much<a class="headerlink" href="#9-why-representation-matters-so-much" title="Permanent link">&para;</a></h2>
+<p>We can look at features from another angle: a feature is a <strong>transformation</strong>, a different <strong>representation</strong> of the raw input. For a face the raw data are pixels. <em>Face points</em>, such as the distance between the eyes or between nose and mouth, describe it better. The better the transformation, the easier the final decision. Three examples:</p>
+<p><strong>Example 1: rotate the axes.</strong> We want to separate black points from white ones. In the raw data we need a slanted line, which uses both <span class="katex-src">\(x\)</span> and <span class="katex-src">\(y\)</span>. Rotate the axes, a simple mathematical operation, and a <strong>vertical</strong> line is enough. Now one feature is sufficient.</p>
+<figure><img loading="lazy" src="../assets/005-rotate-axes.svg" alt="Rotate the axes" /></figure>
+<p><strong>Example 2: read a clock.</strong></p>
+<figure><img loading="lazy" src="../assets/005-clock.svg" alt="Clock" /></figure>
+<ul>
+<li><em>Raw data:</em> an image of an analog clock. A complex network has to find the hands first.</li>
+<li><em>Better:</em> the <span class="katex-src">\((x, y)\)</span> positions of the tips of the two hands. Very little data, much stronger information.</li>
+<li><em>Better still:</em> only the two <strong>angles</strong>, <span class="katex-src">\(\theta_1\)</span> and <span class="katex-src">\(\theta_2\)</span>.</li>
+</ul>
+<p><strong>Example 3: Cartesian to polar.</strong> Blue points lie inside a circle and green ones outside. No straight line can separate them; you need a circle. Take <em>the same points</em> and describe them by <span class="katex-src">\(r\)</span> and <span class="katex-src">\(\theta\)</span> instead of <span class="katex-src">\(x\)</span> and <span class="katex-src">\(y\)</span>. Now one straight line separates them.</p>
+<figure><img loading="lazy" src="../assets/005-polar.svg" alt="Polar coordinates" /></figure>
+<p><strong>These transformations are the job of deep learning.</strong> Machine learning does not do them. You do them by hand and hand over the good features, and it finds the weights. In deep learning, layer 1 finds one transformation, layer 2 another, layer 3 another, each giving better features than the one before.</p>
+<p>The slide describes <em>how</em> it learns them: there is a <strong>hypothesis space</strong>, a set of many possible transforms <span class="katex-src">\(f_1, f_2, \dots\)</span>, and learning is a <strong>search</strong> in that space.</p>
+
+
+<h2 id="10-what-deep-means">10. What "deep" means<a class="headerlink" href="#10-what-deep-means" title="Permanent link">&para;</a></h2>
+<figure><img loading="lazy" src="../assets/005-shallow-vs-deep.svg" alt="Shallow versus deep" /></figure>
+<p>A model with a single layer of representation is <strong>shallow</strong>. In the lecture that means the classic machine learning models. The weakness is that you may forget a feature, or phrase a question badly. Designing features is better than writing rules, but letting the algorithm decide how to use them is better still.</p>
+<p><strong>Derived features.</strong> In machine learning we sometimes create new features by hand. A shop's transactions come with <em>dates</em>. Using a calendar, I derive a new feature: <em>was that day a holiday?</em> This is still machine learning, because I did it myself.</p>
+<p>To close the gap from <span class="katex-src">\(X\)</span> to <span class="katex-src">\(y\)</span> it is better to go through <strong>several layers</strong>, closing the distance little by little, than to make one jump. This is a <strong>hierarchical representation</strong>, and it is where the word <em>deep</em> comes from.</p>
+<blockquote>
+<p>&quot;Deep learning is a particular kind of machine learning that achieves great power and flexibility by learning to represent the world as a nested hierarchy of concepts, with each concept defined in relation to simpler concepts, and more abstract representations computed in terms of less abstract ones.&quot;
+— <em>Deep Learning</em>, Goodfellow, Bengio, Courville</p>
+</blockquote>
+<p>Piece by piece:</p>
+<ul>
+<li><strong>&quot;a kind of machine learning&quot;:</strong> nobody should speak of deep learning <em>and</em> machine learning as if they were separate.</li>
+<li><strong>&quot;learning to represent&quot;:</strong> it learns the representation; you do not supply it.</li>
+<li><strong>&quot;concepts&quot;:</strong> in the face example, one neuron stands for the concept <em>eye</em>, another for <em>nose</em>, another for <em>mouth</em>.</li>
+<li><strong>&quot;hierarchy … more abstract&quot;:</strong> each layer is more abstract than the one before. Pixels, then edges, then eyes and ears.</li>
+</ul>
+<p>In a more specialised way it is called <strong>deep representation learning</strong>. <em>Deep</em>, because of the layers. <em>Representation</em>, because each layer represents the input better. <em>Learning</em>, because the weights of all the layers are learned from <span class="katex-src">\(X\)</span> and <span class="katex-src">\(y\)</span>.</p>
+<blockquote>
+<p>Note that &quot;one shot&quot; does not have to mean linear. A shallow model can also be non-linear. We will see examples later.</p>
+</blockquote>
+
+
+<h3 id="ai-machine-learning-deep-learning">AI, machine learning, deep learning<a class="headerlink" href="#ai-machine-learning-deep-learning" title="Permanent link">&para;</a></h3>
+<figure><img loading="lazy" src="../assets/005-fields.svg" alt="How the fields fit together" /></figure>
+<p>AI can be rule-based or learning-based. <strong>Machine learning is a subset of AI</strong>, not something else. It can be shallow or deep. <strong>Deep learning is a subset of machine learning.</strong> Make sure you understand this diagram well.</p>
+
+
+<h2 id="11-why-now">11. Why now?<a class="headerlink" href="#11-why-now" title="Permanent link">&para;</a></h2>
+<p>The slide shows the history: the computer, programming with <code>if</code>–<code>else</code> (Turing machine 1936, ENIAC 1945), then machine learning (Arthur Samuel, 1959). If the ideas are that old, why did AI only become so strong recently?</p>
+<blockquote class="box warning">
+<p><strong>Correction to the slide.</strong> It dates Charles Babbage's computer to 1781, but Babbage was born in 1791. His Difference Engine dates from the 1820s and the Analytical Engine from 1837.</p>
+</blockquote>
+<figure><img loading="lazy" src="../assets/005-why-now.svg" alt="Why now" /></figure>
+<ul>
+<li><strong>Traditional, rule-based AI</strong> does not depend on data. Add as much as you like, and the performance stays where it is. There are simply too many cases.</li>
+<li>With <strong>learning</strong>, more data gives better performance. A small model improves, then levels off.</li>
+<li>A <strong>larger model</strong>, with more layers, learns better representations and keeps improving. But you can only move in that direction with <strong>strong hardware</strong>. Learning all these weights requires a great deal of computation, and that means <strong>GPUs</strong>.</li>
+</ul>
+<p>So three pillars must exist together: <strong>algorithms</strong> (known for decades), <strong>data</strong>, and <strong>hardware</strong>, long the limiting factor. The algorithms use the hardware to learn from the data. Together they explain the AI revolution.</p>
+
+
+<h2 id="12-three-ways-of-learning-and-transfer-learning">12. Three ways of learning, and transfer learning<a class="headerlink" href="#12-three-ways-of-learning-and-transfer-learning" title="Permanent link">&para;</a></h2>
+<figure><img loading="lazy" src="../assets/005-learning-types.svg" alt="Learning types" /></figure>
+<p><strong>Supervised learning</strong> is about 80–90% of this course. We learn from <span class="katex-src">\(X\)</span> and <span class="katex-src">\(y\)</span>. There is a <em>teacher</em> who tells you &quot;this is a pedestrian, this is a car&quot;. You know what they look like <em>and</em> what they are called.</p>
+<p><strong>Unsupervised learning</strong> is about 10% of the course. We learn from <span class="katex-src">\(X\)</span> only. Imagine many street pictures. You do not know that one thing is called &quot;pedestrian&quot; and another &quot;car&quot;, but you notice an upright rectangular shape that <strong>keeps repeating</strong>, and a different, lying one that also repeats. So you call them A and B. You do not know their names, but you know which things resemble each other. It is useful for preparing supervised learning (discovering a structure to use as a feature) and for gaining insight in data science.</p>
+<p><strong>Reinforcement learning</strong> is only mentioned here. It means learning from <strong>interaction</strong>, similar to how humans and other mammals learn. A robot that wants to stand up sends commands to its joints and falls, and each fall is a <strong>penalty</strong>. A trainer gives a dolphin a <strong>reward</strong> when it does something right.</p>
+<p>It may look like supervised learning, with the reward playing the part of <span class="katex-src">\(y\)</span>, but it is different: the learning is <strong>episodic</strong>. The agent performs a long <em>sequence</em> of actions and only gets the reward at the end. Was it for jumping correctly, or for diving afterwards? Over time it learns to link the reward to the actions that earned it.</p>
+
+
+<h3 id="transfer-learning">Transfer learning<a class="headerlink" href="#transfer-learning" title="Permanent link">&para;</a></h3>
+<p>If I have learned to detect cars, can that help me detect <strong>golf carts</strong>? For cars I needed 100,000 images. Do I need 100,000 more? No, perhaps 100 are enough, because I already know the good features of a car, and golf carts are similar.</p>
+<figure><img loading="lazy" src="../assets/005-transfer-learning.svg" alt="Transfer learning" /></figure>
+<p>Why is it possible? Because features are similar across tasks. Whether you learn faces, cars, elephants or chairs, at the very low level it is all <strong>edges</strong>. As you go deeper the features differ: noses and eyes here, doors and wheels there, a trunk or chair legs elsewhere. So we can <strong>reuse</strong> the features of the <strong>early layers</strong>. The deeper we go, the harder it becomes to transfer.</p>
+
+
+<h2 id="13-where-does-data-science-fit">13. Where does data science fit?<a class="headerlink" href="#13-where-does-data-science-fit" title="Permanent link">&para;</a></h2>
+<p>Is data science the same as machine learning? The difference lies in the <strong>type of output</strong>.</p>
+<div class="md-typeset__scrollwrap"><div class="md-typeset__table"><table>
+<thead>
+<tr>
+<th></th>
+<th>Machine learning / AI</th>
+<th>Data science</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Goal</td>
+<td>the computer learns to map <span class="katex-src">\(X \rightarrow y\)</span></td>
+<td>extract <strong>knowledge and insights</strong> from data</td>
+</tr>
+<tr>
+<td>Output</td>
+<td>an action or decision; software</td>
+<td>understanding: graphs, structure, distribution</td>
+</tr>
+<tr>
+<td>Example</td>
+<td>predict the price of a house</td>
+<td>do people buy this product on holidays, in season, or on ordinary days?</td>
+</tr>
+</tbody>
+</table></div></div>
+<p>The slide puts it this way: the output of ML is <em>software</em>; the output of data science is often a <em>slide deck supporting a decision</em>, for example &quot;what is the best sales strategy?&quot;. You &quot;speak with data&quot;.</p>
+<p>Does that mean they are unrelated? No. Data science can use all of it: we often build models to <em>learn about the data</em> rather than to take decisions, and unsupervised learning is very important for it. It also uses other things, such as statistical methods that have nothing to do with machine learning. So the fields <strong>overlap</strong>, but data science is not a subset of the others.</p>
+
+
+<h2 id="module-1-summary">Module 1 summary<a class="headerlink" href="#module-1-summary" title="Permanent link">&para;</a></h2>
+<ul>
+<li>AGI versus ANI, and what is possible today.</li>
+<li>Different AI tasks, and how to spot a suitable problem.</li>
+<li>The language of an AI team, the phases of a project, and the importance of data.</li>
+<li>AI ⊃ machine learning ⊃ deep learning, with data science overlapping them.</li>
+<li>Learning approaches: supervised, unsupervised and reinforcement learning.</li>
+<li>The four ingredients of supervised learning: <strong>data, model, loss, optimizer</strong>. The next module covers them in detail.</li>
+</ul>
+
+
+<h2 id="assignment-1-from-the-slides">Assignment 1 (from the slides)<a class="headerlink" href="#assignment-1-from-the-slides" title="Permanent link">&para;</a></h2>
+<p>Implement the <strong>scoring function</strong> of the survey example: the weighted, normalised score, with any weights you choose at random. The slides refer to an attached data set and equations.</p>
+<p><em>References given on the slides: &quot;AI for Everyone&quot; and &quot;Structuring Machine Learning Projects&quot; (Coursera), fast.ai, the Deep Learning Book. Figure sources: Stanford CS231n, deeplearning.ai, &quot;Deep Learning with Python&quot; (Manning), the Deep Learning Book. The figures here are redrawn.</em></p>
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../004-ai-and-society/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 004 · AI and society">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                004 · AI and society
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../03-module-2-supervised-learning/" class="md-footer__link md-footer__link--next" aria-label="Next: Module 2 · Supervised learning">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Module 2 · Supervised learning
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Unofficial study notes. The courses belong to their instructors.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.prune", "navigation.tracking", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../static/katex/katex.min.js"></script>
+      
+        <script src="../../../static/site.js"></script>
+      
+    
+  </body>
+</html>

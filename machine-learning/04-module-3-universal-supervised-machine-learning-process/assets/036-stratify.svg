@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-labelledby="t d">
+<title id="t">Stratified sampling keeps the class proportions</title><desc id="d">Three classes with equal shares in the data and in the sample.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="920" height="420" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Stratified sampling keeps the class proportions</text>
+<rect x="50" y="90" width="240" height="190" rx="12" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<text xml:space="preserve" x="170" y="116" font-size="16" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">data: 3 + 3 + 3</text>
+<circle cx="126.0" cy="150.0" r="16" fill="#a3aec8" />
+<circle cx="170.0" cy="150.0" r="16" fill="#a3aec8" />
+<circle cx="214.0" cy="150.0" r="16" fill="#a3aec8" />
+<circle cx="126.0" cy="194.0" r="16" fill="#d6403a" />
+<circle cx="170.0" cy="194.0" r="16" fill="#d6403a" />
+<circle cx="214.0" cy="194.0" r="16" fill="#d6403a" />
+<circle cx="126.0" cy="238.0" r="16" fill="#4a9e3f" />
+<circle cx="170.0" cy="238.0" r="16" fill="#4a9e3f" />
+<circle cx="214.0" cy="238.0" r="16" fill="#4a9e3f" />
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="12.6s" repeatCount="indefinite"/><line x1="300" y1="185" x2="420" y2="185" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/><rect x="430" y="90" width="240" height="190" rx="12" fill="#1b2438" stroke="#f27a74" stroke-width="2" opacity="1" ></rect><text xml:space="preserve" x="550" y="116" font-size="16" fill="#f27a74" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">plain random sample</text><circle cx="506.0" cy="180.0" r="16" fill="#4a9e3f" /><circle cx="550.0" cy="180.0" r="16" fill="#4a9e3f" /><circle cx="594.0" cy="180.0" r="16" fill="#d6403a" /><text xml:space="preserve" x="550" y="250" font-size="14.5" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">no grey sample at all</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="12.6s" repeatCount="indefinite"/><line x1="300" y1="185" x2="420" y2="185" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/><rect x="430" y="90" width="240" height="190" rx="12" fill="#1b2438" stroke="#7fd073" stroke-width="2" opacity="1" ></rect><text xml:space="preserve" x="550" y="116" font-size="16" fill="#7fd073" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">stratify=y</text><circle cx="506.0" cy="180.0" r="16" fill="#a3aec8" /><circle cx="550.0" cy="180.0" r="16" fill="#d6403a" /><circle cx="594.0" cy="180.0" r="16" fill="#4a9e3f" /><text xml:space="preserve" x="550" y="250" font-size="14.5" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">a third of each, as in the data</text></g>
+<rect x="20" y="330" width="880" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="12.6s" repeatCount="indefinite"/><text xml:space="preserve" x="460" y="358" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">One third of the data belongs to each class</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="12.6s" repeatCount="indefinite"/><text xml:space="preserve" x="460" y="358" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">A small random sample can miss a class by bad luck</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="12.6s" repeatCount="indefinite"/><text xml:space="preserve" x="460" y="358" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Stratified: every class appears with its original share</text></g>
+</svg>

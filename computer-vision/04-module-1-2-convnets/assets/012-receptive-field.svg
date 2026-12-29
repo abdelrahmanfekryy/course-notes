@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" aria-labelledby="t d">
+<title id="t">What does one value in the third conv layer see?</title><desc id="d">Without pooling it sees 7x7 pixels of the input. With pooling it sees 18x18.</desc>
+<defs></defs>
+<rect width="860" height="440" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">What does one value in the third conv layer see?</text>
+<text xml:space="preserve" x="196" y="76" font-size="16" fill="#f27a74" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Without pooling</text>
+<rect x="70" y="92" width="252" height="252" rx="0" fill="#232e46" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="238" y="120" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="126" y="148" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="210" y="148" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="238" y="148" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="98" y="176" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="126" y="176" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="210" y="176" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="98" y="204" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="182" y="204" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="210" y="204" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="98" y="232" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="126" y="232" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="154" y="232" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="182" y="232" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="210" y="232" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="238" y="232" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="182" y="260" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="154" y="288" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="182" y="288" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="154" y="316" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="160" y="182" width="63" height="63" fill="#d6403a" fill-opacity=".28" stroke="#f27a74" stroke-width="4"/>
+<text xml:space="preserve" x="196" y="366" font-size="12.5" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">sees 7×7 of 28×28 pixels;  22×22×64 = 30,976 values to flatten</text>
+<text xml:space="preserve" x="616" y="76" font-size="16" fill="#35d0b4" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">With max pooling</text>
+<rect x="490" y="92" width="252" height="252" rx="0" fill="#232e46" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="658" y="120" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="546" y="148" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="630" y="148" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="658" y="148" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="518" y="176" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="546" y="176" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="630" y="176" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="518" y="204" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="602" y="204" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="630" y="204" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="518" y="232" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="546" y="232" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="574" y="232" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="602" y="232" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="630" y="232" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="658" y="232" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="602" y="260" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="574" y="288" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="602" y="288" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="574" y="316" width="28" height="28" rx="0" fill="#e8ecf6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<rect x="535" y="137" width="162" height="162" fill="#12a58c" fill-opacity=".28" stroke="#35d0b4" stroke-width="4"/>
+<text xml:space="preserve" x="616" y="366" font-size="12.5" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">sees 18×18 of 28×28 pixels;  3×3×64 = 576 values to flatten</text>
+<rect x="20" y="382" width="820" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="12s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="410" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Try to recognise a digit through a 7×7 window: too small to learn global shapes</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="410" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Zooming out after each conv lets the last layer cover most of the digit</text></g>
+</svg>

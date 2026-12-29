@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 430" width="940" height="430" role="img" aria-labelledby="t d">
+<title id="t">Streamlit: a few lines of Python become a web page</title><desc id="d">Code lines and the widgets they create.</desc>
+<defs></defs>
+<rect width="940" height="430" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Streamlit: a few lines of Python become a web page</text>
+<rect x="40" y="72" width="440" height="240" rx="10" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<circle cx="58.0" cy="88.0" r="5" fill="#d6403a" />
+<circle cx="74.0" cy="88.0" r="5" fill="#F5C542" />
+<circle cx="90.0" cy="88.0" r="5" fill="#4a9e3f" />
+<text xml:space="preserve" x="260" y="93" font-size="13.5" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">app.py</text>
+<rect x="510" y="72" width="390" height="240" rx="10" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<circle cx="528.0" cy="88.0" r="5" fill="#d6403a" />
+<circle cx="544.0" cy="88.0" r="5" fill="#F5C542" />
+<circle cx="560.0" cy="88.0" r="5" fill="#4a9e3f" />
+<text xml:space="preserve" x="705" y="93" font-size="13.5" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">localhost:8501</text>
+<g opacity="1"><text xml:space="preserve" x="58" y="130" font-size="15" fill="#7aa5f5" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">st.title(&quot;Ask the AI&quot;)</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/><text xml:space="preserve" x="58" y="170" font-size="15" fill="#f6a54c" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">text = st.text_input(&quot;Your message&quot;)</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/><text xml:space="preserve" x="58" y="210" font-size="15" fill="#7fd073" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">if st.button(&quot;Send&quot;):</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/><text xml:space="preserve" x="58" y="250" font-size="15" fill="#b596f2" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">    st.text_area(&quot;AI&quot;, ask(text))</text></g>
+<g opacity="1"><text xml:space="preserve" x="534" y="132" font-size="21" fill="#7aa5f5" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Ask the AI</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/><rect x="534" y="148" width="340" height="32" rx="6" fill="none" stroke="#f6a54c" stroke-width="2" opacity="1" ></rect><text xml:space="preserve" x="546" y="169" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Hello</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/><rect x="534" y="190" width="80" height="30" rx="8" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect><text xml:space="preserve" x="574" y="209.9" font-size="14" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Send</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/><rect x="534" y="232" width="340" height="60" rx="6" fill="none" stroke="#b596f2" stroke-width="2" opacity="1" ></rect><text xml:space="preserve" x="546" y="257" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Hi! How can I help you?</text></g>
+<rect x="20" y="336" width="900" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0" calcMode="discrete" dur="15s" repeatCount="indefinite"/><text xml:space="preserve" x="470" y="364" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">A heading</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0" calcMode="discrete" dur="15s" repeatCount="indefinite"/><text xml:space="preserve" x="470" y="364" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">An input field. It returns what the user typed</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0" calcMode="discrete" dur="15s" repeatCount="indefinite"/><text xml:space="preserve" x="470" y="364" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">A button. It is True when it was pressed</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="15s" repeatCount="indefinite"/><text xml:space="preserve" x="470" y="364" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The answer. No HTML, no JavaScript</text></g>
+</svg>

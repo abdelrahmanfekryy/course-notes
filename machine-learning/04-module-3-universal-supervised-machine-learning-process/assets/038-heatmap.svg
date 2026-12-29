@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" role="img" aria-labelledby="t d">
+<title id="t">Correlation heatmap: look at the row of the target</title><desc id="d">Correlation matrix of the nine houses on the slide.</desc>
+<defs></defs>
+<rect width="920" height="430" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Correlation heatmap: look at the row of the target</text>
+<text xml:space="preserve" x="196" y="138" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">price</text>
+<text xml:space="preserve" x="240" y="84" font-size="13.5" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">price</text>
+<rect x="204" y="94" width="72" height="54" rx="4" fill="#3B6FD4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="240" y="128" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1.00</text>
+<rect x="280" y="94" width="72" height="54" rx="4" fill="#3867C4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="316" y="128" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.89</text>
+<rect x="356" y="94" width="72" height="54" rx="4" fill="#345EB0" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="392" y="128" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.77</text>
+<rect x="432" y="94" width="72" height="54" rx="4" fill="#273F70" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="468" y="128" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.36</text>
+<text xml:space="preserve" x="196" y="196" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">floor space</text>
+<text xml:space="preserve" x="316" y="84" font-size="13.5" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">floor space</text>
+<rect x="204" y="152" width="72" height="54" rx="4" fill="#3867C4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="240" y="186" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.89</text>
+<rect x="280" y="152" width="72" height="54" rx="4" fill="#3B6FD4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="316" y="186" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1.00</text>
+<rect x="356" y="152" width="72" height="54" rx="4" fill="#3766C1" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="392" y="186" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.88</text>
+<rect x="432" y="152" width="72" height="54" rx="4" fill="#2A4782" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="468" y="186" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.47</text>
+<text xml:space="preserve" x="196" y="254" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">rooms</text>
+<text xml:space="preserve" x="392" y="84" font-size="13.5" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">rooms</text>
+<rect x="204" y="210" width="72" height="54" rx="4" fill="#345EB0" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="240" y="244" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.77</text>
+<rect x="280" y="210" width="72" height="54" rx="4" fill="#3766C1" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="316" y="244" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.88</text>
+<rect x="356" y="210" width="72" height="54" rx="4" fill="#3B6FD4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="392" y="244" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1.00</text>
+<rect x="432" y="210" width="72" height="54" rx="4" fill="#3159A6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="468" y="244" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.70</text>
+<text xml:space="preserve" x="196" y="312" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">lot size</text>
+<text xml:space="preserve" x="468" y="84" font-size="13.5" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">lot size</text>
+<rect x="204" y="268" width="72" height="54" rx="4" fill="#273F70" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="240" y="302" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.36</text>
+<rect x="280" y="268" width="72" height="54" rx="4" fill="#2A4782" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="316" y="302" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.47</text>
+<rect x="356" y="268" width="72" height="54" rx="4" fill="#3159A6" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="392" y="302" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.70</text>
+<rect x="432" y="268" width="72" height="54" rx="4" fill="#3B6FD4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="468" y="302" font-size="16" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1.00</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="10.8s" repeatCount="indefinite"/><rect x="200" y="90" width="308" height="62" rx="6" fill="none" stroke="#F5C542" stroke-width="3.5" opacity="1" ></rect><text xml:space="preserve" x="560" y="120" font-size="16" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">relation with the target:</text><text xml:space="preserve" x="560" y="156" font-size="16" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">floor space</text><text xml:space="preserve" x="690" y="156" font-size="16" fill="#F5C542" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.89</text><text xml:space="preserve" x="560" y="186" font-size="16" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">rooms</text><text xml:space="preserve" x="690" y="186" font-size="16" fill="#F5C542" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.77</text><text xml:space="preserve" x="560" y="216" font-size="16" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">lot size</text><text xml:space="preserve" x="690" y="216" font-size="16" fill="#F5C542" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.36</text></g>
+<rect x="20" y="366" width="880" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="10.8s" repeatCount="indefinite"/><text xml:space="preserve" x="460" y="394" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Every variable against every other one, including the target</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="10.8s" repeatCount="indefinite"/><text xml:space="preserve" x="460" y="394" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Floor space matters most here, lot size least. A first hint for feature selection</text></g>
+</svg>

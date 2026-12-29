@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 436" width="960" height="436" role="img" aria-labelledby="t d">
+<title id="t">Will it fit?</title><desc id="d">Memory for the weights of a 7 billion parameter model at different precisions.</desc>
+<defs></defs>
+<rect width="960" height="436" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Will it fit?</text>
+<text xml:space="preserve" x="150" y="104" font-size="16" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">float32</text>
+<rect x="164" y="80" width="672" height="38" rx="5" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="174" y="105" font-size="16" fill="#fff" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">28 GB</text>
+<text xml:space="preserve" x="150" y="160" font-size="16" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">float16</text>
+<rect x="164" y="136" width="336" height="38" rx="5" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="174" y="161" font-size="16" fill="#fff" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">14 GB</text>
+<text xml:space="preserve" x="150" y="216" font-size="16" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">8 bit</text>
+<rect x="164" y="192" width="168" height="38" rx="5" fill="#12a58c" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="174" y="217" font-size="16" fill="#fff" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">7 GB</text>
+<text xml:space="preserve" x="150" y="272" font-size="16" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">4 bit</text>
+<rect x="164" y="248" width="84" height="38" rx="5" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="174" y="273" font-size="16" fill="#fff" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">3.5 GB</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><line x1="356.0" y1="70.0" x2="356.0" y2="300.0" stroke="#F5C542" stroke-width="3" stroke-dasharray="7 5"/><text xml:space="preserve" x="364" y="322" font-size="15" fill="#F5C542" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">8 GB: a small graphics card, a laptop</text></g>
+<rect x="20" y="340" width="920" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="368" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Bytes per number × 7 billion</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="368" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">GPT4All uses files with about 4 bits per weight (*.Q4_0.gguf)</text></g>
+<text xml:space="preserve" x="40" y="412" font-size="13" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Only the weights. The context needs additional memory.</text>
+</svg>

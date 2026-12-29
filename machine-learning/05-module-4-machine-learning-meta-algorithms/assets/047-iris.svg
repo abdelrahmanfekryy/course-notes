@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-labelledby="t d">
+<title id="t">Each question cuts the space with a straight line</title><desc id="d">Iris-like data with the splits of the slide and the tree next to it.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="960" height="480" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Each question cuts the space with a straight line</text>
+<line x1="50" y1="350" x2="494" y2="350" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="50" y1="350" x2="50" y2="76" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<text xml:space="preserve" x="498" y="355" font-size="14" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">petal length</text>
+<text xml:space="preserve" x="46" y="70" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">width</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><rect x="50" y="90" width="146.319" height="260" rx="0" fill="#F5C542" stroke="none" stroke-width="0" opacity="0.18" ></rect><line x1="196.3" y1="350.0" x2="196.3" y2="90.0" stroke="#e8ecf6" stroke-width="3" stroke-dasharray=""/></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><rect x="196.319" y="187.5" width="283.681" height="162.5" rx="0" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="0.16" ></rect><rect x="196.319" y="90" width="283.681" height="97.5" rx="0" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="0.16" ></rect><line x1="196.3" y1="187.5" x2="480.0" y2="187.5" stroke="#e8ecf6" stroke-width="3" stroke-dasharray="8 5"/></g>
+<circle cx="157.5" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="145.6" cy="303.6" r="4.2" fill="#F5C542" />
+<circle cx="157.5" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="145.6" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="133.6" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="139.6" cy="312.9" r="4.2" fill="#F5C542" />
+<circle cx="145.6" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="139.6" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="151.5" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="139.6" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="109.7" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="145.6" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="157.5" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="139.6" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="151.5" cy="312.9" r="4.2" fill="#F5C542" />
+<circle cx="139.6" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="133.6" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="151.5" cy="312.9" r="4.2" fill="#F5C542" />
+<circle cx="133.6" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="127.6" cy="340.7" r="4.2" fill="#F5C542" />
+<circle cx="121.7" cy="312.9" r="4.2" fill="#F5C542" />
+<circle cx="133.6" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="121.7" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="121.7" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="127.6" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="133.6" cy="340.7" r="4.2" fill="#F5C542" />
+<circle cx="139.6" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="139.6" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="133.6" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="127.6" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="127.6" cy="340.7" r="4.2" fill="#F5C542" />
+<circle cx="139.6" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="121.7" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="127.6" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="145.6" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="151.5" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="139.6" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="127.6" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="133.6" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="127.6" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="139.6" cy="340.7" r="4.2" fill="#F5C542" />
+<circle cx="151.5" cy="303.6" r="4.2" fill="#F5C542" />
+<circle cx="151.5" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="127.6" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="133.6" cy="312.9" r="4.2" fill="#F5C542" />
+<circle cx="139.6" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="139.6" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="139.6" cy="312.9" r="4.2" fill="#F5C542" />
+<circle cx="139.6" cy="322.1" r="4.2" fill="#F5C542" />
+<circle cx="157.5" cy="331.4" r="4.2" fill="#F5C542" />
+<circle cx="271.0" cy="229.3" r="4.2" fill="#3b6fd4" />
+<circle cx="271.0" cy="220.0" r="4.2" fill="#3b6fd4" />
+<circle cx="294.9" cy="238.6" r="4.2" fill="#3b6fd4" />
+<circle cx="354.6" cy="192.1" r="4.2" fill="#3b6fd4" />
+<circle cx="282.9" cy="220.0" r="4.2" fill="#3b6fd4" />
+<circle cx="294.9" cy="220.0" r="4.2" fill="#3b6fd4" />
+<circle cx="330.7" cy="210.7" r="4.2" fill="#3b6fd4" />
+<circle cx="318.8" cy="210.7" r="4.2" fill="#3b6fd4" />
+<circle cx="312.8" cy="229.3" r="4.2" fill="#3b6fd4" />
+<circle cx="312.8" cy="210.7" r="4.2" fill="#3b6fd4" />
+<circle cx="282.9" cy="238.6" r="4.2" fill="#3b6fd4" />
+<circle cx="294.9" cy="210.7" r="4.2" fill="#3b6fd4" />
+<circle cx="324.7" cy="210.7" r="4.2" fill="#3b6fd4" />
+<circle cx="282.9" cy="229.3" r="4.2" fill="#3b6fd4" />
+<circle cx="282.9" cy="238.6" r="4.2" fill="#3b6fd4" />
+<circle cx="288.9" cy="229.3" r="4.2" fill="#3b6fd4" />
+<circle cx="318.8" cy="220.0" r="4.2" fill="#3b6fd4" />
+<circle cx="312.8" cy="229.3" r="4.2" fill="#3b6fd4" />
+<circle cx="265.0" cy="238.6" r="4.2" fill="#3b6fd4" />
+<circle cx="306.8" cy="220.0" r="4.2" fill="#3b6fd4" />
+<circle cx="276.9" cy="229.3" r="4.2" fill="#3b6fd4" />
+<circle cx="265.0" cy="247.9" r="4.2" fill="#3b6fd4" />
+<circle cx="300.8" cy="210.7" r="4.2" fill="#3b6fd4" />
+<circle cx="282.9" cy="247.9" r="4.2" fill="#3b6fd4" />
+<circle cx="300.8" cy="238.6" r="4.2" fill="#3b6fd4" />
+<circle cx="336.7" cy="220.0" r="4.2" fill="#3b6fd4" />
+<circle cx="271.0" cy="247.9" r="4.2" fill="#3b6fd4" />
+<circle cx="288.9" cy="210.7" r="4.2" fill="#3b6fd4" />
+<circle cx="330.7" cy="210.7" r="4.2" fill="#3b6fd4" />
+<circle cx="271.0" cy="238.6" r="4.2" fill="#3b6fd4" />
+<circle cx="276.9" cy="257.1" r="4.2" fill="#3b6fd4" />
+<circle cx="336.7" cy="201.4" r="4.2" fill="#3b6fd4" />
+<circle cx="330.7" cy="210.7" r="4.2" fill="#3b6fd4" />
+<circle cx="330.7" cy="220.0" r="4.2" fill="#3b6fd4" />
+<circle cx="276.9" cy="229.3" r="4.2" fill="#3b6fd4" />
+<circle cx="282.9" cy="247.9" r="4.2" fill="#3b6fd4" />
+<circle cx="288.9" cy="229.3" r="4.2" fill="#3b6fd4" />
+<circle cx="294.9" cy="247.9" r="4.2" fill="#3b6fd4" />
+<circle cx="288.9" cy="257.1" r="4.2" fill="#3b6fd4" />
+<circle cx="324.7" cy="238.6" r="4.2" fill="#3b6fd4" />
+<circle cx="271.0" cy="238.6" r="4.2" fill="#3b6fd4" />
+<circle cx="282.9" cy="220.0" r="4.2" fill="#3b6fd4" />
+<circle cx="271.0" cy="238.6" r="4.2" fill="#3b6fd4" />
+<circle cx="300.8" cy="238.6" r="4.2" fill="#3b6fd4" />
+<circle cx="318.8" cy="220.0" r="4.2" fill="#3b6fd4" />
+<circle cx="324.7" cy="201.4" r="4.2" fill="#3b6fd4" />
+<circle cx="294.9" cy="238.6" r="4.2" fill="#3b6fd4" />
+<circle cx="336.7" cy="201.4" r="4.2" fill="#3b6fd4" />
+<circle cx="324.7" cy="238.6" r="4.2" fill="#3b6fd4" />
+<circle cx="336.7" cy="182.9" r="4.2" fill="#3b6fd4" />
+<circle cx="378.5" cy="182.9" r="4.2" fill="#4a9e3f" />
+<circle cx="390.4" cy="164.3" r="4.2" fill="#4a9e3f" />
+<circle cx="414.3" cy="145.7" r="4.2" fill="#4a9e3f" />
+<circle cx="408.3" cy="164.3" r="4.2" fill="#4a9e3f" />
+<circle cx="348.6" cy="182.9" r="4.2" fill="#4a9e3f" />
+<circle cx="378.5" cy="155.0" r="4.2" fill="#4a9e3f" />
+<circle cx="456.1" cy="145.7" r="4.2" fill="#4a9e3f" />
+<circle cx="348.6" cy="173.6" r="4.2" fill="#4a9e3f" />
+<circle cx="366.5" cy="155.0" r="4.2" fill="#4a9e3f" />
+<circle cx="330.7" cy="173.6" r="4.2" fill="#4a9e3f" />
+<circle cx="384.4" cy="155.0" r="4.2" fill="#4a9e3f" />
+<circle cx="360.6" cy="173.6" r="4.2" fill="#4a9e3f" />
+<circle cx="336.7" cy="182.9" r="4.2" fill="#4a9e3f" />
+<circle cx="366.5" cy="155.0" r="4.2" fill="#4a9e3f" />
+<circle cx="342.6" cy="155.0" r="4.2" fill="#4a9e3f" />
+<circle cx="396.4" cy="145.7" r="4.2" fill="#4a9e3f" />
+<circle cx="360.6" cy="173.6" r="4.2" fill="#4a9e3f" />
+<circle cx="378.5" cy="173.6" r="4.2" fill="#4a9e3f" />
+<circle cx="420.3" cy="127.1" r="4.2" fill="#4a9e3f" />
+<circle cx="396.4" cy="173.6" r="4.2" fill="#4a9e3f" />
+<circle cx="384.4" cy="164.3" r="4.2" fill="#4a9e3f" />
+<circle cx="402.4" cy="136.4" r="4.2" fill="#4a9e3f" />
+<circle cx="330.7" cy="164.3" r="4.2" fill="#4a9e3f" />
+<circle cx="342.6" cy="182.9" r="4.2" fill="#4a9e3f" />
+<circle cx="360.6" cy="164.3" r="4.2" fill="#4a9e3f" />
+<circle cx="318.8" cy="173.6" r="4.2" fill="#4a9e3f" />
+<circle cx="396.4" cy="155.0" r="4.2" fill="#4a9e3f" />
+<circle cx="372.5" cy="164.3" r="4.2" fill="#4a9e3f" />
+<circle cx="444.2" cy="136.4" r="4.2" fill="#4a9e3f" />
+<circle cx="360.6" cy="173.6" r="4.2" fill="#4a9e3f" />
+<circle cx="396.4" cy="164.3" r="4.2" fill="#4a9e3f" />
+<circle cx="378.5" cy="136.4" r="4.2" fill="#4a9e3f" />
+<circle cx="360.6" cy="127.1" r="4.2" fill="#4a9e3f" />
+<circle cx="390.4" cy="145.7" r="4.2" fill="#4a9e3f" />
+<circle cx="348.6" cy="145.7" r="4.2" fill="#4a9e3f" />
+<circle cx="402.4" cy="127.1" r="4.2" fill="#4a9e3f" />
+<circle cx="360.6" cy="173.6" r="4.2" fill="#4a9e3f" />
+<circle cx="456.1" cy="164.3" r="4.2" fill="#4a9e3f" />
+<circle cx="378.5" cy="136.4" r="4.2" fill="#4a9e3f" />
+<circle cx="384.4" cy="145.7" r="4.2" fill="#4a9e3f" />
+<circle cx="366.5" cy="155.0" r="4.2" fill="#4a9e3f" />
+<circle cx="336.7" cy="136.4" r="4.2" fill="#4a9e3f" />
+<circle cx="378.5" cy="182.9" r="4.2" fill="#4a9e3f" />
+<circle cx="402.4" cy="164.3" r="4.2" fill="#4a9e3f" />
+<circle cx="402.4" cy="164.3" r="4.2" fill="#4a9e3f" />
+<circle cx="348.6" cy="210.7" r="4.2" fill="#4a9e3f" />
+<circle cx="354.6" cy="210.7" r="4.2" fill="#4a9e3f" />
+<circle cx="384.4" cy="220.0" r="4.2" fill="#4a9e3f" />
+<circle cx="342.6" cy="192.1" r="4.2" fill="#4a9e3f" />
+<circle cx="396.4" cy="201.4" r="4.2" fill="#4a9e3f" />
+<rect x="655" y="64" width="190" height="50" rx="8" fill="#1b2438" stroke="#e8ecf6" stroke-width="2" opacity="1" ></rect>
+<text xml:space="preserve" x="750" y="84" font-size="14.5" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">length ≤ 2.45 ?</text>
+<text xml:space="preserve" x="750" y="102" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">150 samples, gini 0.667</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><line x1="710" y1="118" x2="646" y2="158" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/><line x1="790" y1="118" x2="846" y2="158" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/><text xml:space="preserve" x="650" y="140" font-size="14" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">yes</text><text xml:space="preserve" x="836" y="140" font-size="14" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">no</text><rect x="565" y="162" width="130" height="68" rx="8" fill="#1b2438" stroke="#F5C542" stroke-width="2" opacity="1" ></rect><text xml:space="preserve" x="630" y="182" font-size="14.5" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">setosa</text><text xml:space="preserve" x="630" y="200" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">50 / 0 / 0</text><text xml:space="preserve" x="630" y="218" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">gini 0</text><rect x="755" y="162" width="190" height="50" rx="8" fill="#1b2438" stroke="#e8ecf6" stroke-width="2" opacity="1" ></rect><text xml:space="preserve" x="850" y="182" font-size="14.5" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">width ≤ 1.75 ?</text><text xml:space="preserve" x="850" y="200" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0 / 50 / 50, gini 0.5</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><line x1="815" y1="216" x2="756" y2="262" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/><line x1="885" y1="216" x2="900" y2="262" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/><rect x="670" y="266" width="140" height="68" rx="8" fill="#1b2438" stroke="#7aa5f5" stroke-width="2" opacity="1" ></rect><text xml:space="preserve" x="740" y="286" font-size="14.5" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">versicolor</text><text xml:space="preserve" x="740" y="304" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0 / 49 / 5</text><text xml:space="preserve" x="740" y="322" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">gini 0.168</text><rect x="825" y="266" width="130" height="68" rx="8" fill="#1b2438" stroke="#7fd073" stroke-width="2" opacity="1" ></rect><text xml:space="preserve" x="890" y="286" font-size="14.5" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">virginica</text><text xml:space="preserve" x="890" y="304" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0 / 1 / 45</text><text xml:space="preserve" x="890" y="322" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">gini 0.043</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><circle cx="348.6" cy="210.7" r="9" fill="#d6403a" /><text xml:space="preserve" x="362.611" y="236.714" font-size="14.5" fill="#f27a74" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">new flower (5, 1.5)</text><rect x="666" y="262" width="148" height="76" rx="10" fill="none" stroke="#f27a74" stroke-width="3.5" opacity="1" ></rect></g>
+<rect x="20" y="396" width="920" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="424" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Three classes, two features</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="424" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">First question: the length. Setosa is separated completely</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="424" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Second question: the width. Not perfect, 6 samples are on the wrong side</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="424" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Prediction: 49 of 54 in this leaf were versicolor, so 91%</text></g>
+</svg>

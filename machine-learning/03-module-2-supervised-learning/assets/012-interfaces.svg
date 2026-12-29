@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" height="390" role="img" aria-labelledby="t d">
+<title id="t">Three roles in scikit-learn: estimator, transformer, predictor</title><desc id="d">Estimators learn with fit, transformers change data, predictors give outputs.</desc>
+<defs></defs>
+<rect width="900" height="390" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Three roles in scikit-learn: estimator, transformer, predictor</text>
+<rect x="30" y="80" width="264" height="180" rx="10" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<rect x="30" y="80" width="264" height="48" rx="8" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="162" y="110.3" font-size="18" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Estimator</text>
+<text xml:space="preserve" x="162" y="162" font-size="15.5" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">fit(X, y)</text>
+<text xml:space="preserve" x="162" y="196" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">learns parameters from data</text>
+<text xml:space="preserve" x="162" y="226" font-size="13.5" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">every model</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><rect x="26" y="76" width="272" height="188" rx="13" fill="none" stroke="#7aa5f5" stroke-width="4" opacity="1" ></rect></g>
+<rect x="318" y="80" width="264" height="180" rx="10" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<rect x="318" y="80" width="264" height="48" rx="8" fill="#7d55c7" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="450" y="110.3" font-size="18" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Transformer</text>
+<text xml:space="preserve" x="450" y="162" font-size="15.5" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">transform(X)</text>
+<text xml:space="preserve" x="450" y="196" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">changes the data</text>
+<text xml:space="preserve" x="450" y="226" font-size="13.5" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">e.g. fill missing values</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><rect x="314" y="76" width="272" height="188" rx="13" fill="none" stroke="#b596f2" stroke-width="4" opacity="1" ></rect></g>
+<rect x="606" y="80" width="264" height="180" rx="10" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<rect x="606" y="80" width="264" height="48" rx="8" fill="#12a58c" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="738" y="110.3" font-size="18" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Predictor</text>
+<text xml:space="preserve" x="738" y="162" font-size="15.5" fill="#e8ecf6" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">predict(X), score(X, y)</text>
+<text xml:space="preserve" x="738" y="196" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">gives outputs and their quality</text>
+<text xml:space="preserve" x="738" y="226" font-size="13.5" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">e.g. LinearRegression</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><rect x="602" y="76" width="272" height="188" rx="13" fill="none" stroke="#35d0b4" stroke-width="4" opacity="1" ></rect></g>
+<rect x="20" y="302" width="860" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="330" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Anything that learns from a data set has fit</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="330" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Some estimators also transform data: fit_transform does both</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="330" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Models that can answer for new data have predict and score</text></g>
+</svg>

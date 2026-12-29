@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-labelledby="t d">
+<title id="t">Module 2 roadmap: supervised learning</title><desc id="d">Six stages from model anatomy to non-linear models.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="900" height="380" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Module 2 roadmap: supervised learning</text>
+<rect x="24" y="74" width="262" height="78" rx="8" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="155" y="111" font-size="17" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Models</text>
+<text xml:space="preserve" x="155" y="129" font-size="15" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">anatomy</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><rect x="19" y="69" width="272" height="88" rx="12" fill="none" stroke="#e8ecf6" stroke-width="3.5" opacity="1" ></rect></g>
+<line x1="288" y1="113" x2="312" y2="113" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="316" y="74" width="262" height="78" rx="8" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="447" y="111" font-size="17" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">4 ingredients</text>
+<text xml:space="preserve" x="447" y="129" font-size="15" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">data, model, loss, optimizer</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><rect x="311" y="69" width="272" height="88" rx="12" fill="none" stroke="#e8ecf6" stroke-width="3.5" opacity="1" ></rect></g>
+<line x1="580" y1="113" x2="604" y2="113" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="608" y="74" width="262" height="78" rx="8" fill="#7d55c7" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="739" y="111" font-size="17" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Gradient based</text>
+<text xml:space="preserve" x="739" y="129" font-size="15" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">optimization</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><rect x="603" y="69" width="272" height="88" rx="12" fill="none" stroke="#e8ecf6" stroke-width="3.5" opacity="1" ></rect></g>
+<rect x="24" y="184" width="262" height="78" rx="8" fill="#12a58c" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="155" y="221" font-size="17" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Linear models</text>
+<text xml:space="preserve" x="155" y="239" font-size="15" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">linear, logistic regression</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><rect x="19" y="179" width="272" height="88" rx="12" fill="none" stroke="#e8ecf6" stroke-width="3.5" opacity="1" ></rect></g>
+<line x1="288" y1="223" x2="312" y2="223" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="316" y="184" width="262" height="78" rx="8" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="447" y="221" font-size="17" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Large margin</text>
+<text xml:space="preserve" x="447" y="239" font-size="15" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">SVM</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><rect x="311" y="179" width="272" height="88" rx="12" fill="none" stroke="#e8ecf6" stroke-width="3.5" opacity="1" ></rect></g>
+<line x1="580" y1="223" x2="604" y2="223" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="608" y="184" width="262" height="78" rx="8" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="739" y="221" font-size="17" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Non-linear</text>
+<text xml:space="preserve" x="739" y="239" font-size="15" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">kernels, deep networks</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;0;1" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><rect x="603" y="179" width="272" height="88" rx="12" fill="none" stroke="#e8ecf6" stroke-width="3.5" opacity="1" ></rect></g>
+<rect x="20" y="308" width="860" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="336" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Which types of models exist, and which ones do we focus on?</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="336" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">What every supervised problem is made of</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="336" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">How the best weights are found</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="336" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The simplest family, for regression and classification</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="336" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Linear models that keep the classes as far apart as possible</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;0;1" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="336" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">All roads lead to non-linear models and neural networks</text></g>
+</svg>

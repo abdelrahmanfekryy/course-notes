@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" role="img" aria-labelledby="t d">
+<title id="t">Ethnic bias: the errors are not shared equally</title><desc id="d">ProPublica figures: false high risk 23.5 percent for white and 44.9 for African American; false low risk 47.7 versus 28.0.</desc>
+<defs></defs>
+<rect width="860" height="420" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Ethnic bias: the errors are not shared equally</text>
+<text xml:space="preserve" x="40" y="80" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Labelled higher risk, but did not re-offend</text>
+<text xml:space="preserve" x="180" y="112" font-size="13.5" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">White</text>
+<rect x="190" y="94" width="258.5" height="26" rx="4" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="458.5" y="113" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">23.5%</text>
+<text xml:space="preserve" x="180" y="146" font-size="13.5" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">African American</text>
+<rect x="190" y="128" width="493.9" height="26" rx="4" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="693.9" y="147" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">44.9%</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="12s" repeatCount="indefinite"/><rect x="28" y="58" width="804" height="116" rx="8" fill="none" stroke="#f27a74" stroke-width="2.5" opacity="1" ></rect></g>
+<text xml:space="preserve" x="40" y="204" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Labelled lower risk, yet did re-offend</text>
+<text xml:space="preserve" x="180" y="236" font-size="13.5" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">White</text>
+<rect x="190" y="218" width="524.7" height="26" rx="4" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="724.7" y="237" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">47.7%</text>
+<text xml:space="preserve" x="180" y="270" font-size="13.5" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">African American</text>
+<rect x="190" y="252" width="308" height="26" rx="4" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="508" y="271" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">28.0%</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/><rect x="28" y="182" width="804" height="116" rx="8" fill="none" stroke="#f27a74" stroke-width="2.5" opacity="1" ></rect></g>
+<rect x="20" y="340" width="820" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="12s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="368" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Wrongly flagged as risky: almost twice as often for African American defendants</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="368" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Wrongly judged low risk: much more often for white defendants</text></g>
+</svg>

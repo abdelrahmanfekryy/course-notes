@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" width="860" height="430" role="img" aria-labelledby="t d">
+<title id="t">A simple transformation makes the problem easy: rotate the axes</title><desc id="d">Points separated by a slanted line become separable by a vertical one after rotation.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="860" height="430" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">A simple transformation makes the problem easy: rotate the axes</text>
+<line x1="80" y1="210" x2="425" y2="210" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="250" y1="355" x2="250" y2="60" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<g><animateTransform attributeName="transform" type="rotate" values="-38 250 210;-38 250 210;0 250 210;0 250 210;-38 250 210" keyTimes="0;.33;.55;.97;1" dur="14.4s" repeatCount="indefinite"/>
+<line x1="250.0" y1="70.0" x2="250.0" y2="350.0" stroke="#f27a74" stroke-width="4" stroke-dasharray=""/>
+<circle cx="183.7" cy="178.9" r="7" fill="#fff" />
+<circle cx="286.5" cy="300.0" r="7" fill="#7d55c7" />
+<circle cx="225.6" cy="210.7" r="7" fill="#fff" />
+<circle cx="356.3" cy="107.1" r="7" fill="#7d55c7" />
+<circle cx="175.3" cy="238.6" r="7" fill="#fff" />
+<circle cx="277.6" cy="180.3" r="7" fill="#7d55c7" />
+<circle cx="161.6" cy="198.2" r="7" fill="#fff" />
+<circle cx="340.4" cy="125.8" r="7" fill="#7d55c7" />
+<circle cx="204.4" cy="114.5" r="7" fill="#fff" />
+<circle cx="320.3" cy="314.0" r="7" fill="#7d55c7" />
+<circle cx="172.0" cy="277.3" r="7" fill="#fff" />
+<circle cx="309.0" cy="270.4" r="7" fill="#7d55c7" />
+<circle cx="216.9" cy="158.7" r="7" fill="#fff" />
+<circle cx="335.7" cy="265.4" r="7" fill="#7d55c7" />
+<circle cx="187.5" cy="108.8" r="7" fill="#fff" />
+<circle cx="298.3" cy="138.8" r="7" fill="#7d55c7" />
+<circle cx="200.4" cy="286.0" r="7" fill="#fff" />
+<circle cx="292.1" cy="304.9" r="7" fill="#7d55c7" />
+<circle cx="145.5" cy="100.7" r="7" fill="#fff" />
+<circle cx="308.6" cy="208.0" r="7" fill="#7d55c7" />
+<circle cx="224.0" cy="191.5" r="7" fill="#fff" />
+<circle cx="357.0" cy="114.8" r="7" fill="#7d55c7" />
+<circle cx="171.4" cy="117.0" r="7" fill="#fff" />
+<circle cx="326.9" cy="307.0" r="7" fill="#7d55c7" />
+<circle cx="207.6" cy="89.3" r="7" fill="#fff" />
+<circle cx="281.5" cy="219.8" r="7" fill="#7d55c7" />
+</g>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="500" y="140" font-size="15" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">needs both numbers:</text><text xml:space="preserve" x="500" y="170" font-size="19" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">w₁·x + w₂·y &gt; 0</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="500" y="140" font-size="15" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">needs only one number:</text><text xml:space="preserve" x="500" y="170" font-size="22" fill="#35d0b4" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">x&#x27; &gt; 0</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="500" y="206" font-size="14" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">the second feature is no longer needed</text></g>
+<rect x="20" y="370" width="820" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="398" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Raw data: the border is a slanted line, so x and y are both needed</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="398" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Rotate the axes: a cheap mathematical transformation</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="398" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The border is vertical now. Same data, better representation</text></g>
+</svg>

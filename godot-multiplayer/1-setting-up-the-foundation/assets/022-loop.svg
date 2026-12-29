@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 434" width="980" height="434" role="img" aria-labelledby="t d">
+<title id="t">The loop of a round</title><desc id="d">begin, spawn, wait, complete.</desc>
+<defs><marker id="aA3AEC8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#A3AEC8"/></marker></defs>
+<rect width="980" height="434" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The loop of a round</text>
+<rect x="80" y="68" width="260" height="64" rx="10" fill="#1B2438" stroke="#7AA5F5" stroke-width="2.5" opacity="1" ></rect>
+<text xml:space="preserve" x="210" y="106" font-size="18" fill="#7AA5F5" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">begin_round()</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0;0" calcMode="discrete" dur="21s" repeatCount="indefinite"/><rect x="72" y="60" width="276" height="80" rx="14" fill="none" stroke="#F5C542" stroke-width="3.5" opacity="1" ></rect></g>
+<rect x="570" y="68" width="260" height="64" rx="10" fill="#1B2438" stroke="#7FD073" stroke-width="2.5" opacity="1" ></rect>
+<text xml:space="preserve" x="700" y="106" font-size="18" fill="#7FD073" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">enemies appear</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0;0" calcMode="discrete" dur="21s" repeatCount="indefinite"/><rect x="562" y="60" width="276" height="80" rx="14" fill="none" stroke="#F5C542" stroke-width="3.5" opacity="1" ></rect></g>
+<rect x="570" y="248" width="260" height="64" rx="10" fill="#1B2438" stroke="#F6A54C" stroke-width="2.5" opacity="1" ></rect>
+<text xml:space="preserve" x="700" y="286" font-size="18" fill="#F6A54C" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">time is over</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" calcMode="discrete" dur="21s" repeatCount="indefinite"/><rect x="562" y="240" width="276" height="80" rx="14" fill="none" stroke="#F5C542" stroke-width="3.5" opacity="1" ></rect></g>
+<rect x="80" y="248" width="260" height="64" rx="10" fill="#1B2438" stroke="#F27A74" stroke-width="2.5" opacity="1" ></rect>
+<text xml:space="preserve" x="210" y="286" font-size="18" fill="#F27A74" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">last enemy dead</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;0" calcMode="discrete" dur="21s" repeatCount="indefinite"/><rect x="72" y="240" width="276" height="80" rx="14" fill="none" stroke="#F5C542" stroke-width="3.5" opacity="1" ></rect></g>
+<line x1="344" y1="100" x2="564" y2="100" stroke="#A3AEC8" stroke-width="3" stroke-dasharray="" marker-end="url(#aA3AEC8)"/>
+<line x1="700" y1="136" x2="700" y2="244" stroke="#A3AEC8" stroke-width="3" stroke-dasharray="" marker-end="url(#aA3AEC8)"/>
+<line x1="564" y1="280" x2="344" y2="280" stroke="#A3AEC8" stroke-width="3" stroke-dasharray="" marker-end="url(#aA3AEC8)"/>
+<line x1="210" y1="244" x2="210" y2="136" stroke="#A3AEC8" stroke-width="3" stroke-dasharray="" marker-end="url(#aA3AEC8)"/>
+<text xml:space="preserve" x="454" y="90" font-size="13.5" fill="#A3AEC8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">timer starts</text>
+<text xml:space="preserve" x="712" y="196" font-size="13.5" fill="#A3AEC8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">no new enemies</text>
+<text xml:space="preserve" x="454" y="302" font-size="13.5" fill="#A3AEC8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">wait</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1" calcMode="discrete" dur="21s" repeatCount="indefinite"/><rect x="98" y="164" width="224" height="52" rx="8" fill="#D62D51" stroke="none" stroke-width="0" opacity="1" ></rect><text xml:space="preserve" x="210" y="196" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">later: choose upgrades</text></g>
+<rect x="20" y="370" width="940" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0;0" calcMode="discrete" dur="21s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="398" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Round number + 1, set the timers</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0;0" calcMode="discrete" dur="21s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="398" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">As long as the round timer runs, the spawn timer creates enemies</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" calcMode="discrete" dur="21s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="398" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Stop the spawn timer</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;0" calcMode="discrete" dur="21s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="398" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Only when nobody is left, the round is complete</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1" calcMode="discrete" dur="21s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="398" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Later a break is inserted here</text></g>
+</svg>

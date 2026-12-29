@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 556" width="980" height="556" role="img" aria-labelledby="t d">
+<title id="t">Counts overfit quickly, frequencies slowly</title><desc id="d">Training and validation accuracy on IMDB from the notebook of the course.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="980" height="556" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Counts overfit quickly, frequencies slowly</text>
+<line x1="90" y1="380" x2="434" y2="380" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="90" y1="380" x2="90" y2="116" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<text xml:space="preserve" x="438" y="385" font-size="14" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">epoch</text>
+<text xml:space="preserve" x="86" y="110" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">accuracy %</text>
+<line x1="90.0" y1="380.0" x2="90.0" y2="385.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="90" y="400" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1</text>
+<line x1="159.5" y1="380.0" x2="159.5" y2="385.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="159.474" y="400" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">5</text>
+<line x1="246.3" y1="380.0" x2="246.3" y2="385.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="246.316" y="400" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">10</text>
+<line x1="333.2" y1="380.0" x2="333.2" y2="385.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="333.158" y="400" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">15</text>
+<line x1="420.0" y1="380.0" x2="420.0" y2="385.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="420" y="400" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">20</text>
+<line x1="85.0" y1="380.0" x2="90.0" y2="380.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="81" y="385" font-size="13" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">50</text>
+<line x1="85.0" y1="330.0" x2="90.0" y2="330.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="81" y="335" font-size="13" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">60</text>
+<line x1="85.0" y1="280.0" x2="90.0" y2="280.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="81" y="285" font-size="13" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">70</text>
+<line x1="85.0" y1="230.0" x2="90.0" y2="230.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="81" y="235" font-size="13" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">80</text>
+<line x1="85.0" y1="180.0" x2="90.0" y2="180.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="81" y="185" font-size="13" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">90</text>
+<line x1="85.0" y1="130.0" x2="90.0" y2="130.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="81" y="135" font-size="13" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">100</text>
+<text xml:space="preserve" x="250" y="84" font-size="19" fill="#f6a54c" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">count</text>
+<g opacity="1"><polyline points="90.0,229.2 107.4,178.7 124.7,166.7 142.1,159.8 159.5,153.4 176.8,149.5 194.2,145.7 211.6,142.8 228.9,140.2 246.3,137.7 263.7,136.6 281.1,134.5 298.4,134.0 315.8,132.7 333.2,131.9 350.5,131.2 367.9,131.5 385.3,131.0 402.6,130.5 420.0,130.5" fill="none" stroke="#A3AEC8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"></polyline><polyline points="90.0,196.7 107.4,187.9 124.7,186.5 142.1,187.8 159.5,191.6 176.8,190.3 194.2,192.3 211.6,193.0 228.9,195.6 246.3,196.4 263.7,198.7 281.1,199.5 298.4,199.6 315.8,200.4 333.2,201.2 350.5,201.3 367.9,205.5 385.3,205.9 402.6,205.8 420.0,203.1" fill="none" stroke="#f6a54c" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" ></polyline></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;1" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><circle cx="124.7" cy="186.5" r="7" fill="#F5C542" /><text xml:space="preserve" x="136.737" y="224.45" font-size="15.5" fill="#F5C542" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">best: 88.7 %</text></g>
+<line x1="550" y1="380" x2="894" y2="380" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="550" y1="380" x2="550" y2="116" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<text xml:space="preserve" x="898" y="385" font-size="14" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">epoch</text>
+<text xml:space="preserve" x="546" y="110" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">accuracy %</text>
+<line x1="550.0" y1="380.0" x2="550.0" y2="385.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="550" y="400" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1</text>
+<line x1="619.5" y1="380.0" x2="619.5" y2="385.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="619.474" y="400" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">5</text>
+<line x1="706.3" y1="380.0" x2="706.3" y2="385.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="706.316" y="400" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">10</text>
+<line x1="793.2" y1="380.0" x2="793.2" y2="385.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="793.158" y="400" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">15</text>
+<line x1="880.0" y1="380.0" x2="880.0" y2="385.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="880" y="400" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">20</text>
+<line x1="545.0" y1="380.0" x2="550.0" y2="380.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="541" y="385" font-size="13" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">50</text>
+<line x1="545.0" y1="330.0" x2="550.0" y2="330.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="541" y="335" font-size="13" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">60</text>
+<line x1="545.0" y1="280.0" x2="550.0" y2="280.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="541" y="285" font-size="13" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">70</text>
+<line x1="545.0" y1="230.0" x2="550.0" y2="230.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="541" y="235" font-size="13" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">80</text>
+<line x1="545.0" y1="180.0" x2="550.0" y2="180.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="541" y="185" font-size="13" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">90</text>
+<line x1="545.0" y1="130.0" x2="550.0" y2="130.0" stroke="#a3aec8" stroke-width="1.5" stroke-dasharray=""/>
+<text xml:space="preserve" x="541" y="135" font-size="13" fill="#a3aec8" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">100</text>
+<text xml:space="preserve" x="710" y="84" font-size="19" fill="#35d0b4" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">frequency</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><polyline points="550.0,357.6 567.4,265.1 584.7,262.4 602.1,242.7 619.5,219.4 636.8,215.1 654.2,205.5 671.6,200.8 688.9,195.7 706.3,192.0 723.7,188.6 741.1,185.3 758.4,182.8 775.8,180.6 793.2,178.0 810.5,175.6 827.9,173.5 845.3,171.8 862.6,169.9 880.0,168.6" fill="none" stroke="#A3AEC8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"></polyline><polyline points="550.0,233.7 567.4,323.6 584.7,279.1 602.1,218.1 619.5,244.1 636.8,216.7 654.2,214.2 671.6,207.0 688.9,201.0 706.3,201.0 723.7,196.5 741.1,195.7 758.4,193.4 775.8,192.8 793.2,191.3 810.5,190.4 827.9,190.1 845.3,189.4 862.6,190.2 880.0,188.9" fill="none" stroke="#35d0b4" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" ></polyline></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><circle cx="880.0" cy="188.9" r="7" fill="#F5C542" /><text xml:space="preserve" x="850" y="222.9" font-size="15.5" fill="#F5C542" text-anchor="end" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">best: 88.2 %</text></g>
+<line x1="90.0" y1="440.0" x2="130.0" y2="440.0" stroke="#A3AEC8" stroke-width="3" stroke-dasharray="7 5"/>
+<text xml:space="preserve" x="138" y="445" font-size="14.5" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">training</text>
+<line x1="230.0" y1="440.0" x2="270.0" y2="440.0" stroke="#f6a54c" stroke-width="3.6" stroke-dasharray=""/>
+<line x1="272.0" y1="440.0" x2="312.0" y2="440.0" stroke="#35d0b4" stroke-width="3.6" stroke-dasharray=""/>
+<text xml:space="preserve" x="320" y="445" font-size="14.5" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">validation (reviews not used for training)</text>
+<rect x="20" y="462" width="940" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="490" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Count: the training accuracy goes to 100 %, the validation falls</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="490" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The best epoch comes early: number 3. Then it gets worse, to 85.4 %</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="490" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Frequency: both curves stay together much longer</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="490" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">But the best values are nearly equal: normalising mainly delays overfitting</text></g>
+<text xml:space="preserve" x="40" y="532" font-size="13" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Real training runs from the instructor’s notebook: 15,000 IMDB reviews for training, 10,000 for validation, 10,000 words.</text>
+</svg>

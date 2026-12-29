@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 408" width="980" height="408" role="img" aria-labelledby="t d">
+<title id="t">Images and language</title><desc id="d">Comparison of raw data and relations.</desc>
+<defs><marker id="aF5C542" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#F5C542"/></marker></defs>
+<rect width="980" height="408" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Images and language</text>
+<rect x="40" y="62" width="440" height="264" rx="10" fill="#1b2438" stroke="#f6a54c" stroke-width="2" opacity="1" ></rect>
+<rect x="500" y="62" width="440" height="264" rx="10" fill="#1b2438" stroke="#7aa5f5" stroke-width="2" opacity="1" ></rect>
+<text xml:space="preserve" x="60" y="92" font-size="19" fill="#f6a54c" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Images</text>
+<text xml:space="preserve" x="520" y="92" font-size="19" fill="#7aa5f5" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Language</text>
+<rect x="64" y="112" width="44" height="32" fill="#e8871e" fill-opacity="0.17" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="86" y="132.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">30</text>
+<rect x="108" y="112" width="44" height="32" fill="#e8871e" fill-opacity="0.17" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="130" y="132.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">32</text>
+<rect x="152" y="112" width="44" height="32" fill="#e8871e" fill-opacity="0.18" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="174" y="132.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">34</text>
+<rect x="196" y="112" width="44" height="32" fill="#e8871e" fill-opacity="0.88" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="218" y="132.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">200</text>
+<rect x="64" y="144" width="44" height="32" fill="#e8871e" fill-opacity="0.17" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="86" y="164.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">31</text>
+<rect x="108" y="144" width="44" height="32" fill="#e8871e" fill-opacity="0.19" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="130" y="164.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">35</text>
+<rect x="152" y="144" width="44" height="32" fill="#e8871e" fill-opacity="0.84" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="174" y="164.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">190</text>
+<rect x="196" y="144" width="44" height="32" fill="#e8871e" fill-opacity="0.90" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="218" y="164.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">205</text>
+<rect x="64" y="176" width="44" height="32" fill="#e8871e" fill-opacity="0.18" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="86" y="196.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">33</text>
+<rect x="108" y="176" width="44" height="32" fill="#e8871e" fill-opacity="0.80" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="130" y="196.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">180</text>
+<rect x="152" y="176" width="44" height="32" fill="#e8871e" fill-opacity="0.90" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="174" y="196.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">204</text>
+<rect x="196" y="176" width="44" height="32" fill="#e8871e" fill-opacity="0.92" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="218" y="196.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">210</text>
+<rect x="64" y="208" width="44" height="32" fill="#e8871e" fill-opacity="0.75" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="86" y="228.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">170</text>
+<rect x="108" y="208" width="44" height="32" fill="#e8871e" fill-opacity="0.88" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="130" y="228.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">200</text>
+<rect x="152" y="208" width="44" height="32" fill="#e8871e" fill-opacity="0.91" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="174" y="228.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">208</text>
+<rect x="196" y="208" width="44" height="32" fill="#e8871e" fill-opacity="0.94" stroke="#3d4963" stroke-width="1"/>
+<text xml:space="preserve" x="218" y="228.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">214</text>
+<rect x="524" y="112" width="55.2" height="34" rx="6" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="551.6" y="134.425" font-size="15.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">bear</text>
+<rect x="587.2" y="112" width="73.8" height="34" rx="6" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="624.1" y="134.425" font-size="15.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">chased</text>
+<rect x="669" y="112" width="92.4" height="34" rx="6" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="715.2" y="134.425" font-size="15.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">squirrel</text>
+<text xml:space="preserve" x="524" y="176" font-size="14.5" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">nothing between “bear” and “squirrel”</text>
+<text xml:space="preserve" x="260" y="128" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">numbers from 0 to 255</text>
+<text xml:space="preserve" x="260" y="150" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">30 is close to 32</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;1" calcMode="discrete" dur="20.4s" repeatCount="indefinite"/><rect x="108" y="144" width="88" height="64" rx="0" fill="none" stroke="#F5C542" stroke-width="3" opacity="1" ></rect><text xml:space="preserve" x="260" y="186" font-size="15" fill="#F5C542" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">neighbours in 2D</text><text xml:space="preserve" x="260" y="208" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">form an edge, an eye</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" calcMode="discrete" dur="20.4s" repeatCount="indefinite"/><path d="M560 200H800" stroke="#F5C542" stroke-width="3" marker-end="url(#aF5C542)"/><text xml:space="preserve" x="524" y="226" font-size="15" fill="#F5C542" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">the order counts:</text><text xml:space="preserve" x="524" y="248" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">“squirrel chased bear” is another story</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="20.4s" repeatCount="indefinite"/><text xml:space="preserve" x="60" y="276" font-size="17" fill="#f6a54c" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">continuous and spatial</text><text xml:space="preserve" x="60" y="302" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">→ convolution in 2D</text><text xml:space="preserve" x="524" y="282" font-size="17" fill="#7aa5f5" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">categorical and sequential</text><text xml:space="preserve" x="524" y="306" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">→ word vectors, sequence models</text></g>
+<rect x="20" y="344" width="940" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0" calcMode="discrete" dur="20.4s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="372" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Pixels are numbers with a meaning. Words are symbols</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0" calcMode="discrete" dur="20.4s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="372" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">In an image the position in space counts</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0" calcMode="discrete" dur="20.4s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="372" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">In a sentence the order counts</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="20.4s" repeatCount="indefinite"/><text xml:space="preserve" x="490" y="372" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">So language needs two things: numbers for words, and models for order</text></g>
+</svg>

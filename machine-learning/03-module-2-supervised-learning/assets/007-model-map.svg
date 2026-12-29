@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-labelledby="t d">
+<title id="t">The map of models, and where we are</title><desc id="d">Tree of model types with supervised parametric highlighted.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="900" height="430" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The map of models, and where we are</text>
+<rect x="380" y="64" width="140" height="42" rx="8" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="450" y="90.075" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Models</text>
+<rect x="150" y="134" width="150" height="42" rx="8" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="225" y="160.075" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Rule-based</text>
+<rect x="520" y="134" width="190" height="42" rx="8" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="615" y="160.075" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Statistical learning</text>
+<line x1="420" y1="107" x2="240" y2="132" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="480" y1="107" x2="600" y2="132" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="330" y="204" width="170" height="42" rx="8" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="415" y="230.075" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Learning method</text>
+<rect x="690" y="204" width="170" height="42" rx="8" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="775" y="230.075" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Modelling choice</text>
+<line x1="580" y1="177" x2="440" y2="202" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="650" y1="177" x2="760" y2="202" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="200" y="284" width="138" height="42" rx="8" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="269" y="310.075" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Supervised</text>
+<line x1="350" y1="247" x2="269" y2="282" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="350" y="284" width="138" height="42" rx="8" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="419" y="310.075" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Unsupervised</text>
+<line x1="405" y1="247" x2="419" y2="282" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="500" y="284" width="138" height="42" rx="8" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="569" y="310.075" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Reinforcement</text>
+<line x1="470" y1="247" x2="569" y2="282" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="650" y="284" width="122" height="42" rx="8" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="711" y="310.075" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Non-parametric</text>
+<rect x="782" y="284" width="104" height="42" rx="8" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="834" y="310.075" font-size="14.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Parametric</text>
+<line x1="745" y1="247" x2="712" y2="282" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="800" y1="247" x2="832" y2="282" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><rect x="196" y="280" width="146" height="50" rx="10" fill="none" stroke="#f27a74" stroke-width="4" opacity="1" ></rect></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><rect x="778" y="280" width="112" height="50" rx="10" fill="none" stroke="#f27a74" stroke-width="4" opacity="1" ></rect></g>
+<rect x="20" y="362" width="860" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="390" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Two independent questions: how does it learn, and how is it modelled?</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="390" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">We learn from X and y: supervised</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="14.4s" repeatCount="indefinite"/><text xml:space="preserve" x="450" y="390" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">And we search for weights θ: parametric. This pair is the focus of the module</text></g>
+</svg>

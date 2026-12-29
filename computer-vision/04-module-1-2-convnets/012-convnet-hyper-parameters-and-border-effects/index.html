@@ -1,0 +1,3170 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="the hyperparameters specific to ConvNets, why the output of a convolution is smaller than its input, the three convolution types , and the two ways to downsample .">
+      
+      
+      
+        <link rel="canonical" href="https://abdelrahmanfekryy.github.io/course-notes/computer-vision/04-module-1-2-convnets/012-convnet-hyper-parameters-and-border-effects/">
+      
+      
+        <link rel="prev" href="../011-vanilla-convnet-image-classification-example/">
+      
+      
+        <link rel="next" href="../013-convnet-efficiency/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>012 · ConvNet hyperparameters and border effects - Course notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../../static/katex/katex.min.css">
+    
+      <link rel="stylesheet" href="../../../static/site.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#012--convnet-hyperparameters-and-border-effects" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="Course notes" class="md-header__button md-logo" aria-label="Course notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 4v6l-2-2-2 2V4H9v16h10V4zM3 7V5h2V4a2 2 0 0 1 2-2h12c1.05 0 2 .95 2 2v16c0 1.05-.95 2-2 2H7c-1.05 0-2-.95-2-2v-1H3v-2h2v-4H3v-2h2V7zm2-2v2h2V5zm0 14h2v-2H5zm0-6h2v-2H5z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Course notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              012 · ConvNet hyperparameters and border effects
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="amber"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-orange"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/abdelrahmanfekryy/course-notes" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    course-notes
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../../machine-learning/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Machine learning and AI
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../godot-multiplayer/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Game development
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  About
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Course notes" class="md-nav__button md-logo" aria-label="Course notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 4v6l-2-2-2 2V4H9v16h10V4zM3 7V5h2V4a2 2 0 0 1 2-2h12c1.05 0 2 .95 2 2v16c0 1.05-.95 2-2 2H7c-1.05 0-2-.95-2-2v-1H3v-2h2v-4H3v-2h2V7zm2-2v2h2V5zm0 14h2v-2H5zm0-6h2v-2H5z"/></svg>
+
+    </a>
+    Course notes
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/abdelrahmanfekryy/course-notes" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    course-notes
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Machine learning and AI
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Machine learning and AI
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../machine-learning/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practical Machine Learning
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deep Learning for Computer Vision
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Deep Learning for Computer Vision
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../01-introduction/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 · Introduction
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../02-part-1-from-traditional-cv-to-deep-learning/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 · Part 1 From Traditional CV to Deep Learning
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../03-module-1-1-from-traditional-convnets-to-dl/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 · Module 1.1 From traditional ConvNets to DL
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_5" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4 · Module 1.2 ConvNets
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2_5" id="__nav_2_2_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_2_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    4 · Module 1.2 ConvNets
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../007-module-intro/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    007 · Module 1.2 introduction: ConvNets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../008-convolution-and-filtering/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    008 · Convolution and filtering
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../009-convnets-feature-maps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    009 · ConvNets feature maps
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../010-convnets-sizes-calculations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    010 · ConvNets size calculations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../011-vanilla-convnet-image-classification-example/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    011 · Vanilla ConvNet: an image classification example
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    012 · ConvNet hyperparameters and border effects
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    012 · ConvNet hyperparameters and border effects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-parameters-versus-hyperparameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Parameters versus hyperparameters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-how-big-is-the-output" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. How big is the output?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-valid-convolution-the-usual-choice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. VALID convolution (the usual choice)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. VALID convolution (the usual choice)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#by-how-much-does-it-shrink" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        By how much does it shrink?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-same-convolution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. SAME convolution
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-normal-full-convolution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. NORMAL (full) convolution
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. NORMAL (full) convolution">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-three-types-side-by-side" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The three types side by side
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#back-to-the-keras-mnist-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Back to the Keras MNIST model
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-why-we-want-the-feature-map-to-shrink" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Why we want the feature map to shrink
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-downsampling-with-max-pooling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Downsampling with max pooling
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Downsampling with max pooling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#do-we-lose-information" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Do we lose information?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-zooming-out-is-what-we-want" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why zooming out is what we want
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-happens-if-we-remove-max-pooling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happens if we remove max pooling?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#other-kinds-of-pooling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Other kinds of pooling
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-downsampling-with-strides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Downsampling with strides
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key takeaways
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../013-convnet-efficiency/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    013 · ConvNet efficiency
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../05-module-1-3-convnet-meta-architectures/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5 · Module 1.3 ConvNet Meta Architectures
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../06-module-2-1-convnets-with-small-datasets/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6 · Module 2.1 ConvNets with small datasets
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../07-module-2-2-transfer-learning/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7 · Module 2.2 Transfer Learning
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../08-module-2-3-convnet-visualization-and-debugging/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8 · Module 2.3 ConvNet visualization and debugging
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../09-module-3-1-semantic-segmentation/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9 · Module 3.1 Semantic Segmentation
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../10-module-3-2-object-detection/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 · Module 3.2 Object Detection
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../11-module-3-3-spatio-temporal-models/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 · Module 3.3 Spatio-Temporal models
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../12-module-3-4-3d-deep-learning/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12 · Module 3.4 3D Deep Learning
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../code/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../vision-transformers/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Transformers in Computer Vision
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../nlp/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deep Learning for NLP
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../genai-basics/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basics of Practical GenAI
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../multimodal-rag/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Multimodal GenAI RAG Apps
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../genai-advanced/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced Practical GenAI
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../generative-ai/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generative AI: the Next Frontier
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../reinforcement-learning/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reinforcement Learning
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../ml-deployment/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment of ML Models
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    
+  
+  
+  
+    <a href="../../../godot-multiplayer/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Game development
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-parameters-versus-hyperparameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Parameters versus hyperparameters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-how-big-is-the-output" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. How big is the output?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-valid-convolution-the-usual-choice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. VALID convolution (the usual choice)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. VALID convolution (the usual choice)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#by-how-much-does-it-shrink" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        By how much does it shrink?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-same-convolution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. SAME convolution
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-normal-full-convolution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. NORMAL (full) convolution
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. NORMAL (full) convolution">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-three-types-side-by-side" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The three types side by side
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#back-to-the-keras-mnist-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Back to the Keras MNIST model
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-why-we-want-the-feature-map-to-shrink" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Why we want the feature map to shrink
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-downsampling-with-max-pooling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Downsampling with max pooling
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Downsampling with max pooling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#do-we-lose-information" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Do we lose information?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-zooming-out-is-what-we-want" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why zooming out is what we want
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-happens-if-we-remove-max-pooling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happens if we remove max pooling?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#other-kinds-of-pooling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Other kinds of pooling
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-downsampling-with-strides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Downsampling with strides
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key takeaways
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="012--convnet-hyperparameters-and-border-effects">012 · ConvNet hyperparameters and border effects<a class="headerlink" href="#012--convnet-hyperparameters-and-border-effects" title="Permanent link">&para;</a></h1>
+<p><strong>In this lecture:</strong> the hyperparameters specific to ConvNets, why the output of a convolution is smaller than its input, the three convolution types (valid, same, normal), and the two ways to downsample (max pooling and strides).</p>
+
+
+<h2 id="1-parameters-versus-hyperparameters">1. Parameters versus hyperparameters<a class="headerlink" href="#1-parameters-versus-hyperparameters" title="Permanent link">&para;</a></h2>
+<div class="md-typeset__scrollwrap"><div class="md-typeset__table"><table>
+<thead>
+<tr>
+<th></th>
+<th>Parameters</th>
+<th>Hyperparameters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Who sets them</td>
+<td>the optimizer</td>
+<td>the designer (a human)</td>
+</tr>
+<tr>
+<td>Using which data</td>
+<td>training data only, never validation or test</td>
+<td>training/validation data, never test</td>
+</tr>
+<tr>
+<td>In a ConvNet</td>
+<td>the kernel weights</td>
+<td>kernel size, number of output feature maps, number of layers…</td>
+</tr>
+</tbody>
+</table></div></div>
+<p>We have no say in the kernel weights, apart from initialising them randomly; the optimizer adjusts them. We do set the <em>kernel size</em> and the <em>number of output feature maps</em>, and we adjust them by watching the validation data for overfitting or underfitting.</p>
+<p><strong>Not specific to ConvNets:</strong> learning rate, momentum and the other optimizer settings.</p>
+<p><strong>Specific to ConvNets:</strong></p>
+<ul>
+<li>the number of convolution blocks (conv layers + pooling);</li>
+<li>the number of output filters (the input number is inferred from the previous layer);</li>
+<li>pooling or not, and which type. The size is practically settled: 2 × 2;</li>
+<li>strides instead of pooling, or not;</li>
+<li>the type of convolution, which determines the border effect.</li>
+</ul>
+
+
+<h2 id="2-how-big-is-the-output">2. How big is the output?<a class="headerlink" href="#2-how-big-is-the-output" title="Permanent link">&para;</a></h2>
+<p>We already know the number of <em>dimensions</em>: 3D input, 4D kernel, 3D output. This is a different question, about <em>size</em>. If I convolve a 5 × 5 input with a 3 × 3 filter, the output is certainly 2D, but how large? 5 × 5 as before? Smaller? Larger?</p>
+<p>All three are possible, and they correspond to three types of convolution.</p>
+
+
+<h2 id="3-valid-convolution-the-usual-choice">3. VALID convolution (the usual choice)<a class="headerlink" href="#3-valid-convolution-the-usual-choice" title="Permanent link">&para;</a></h2>
+<p>Place the 3 × 3 kernel in the corner of the 5 × 5 input. Multiply the values pairwise and sum. That gives <strong>one number</strong>, which we put in the output. Slide by one pixel and repeat across the image, then move down.</p>
+<figure><img loading="lazy" src="../assets/012-valid.svg" alt="Valid convolution" /></figure>
+<p>We end up with <strong>nine numbers</strong>, a 3 × 3 output. It shrank, because there is nothing for the positions at the edge.</p>
+<p><strong>Why?</strong> We only multiply where the kernel completely overlaps existing pixels. Imagine centring the kernel on the corner pixel: some of its values have a matching pixel, but the others would be multiplied by nothing. We cannot compute a result there. That is why it is called <em>valid</em>: we use only the <strong>valid locations</strong>, where the pixels already exist.</p>
+
+
+<h3 id="by-how-much-does-it-shrink">By how much does it shrink?<a class="headerlink" href="#by-how-much-does-it-shrink" title="Permanent link">&para;</a></h3>
+<p>With kernel size <span class="katex-src">\(M\)</span> and input size <span class="katex-src">\(N\)</span>:</p>
+<p><span class="katex-src">\[\text{output} = N - M + 1\]</span></p>
+<p>For our example: <span class="katex-src">\(5 - 3 + 1 = 3\)</span>.</p>
+<p><strong>Intuition.</strong> On each side you lose <strong>half a kernel</strong>, rounded down. For <span class="katex-src">\(M = 3\)</span>, half is 1.5, so you lose 1 pixel on each side. Half on the left plus half on the right makes roughly one whole kernel <span class="katex-src">\(M\)</span>, and the <span class="katex-src">\(+1\)</span> is there because the centre pixel overlaps and is not lost. The same happens vertically.</p>
+<p>This is called the <strong>border effect</strong>, because it only happens at the borders. In the bulk of the image, each position is covered by its neighbours and nothing is lost.</p>
+<p>It is easier to see in one dimension; in 2D the same thing happens on both axes.</p>
+<figure><img loading="lazy" src="../assets/012-border-effect.svg" alt="Border effect in 1D" /></figure>
+
+
+<h2 id="4-same-convolution">4. SAME convolution<a class="headerlink" href="#4-same-convolution" title="Permanent link">&para;</a></h2>
+<p>What if the output should be exactly as large as the input? Then we need <strong>padding</strong>: enlarge the input a little by adding <strong>zeros</strong> around it. The zeros are there only so that the multiplication at the border can be computed and we have a value to put in the corner.</p>
+<figure><img loading="lazy" src="../assets/012-same.svg" alt="Same convolution" /></figure>
+<p>We lose half a kernel on each side, so we pad by half a kernel on each side, leaving out the shared centre pixel:</p>
+<p><span class="katex-src">\[P = \frac{M - 1}{2}\]</span></p>
+<p>Substituting this into the rule:</p>
+<p><span class="katex-src">\[\text{output} = \left(N + 2 \cdot \frac{M-1}{2}\right) - M + 1 = N\]</span></p>
+<p>For a 3 × 3 kernel, add 1 row or column on each side. For 5 × 5, add 2.</p>
+<blockquote class="box warning">
+<p><strong>Correction to the slide.</strong> The slide ends this equation with &quot;= M&quot;, and the instructor reads it the same way. The result is <strong>N</strong>, the original input size. (The formula also assumes an odd kernel size, which is the normal choice.)</p>
+</blockquote>
+<p><strong>When do we need it?</strong> When we do not want the feature map to shrink. Usually we <em>do</em> want it to shrink, as explained below. In some special cases, such as semantic segmentation in Part 3, we keep the size for a while before reducing it.</p>
+<blockquote>
+<p><strong>Course versus wider practice.</strong> The lecture says valid is the usual choice and same is for special cases, while one of its slides calls SAME &quot;the most widely used type&quot;. Both appear in practice. Many well-known architectures (VGG, ResNet) use <em>same</em> convolutions and leave all the downsampling to pooling or strides. In Keras the default is <code>padding='valid'</code>.</p>
+</blockquote>
+
+
+<h2 id="5-normal-full-convolution">5. NORMAL (full) convolution<a class="headerlink" href="#5-normal-full-convolution" title="Permanent link">&para;</a></h2>
+<p>This is the <strong>original</strong> convolution from signal processing, and it makes the output <strong>bigger</strong>, not smaller. Look at it in 1D, with a box-shaped kernel sliding towards a box-shaped signal:</p>
+<ol>
+<li>No overlap yet: the output is 0.</li>
+<li>The first very small overlap: the output starts to grow.</li>
+<li>It keeps growing until the kernel is entirely inside the signal: the <strong>maximum</strong> output.</li>
+<li>While the kernel stays inside, the output stays constant.</li>
+<li>When the kernel starts to leave, the output falls, and it reaches 0 once they are completely apart.</li>
+</ol>
+<figure><img loading="lazy" src="../assets/012-full.svg" alt="Full convolution" /></figure>
+<p><span class="katex-src">\[\text{output} = N + M - 1\]</span></p>
+<p>To compute it, we need zeros around the signal, because the first multiplication has only <strong>one</strong> pixel of overlap.</p>
+<blockquote class="box warning">
+<p><strong>Correction to the slide.</strong> The slide says to pad by the whole kernel, <span class="katex-src">\(P = M\)</span>, and still arrives at <span class="katex-src">\(N + M - 1\)</span>. Substituting <span class="katex-src">\(P = M\)</span> gives <span class="katex-src">\(N + 2M - M + 1 = N + M + 1\)</span>. The padding that yields <span class="katex-src">\(N + M - 1\)</span> is <span class="katex-src">\(P = M - 1\)</span>: exactly one pixel of overlap at the start and at the end. Padding by <span class="katex-src">\(M\)</span> would only add one extra zero on each side.</p>
+</blockquote>
+<p>In computer vision we practically never use this. It is explained to show the connection with digital signal processing, and Keras does not offer it for <code>Conv2D</code>.</p>
+
+
+<h3 id="the-three-types-side-by-side">The three types side by side<a class="headerlink" href="#the-three-types-side-by-side" title="Permanent link">&para;</a></h3>
+<div class="md-typeset__scrollwrap"><div class="md-typeset__table"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>First multiplication happens at</th>
+<th>Padding <span class="katex-src">\(P\)</span></th>
+<th>Output size</th>
+<th>5 × 5 input, 3 × 3 kernel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>VALID</strong></td>
+<td>full overlap</td>
+<td><span class="katex-src">\(0\)</span></td>
+<td><span class="katex-src">\(N - M + 1\)</span></td>
+<td>3 × 3</td>
+</tr>
+<tr>
+<td><strong>SAME</strong></td>
+<td>half overlap</td>
+<td><span class="katex-src">\((M-1)/2\)</span></td>
+<td><span class="katex-src">\(N\)</span></td>
+<td>5 × 5</td>
+</tr>
+<tr>
+<td><strong>NORMAL / full</strong></td>
+<td>one pixel of overlap</td>
+<td><span class="katex-src">\(M - 1\)</span></td>
+<td><span class="katex-src">\(N + M - 1\)</span></td>
+<td>7 × 7</td>
+</tr>
+</tbody>
+</table></div></div>
+
+
+<h3 id="back-to-the-keras-mnist-model">Back to the Keras MNIST model<a class="headerlink" href="#back-to-the-keras-mnist-model" title="Permanent link">&para;</a></h3>
+<p>Now the shapes make sense. <span class="katex-src">\(N = 28\)</span> and <span class="katex-src">\(M = 3\)</span>, so <span class="katex-src">\(28 - 3 + 1 = 26\)</span>. In the same way 13 becomes 11, and 5 becomes 3.</p>
+<p>So a valid convolution always trims the feature map a little. But <strong>only a little</strong>: the input may be 1000 pixels wide and the kernel 5, so it removes a tiny part.</p>
+
+
+<h2 id="6-why-we-want-the-feature-map-to-shrink">6. Why we want the feature map to shrink<a class="headerlink" href="#6-why-we-want-the-feature-map-to-shrink" title="Permanent link">&para;</a></h2>
+<p><strong>Reason 1: the cost of the dense layer.</strong> The last feature map before the dense layer carries all the features. If it stays large, say 26 × 26 × 32, then flattening gives</p>
+<p><span class="katex-src">\[26 \times 26 \times 32 = 21{,}632 \text{ values}\]</span></p>
+<p>and a dense layer with 512 outputs would need more than <strong>11 million</strong> parameters. As we saw, the first dense layer after flatten is the most expensive in the network, so we want to finish the conv block with the smallest feature map we can.</p>
+<p><strong>Reason 2: understanding the input better.</strong> Shrinking helps the network learn a <em>spatial hierarchy</em> of features. This is the encoder design pattern, in the <a href="../013-convnet-efficiency/">next lecture</a>.</p>
+<p>We cannot leave this to valid convolution, because its effect is too small. We need more <strong>aggressive</strong> methods, called <strong>downsampling</strong>.</p>
+
+
+<h2 id="7-downsampling-with-max-pooling">7. Downsampling with max pooling<a class="headerlink" href="#7-downsampling-with-max-pooling" title="Permanent link">&para;</a></h2>
+<p>Max pooling divides each dimension by 2 straight away. For a 26 × 26 input, take every 2 × 2 and keep one value, the maximum. The output is 13 × 13.</p>
+<figure><img loading="lazy" src="../assets/012-maxpool.svg" alt="Max pooling" /></figure>
+<p>It is <strong>not learnable</strong>, and it is equivalent to <strong>zooming out</strong> of the feature map.</p>
+
+
+<h3 id="do-we-lose-information">Do we lose information?<a class="headerlink" href="#do-we-lose-information" title="Permanent link">&para;</a></h3>
+<p>Usually very little. Neighbouring pixels tend to have similar intensities. Imagine looking at a patch of sky: it is all blue, so you do not need every pixel, and even a window larger than 2 × 2 would be fine.</p>
+<p>You may lose a little at an <strong>edge</strong>, where the intensity changes abruptly. But we are sliding: one window takes the value before the edge and the next window takes the value after it. At most you get slight pixelation, as with any zoomed-out picture. In return the size drops, and we start to see the <strong>whole picture</strong>.</p>
+
+
+<h3 id="why-zooming-out-is-what-we-want">Why zooming out is what we want<a class="headerlink" href="#why-zooming-out-is-what-we-want" title="Permanent link">&para;</a></h3>
+<p>At first we want many local details from the image: edges and so on. The convolution block does that. Once it has, we want to collect those details and look at the bigger picture. The dense layer at the end looks at the whole image, so it is better to zoom out with each step before we get there.</p>
+<p>That is why max pooling comes right after a convolution: <em>I have the local features, now let me look at a bigger picture.</em> The deeper we go, the bigger the picture and the more abstract the features.</p>
+
+
+<h3 id="what-happens-if-we-remove-max-pooling">What happens if we remove max pooling?<a class="headerlink" href="#what-happens-if-we-remove-max-pooling" title="Permanent link">&para;</a></h3>
+<p>The slides try it:</p>
+<div class="highlight"><pre><code><span class="n">model_no_max_pool</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">Sequential</span><span class="p">()</span>
+<span class="n">model_no_max_pool</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">layers</span><span class="o">.</span><span class="n">Conv2D</span><span class="p">(</span><span class="mi">32</span><span class="p">,</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">activation</span><span class="o">=</span><span class="s1">&#39;relu&#39;</span><span class="p">,</span> <span class="n">input_shape</span><span class="o">=</span><span class="p">(</span><span class="mi">28</span><span class="p">,</span> <span class="mi">28</span><span class="p">,</span> <span class="mi">1</span><span class="p">)))</span>
+<span class="n">model_no_max_pool</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">layers</span><span class="o">.</span><span class="n">Conv2D</span><span class="p">(</span><span class="mi">64</span><span class="p">,</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">activation</span><span class="o">=</span><span class="s1">&#39;relu&#39;</span><span class="p">))</span>
+<span class="n">model_no_max_pool</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">layers</span><span class="o">.</span><span class="n">Conv2D</span><span class="p">(</span><span class="mi">64</span><span class="p">,</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">activation</span><span class="o">=</span><span class="s1">&#39;relu&#39;</span><span class="p">))</span>
+<span class="c1"># shapes: 26×26×32 → 24×24×64 → 22×22×64</span>
+</code></pre></div>
+<p>Two things are wrong with it:</p>
+<ol>
+<li><strong>It does not help learn a spatial hierarchy.</strong> A 3 × 3 window in the third layer only contains information from a <strong>7 × 7</strong> window of the input. Try to recognise a digit through a 7 × 7 pixel window! The features from the last conv layer should contain information about the whole input.</li>
+<li><strong>The final feature map is huge:</strong> <span class="katex-src">\(22 \times 22 \times 64 = 30{,}976\)</span> values per sample. A dense layer of size 512 on top would have <strong>15.8 million parameters</strong>. That is far too large for such a small model and would cause intense overfitting.</li>
+</ol>
+<figure><img loading="lazy" src="../assets/012-receptive-field.svg" alt="Receptive field" /></figure>
+<blockquote class="box tip">
+<p><strong>Added detail.</strong> The 18 × 18 value for the pooled network is not on the slides. It is the receptive field computed for the model in lecture 011.</p>
+</blockquote>
+
+
+<h3 id="other-kinds-of-pooling">Other kinds of pooling<a class="headerlink" href="#other-kinds-of-pooling" title="Permanent link">&para;</a></h3>
+<p><em>Average pooling</em> takes the mean of each patch; <em>min pooling</em> exists but is uncommon. Max pooling tends to work better than these alternatives. As the slides put it, pooling is conceptually like a convolution, except that the patch is transformed by a fixed <code>max</code> operation instead of a learned linear one. Another difference is that pooling normally uses 2 × 2 windows with <strong>stride 2</strong>, while convolution uses 3 × 3 with stride 1.</p>
+
+
+<h2 id="8-downsampling-with-strides">8. Downsampling with strides<a class="headerlink" href="#8-downsampling-with-strides" title="Permanent link">&para;</a></h2>
+<p>So far, after each convolution we moved the filter by <strong>one</strong> pixel. It does not have to be one. The next step can be a jump of <strong>two</strong> pixels: first position, jump two to the right, then jump two down, and so on. Fewer operations are carried out, so the output is smaller.</p>
+<figure><img loading="lazy" src="../assets/012-stride.svg" alt="Stride" /></figure>
+<p>The most common stride is 2, which roughly halves the size. In terms of <em>size</em> it is equivalent to max pooling, but it is a different operation.</p>
+<p>The general formula, with padding <span class="katex-src">\(P\)</span> and stride <span class="katex-src">\(S\)</span>:</p>
+<p><span class="katex-src">\[\text{output} = \left\lfloor \frac{N - M + 2P}{S} \right\rfloor + 1\]</span></p>
+<p>Check: with <span class="katex-src">\(S = 1\)</span> and <span class="katex-src">\(P = (M-1)/2\)</span> you get <span class="katex-src">\(N\)</span>, the same convolution.</p>
+<blockquote class="box warning">
+<p><strong>Correction to the slide.</strong> For the VALID case with stride the slide writes <span class="katex-src">\((N - M + 1)/S\)</span>. For the 5 × 5 example with stride 2 that gives 1.5, while the correct answer is 2. Use the general formula with <span class="katex-src">\(P = 0\)</span>.</p>
+<p>The slide also says SAME is &quot;invalid&quot; with strides, in the sense that the output cannot equal the input size. Keras does accept <code>padding='same'</code> with <code>strides=2</code>. It then means &quot;pad so that the output is <span class="katex-src">\(\lceil N / S \rceil\)</span>&quot;, which is half the size.</p>
+</blockquote>
+<p>The course notes that strided convolutions are not used very often. For simple classifiers like this one, max pooling is the usual choice, although several modern architectures do downsample with strides.</p>
+
+
+<h2 id="key-takeaways">Key takeaways<a class="headerlink" href="#key-takeaways" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Valid shrinks by <span class="katex-src">\(M - 1\)</span>, same keeps the size, full grows by <span class="katex-src">\(M - 1\)</span>.</li>
+<li>The border effect alone is too small, so we downsample on purpose with pooling or strides.</li>
+<li>Downsampling makes the dense layer affordable <strong>and</strong> lets deeper layers see more of the image.</li>
+<li>General size formula: <span class="katex-src">\(\lfloor (N - M + 2P)/S \rfloor + 1\)</span>.</li>
+</ul>
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../011-vanilla-convnet-image-classification-example/" class="md-footer__link md-footer__link--prev" aria-label="Previous: 011 · Vanilla ConvNet: an image classification example">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                011 · Vanilla ConvNet: an image classification example
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../013-convnet-efficiency/" class="md-footer__link md-footer__link--next" aria-label="Next: 013 · ConvNet efficiency">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                013 · ConvNet efficiency
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Unofficial study notes. The courses belong to their instructors.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.prune", "navigation.tracking", "toc.follow", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../static/katex/katex.min.js"></script>
+      
+        <script src="../../../static/site.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 544" width="960" height="544" role="img" aria-labelledby="t d">
+<title id="t">The table is found, but too far down</title><desc id="d">Ranking of the chunks for a question about the invoice number.</desc>
+<defs></defs>
+<rect width="960" height="544" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The table is found, but too far down</text>
+<rect x="40" y="66" width="880" height="42" rx="8" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="480" y="92.775" font-size="16.5" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">What is the invoice number?</text>
+<rect x="40" y="122" width="880" height="38" rx="8" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<text xml:space="preserve" x="58" y="147" font-size="16" fill="#a3aec8" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1</text>
+<text xml:space="preserve" x="90" y="147" font-size="15.5" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Invoice Number</text>
+<text xml:space="preserve" x="900" y="147" font-size="15.5" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.63</text>
+<rect x="40" y="168" width="880" height="38" rx="8" fill="#1b2438" stroke="#7fd073" stroke-width="2.5" opacity="1" ></rect>
+<text xml:space="preserve" x="58" y="193" font-size="16" fill="#a3aec8" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">2</text>
+<text xml:space="preserve" x="90" y="193" font-size="15.5" fill="#7fd073" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">the whole table, with the number 34278587</text>
+<text xml:space="preserve" x="900" y="193" font-size="15.5" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.37</text>
+<rect x="40" y="214" width="880" height="38" rx="8" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<text xml:space="preserve" x="58" y="239" font-size="16" fill="#a3aec8" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">3</text>
+<text xml:space="preserve" x="90" y="239" font-size="15.5" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Invoice Date</text>
+<text xml:space="preserve" x="900" y="239" font-size="15.5" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.32</text>
+<rect x="40" y="260" width="880" height="38" rx="8" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<text xml:space="preserve" x="58" y="285" font-size="16" fill="#a3aec8" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">4</text>
+<text xml:space="preserve" x="90" y="285" font-size="15.5" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Invoice For: Microsoft</text>
+<text xml:space="preserve" x="900" y="285" font-size="15.5" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.26</text>
+<rect x="40" y="306" width="880" height="38" rx="8" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<text xml:space="preserve" x="58" y="331" font-size="16" fill="#a3aec8" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">5</text>
+<text xml:space="preserve" x="90" y="331" font-size="15.5" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Invoice Due Date</text>
+<text xml:space="preserve" x="900" y="331" font-size="15.5" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.26</text>
+<rect x="40" y="352" width="880" height="38" rx="8" fill="#1b2438" stroke="#3d4963" stroke-width="1.5" opacity="1" ></rect>
+<text xml:space="preserve" x="58" y="377" font-size="16" fill="#a3aec8" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">6</text>
+<text xml:space="preserve" x="90" y="377" font-size="15.5" fill="#e8ecf6" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Contoso</text>
+<text xml:space="preserve" x="900" y="377" font-size="15.5" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.00</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;0" calcMode="discrete" dur="19.2s" repeatCount="indefinite"/><line x1="30.0" y1="164.0" x2="930.0" y2="164.0" stroke="#f27a74" stroke-width="4" stroke-dasharray=""/><text xml:space="preserve" x="480" y="422" font-size="16" fill="#f27a74" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">k = 1: the table is not retrieved. &quot;I do not have this information.&quot;</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="19.2s" repeatCount="indefinite"/><line x1="30.0" y1="210.0" x2="930.0" y2="210.0" stroke="#7fd073" stroke-width="4" stroke-dasharray=""/><text xml:space="preserve" x="480" y="422" font-size="16" fill="#7fd073" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">k = 2: the table is retrieved. &quot;The invoice number is 34278587.&quot;</text></g>
+<rect x="20" y="440" width="920" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0" calcMode="discrete" dur="19.2s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="468" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">We expect the table in first place</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0" calcMode="discrete" dur="19.2s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="468" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">But the header cell alone is more similar to the question</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0" calcMode="discrete" dur="19.2s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="468" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">A small k cuts the table off</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1" calcMode="discrete" dur="19.2s" repeatCount="indefinite"/><text xml:space="preserve" x="480" y="468" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">One more chunk, and the answer is there</text></g>
+<text xml:space="preserve" x="40" y="520" font-size="13" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Scores: cosine of the word counts, calculated for this figure. In the course the table came fifth.</text>
+</svg>

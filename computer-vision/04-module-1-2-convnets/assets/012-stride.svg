@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="860" height="410" role="img" aria-labelledby="t d">
+<title id="t">Stride 2: jump two pixels, get a smaller output</title><desc id="d">A 3x3 kernel with stride 2 on a 5x5 input stops at only four places.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="860" height="410" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Stride 2: jump two pixels, get a smaller output</text>
+<rect x="50" y="90" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="90" y="90" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="130" y="90" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="170" y="90" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="210" y="90" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="50" y="130" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="90" y="130" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="130" y="130" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="170" y="130" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="210" y="130" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="50" y="170" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="90" y="170" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="130" y="170" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="170" y="170" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="210" y="170" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="50" y="210" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="90" y="210" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="130" y="210" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="170" y="210" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="210" y="210" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="50" y="250" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="90" y="250" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="130" y="250" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="170" y="250" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="210" y="250" width="40" height="40" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="150" y="78" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">input 5×5</text>
+<g opacity="1"><circle cx="110.0" cy="150.0" r="13" fill="#12a58c"/><text xml:space="preserve" x="110" y="155" font-size="14" fill="#fff" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;1;1" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><circle cx="190.0" cy="150.0" r="13" fill="#12a58c"/><text xml:space="preserve" x="190" y="155" font-size="14" fill="#fff" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">2</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;1" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><circle cx="110.0" cy="230.0" r="13" fill="#12a58c"/><text xml:space="preserve" x="110" y="235" font-size="14" fill="#fff" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">3</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;1" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><circle cx="190.0" cy="230.0" r="13" fill="#12a58c"/><text xml:space="preserve" x="190" y="235" font-size="14" fill="#fff" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">4</text></g>
+<rect width="120" height="120" x="50" y="90" fill="#e8871e" fill-opacity=".18" stroke="#f6a54c" stroke-width="3.5" rx="3"><animate attributeName="x" values="50;50;130;130;50;50;130;130;130;130;50" keyTimes="0.0000;0.1400;0.2000;0.3400;0.4000;0.5400;0.6000;0.7400;0.8000;0.9400;1.0000" dur="16.5s" repeatCount="indefinite"/><animate attributeName="y" values="90;90;90;90;170;170;170;170;170;170;90" keyTimes="0.0000;0.1400;0.2000;0.3400;0.4000;0.5400;0.6000;0.7400;0.8000;0.9400;1.0000" dur="16.5s" repeatCount="indefinite"/></rect>
+<line x1="290" y1="190" x2="370" y2="190" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<rect x="400" y="140" width="50" height="50" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="450" y="140" width="50" height="50" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="400" y="190" width="50" height="50" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="450" y="190" width="50" height="50" rx="0" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<text xml:space="preserve" x="450" y="128" font-size="14" fill="#a3aec8" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">output 2×2</text>
+<g opacity="1"><rect x="400" y="140" width="50" height="50" rx="0" fill="#1e5247" stroke="#3d4963" stroke-width="1" opacity="1" ></rect><text xml:space="preserve" x="425" y="172" font-size="17" fill="#35d0b4" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">1</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;1;1" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><rect x="450" y="140" width="50" height="50" rx="0" fill="#1e5247" stroke="#3d4963" stroke-width="1" opacity="1" ></rect><text xml:space="preserve" x="475" y="172" font-size="17" fill="#35d0b4" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">2</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;1" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><rect x="400" y="190" width="50" height="50" rx="0" fill="#1e5247" stroke="#3d4963" stroke-width="1" opacity="1" ></rect><text xml:space="preserve" x="425" y="222" font-size="17" fill="#35d0b4" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">3</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;1" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><rect x="450" y="190" width="50" height="50" rx="0" fill="#1e5247" stroke="#3d4963" stroke-width="1" opacity="1" ></rect><text xml:space="preserve" x="475" y="222" font-size="17" fill="#35d0b4" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">4</text></g>
+<text xml:space="preserve" x="560" y="140" font-size="17" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">out = ⌊(N − M + 2P) / S⌋ + 1</text>
+<text xml:space="preserve" x="560" y="172" font-size="15" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">S = 1:  (5 − 3)/1 + 1 = 3</text>
+<text xml:space="preserve" x="560" y="196" font-size="15" fill="#35d0b4" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">S = 2:  (5 − 3)/2 + 1 = 2</text>
+<text xml:space="preserve" x="560" y="232" font-size="13" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">⌊ ⌋ means round down</text>
+<rect x="20" y="340" width="820" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0;0" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="368" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Position 1: multiply and sum as usual</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0;0" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="368" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Jump 2 pixels to the right instead of 1</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="368" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Back to the left, 2 pixels down</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;0" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="368" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Position 4: finished</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1" calcMode="discrete" dur="16.5s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="368" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Fewer stops → fewer outputs: stride 2 roughly halves each side</text></g>
+</svg>

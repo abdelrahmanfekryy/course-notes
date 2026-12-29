@@ -1,0 +1,9 @@
+:root{--md-text-font:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;--md-code-font:"JetBrains Mono","SF Mono",Consolas,"Noto Sans Mono",monospace}
+.md-typeset figure{margin:1.2em 0;max-width:100%;width:100%} .md-typeset figure img,.md-typeset p>img{border-radius:.3rem;width:100%;height:auto;display:block}
+.md-typeset figure+p>em:only-child{display:block;margin-top:-.6em;font-size:.72rem;color:var(--md-default-fg-color--light)}
+.md-typeset blockquote.box{color:inherit;border-left:.2rem solid var(--b,#448aff);background:color-mix(in srgb,var(--b,#448aff) 9%,transparent);padding:.1em 1em;border-radius:0 .2rem .2rem 0}
+.box.warning{--b:#ff9100}.box.note{--b:#448aff}.box.tip{--b:#00bfa5}.box.info{--b:#ab7df8}.box.success{--b:#00c853}.box.question{--b:#90a4ae} .box>p:first-child>strong:first-child{color:var(--b)}
+.md-typeset pre[style]{position:relative;font-size:.68rem;margin:1em 0} .md-typeset pre[style] code{padding:0;font-size:inherit}
+.md-typeset pre[style] .copy{position:absolute;top:.5em;right:.5em;opacity:0;transition:opacity .2s;color:#cdcfd2;font:inherit;cursor:pointer;background:#2b313b;border-radius:.2rem;padding:.1em .6em}.md-typeset pre[style]:hover .copy,.copy:focus{opacity:1}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:.3em 0} .md-typeset .grid.cards>ul>li small{color:var(--md-default-fg-color--light)}
+.md-nav__link{overflow-wrap:anywhere}

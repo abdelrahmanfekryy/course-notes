@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" role="img" aria-labelledby="t d">
+<title id="t">Automation risk by type of job</title><desc id="d">OECD figures as read from the slide chart, from 64 percent for food preparation to 28 percent for teaching.</desc>
+<defs></defs>
+<rect width="860" height="560" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Automation risk by type of job</text>
+<text xml:space="preserve" x="230" y="73" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Food preparation</text>
+<rect x="240" y="58" width="448" height="19" rx="3" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="696" y="73" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">64%</text>
+<text xml:space="preserve" x="230" y="99" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Construction</text>
+<rect x="240" y="84" width="413" height="19" rx="3" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="661" y="99" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">59%</text>
+<text xml:space="preserve" x="230" y="125" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Cleaning</text>
+<rect x="240" y="110" width="413" height="19" rx="3" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="661" y="125" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">59%</text>
+<text xml:space="preserve" x="230" y="151" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Driving</text>
+<rect x="240" y="136" width="406" height="19" rx="3" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="654" y="151" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">58%</text>
+<text xml:space="preserve" x="230" y="177" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Agricultural labour</text>
+<rect x="240" y="162" width="399" height="19" rx="3" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="647" y="177" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">57%</text>
+<text xml:space="preserve" x="230" y="203" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Garment manufacturing</text>
+<rect x="240" y="188" width="392" height="19" rx="3" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="640" y="203" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">56%</text>
+<text xml:space="preserve" x="230" y="229" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Personal service</text>
+<rect x="240" y="214" width="378" height="19" rx="3" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="626" y="229" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">54%</text>
+<text xml:space="preserve" x="230" y="255" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Sales</text>
+<rect x="240" y="240" width="364" height="19" rx="3" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="612" y="255" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">52%</text>
+<text xml:space="preserve" x="230" y="281" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Customer service</text>
+<rect x="240" y="266" width="343" height="19" rx="3" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="591" y="281" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">49%</text>
+<text xml:space="preserve" x="230" y="307" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Business administration</text>
+<rect x="240" y="292" width="301" height="19" rx="3" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="549" y="307" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">43%</text>
+<text xml:space="preserve" x="230" y="333" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Information technology</text>
+<rect x="240" y="318" width="287" height="19" rx="3" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="535" y="333" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">41%</text>
+<text xml:space="preserve" x="230" y="359" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Science &amp; engineering</text>
+<rect x="240" y="344" width="287" height="19" rx="3" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="535" y="359" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">41%</text>
+<text xml:space="preserve" x="230" y="385" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Healthcare</text>
+<rect x="240" y="370" width="245" height="19" rx="3" fill="#12a58c" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="493" y="385" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">35%</text>
+<text xml:space="preserve" x="230" y="411" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Hospitality &amp; retail mgmt</text>
+<rect x="240" y="396" width="238" height="19" rx="3" fill="#12a58c" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="486" y="411" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">34%</text>
+<text xml:space="preserve" x="230" y="437" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Upper management &amp; politics</text>
+<rect x="240" y="422" width="210" height="19" rx="3" fill="#12a58c" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="458" y="437" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">30%</text>
+<text xml:space="preserve" x="230" y="463" font-size="13" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Teaching</text>
+<rect x="240" y="448" width="196" height="19" rx="3" fill="#12a58c" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="444" y="463" font-size="13" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">28%</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><rect x="50" y="54" width="700" height="208" rx="6" fill="none" stroke="#f27a74" stroke-width="2.5" opacity="1" ></rect></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><rect x="50" y="366" width="700" height="104" rx="6" fill="none" stroke="#7fd073" stroke-width="2.5" opacity="1" ></rect></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><rect x="592" y="316" width="248" height="120" rx="10" fill="#1b2438" stroke="#b596f2" stroke-width="2" opacity="1" ></rect><text xml:space="preserve" x="716" y="344" font-size="13" fill="#a3aec8" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">by 2030 (estimates)</text><text xml:space="preserve" x="716" y="374" font-size="14.5" fill="#f27a74" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">displaced: 400–800 million</text><text xml:space="preserve" x="716" y="404" font-size="14.5" fill="#7fd073" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">created: 555–890 million</text></g>
+<rect x="20" y="494" width="820" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="522" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Highest risk: simple, repetitive, physical tasks</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="522" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Lowest risk: work built on people, judgement and experience</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="15.3s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="522" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">More jobs are expected to be created than lost, but they are different jobs</text></g>
+</svg>

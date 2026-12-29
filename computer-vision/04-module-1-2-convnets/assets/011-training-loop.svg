@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" aria-labelledby="t d">
+<title id="t">The four ingredients of a supervised Keras program</title><desc id="d">Data, model, loss and optimizer connected in a training loop.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker><marker id="ae8871e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f6a54c"/></marker></defs>
+<rect width="860" height="440" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The four ingredients of a supervised Keras program</text>
+<rect x="60" y="90" width="150" height="46" rx="8" fill="#5b6785" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="135" y="117.9" font-size="14" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Input X</text>
+<rect x="60" y="190" width="150" height="56" rx="8" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="135" y="216" font-size="14" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Model</text>
+<text xml:space="preserve" x="135" y="234" font-size="12" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">conv + dense layers</text>
+<rect x="60" y="300" width="150" height="46" rx="8" fill="#7d55c7" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="135" y="327.9" font-size="14" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Predictions Y&#x27;</text>
+<rect x="330" y="300" width="170" height="46" rx="8" fill="#d6403a" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="415" y="327.9" font-size="14" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Loss function</text>
+<rect x="610" y="300" width="180" height="46" rx="8" fill="#12a58c" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="700" y="327.9" font-size="14" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">True targets Y</text>
+<rect x="330" y="190" width="170" height="56" rx="8" fill="#e8871e" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="415" y="216" font-size="14" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Optimizer</text>
+<text xml:space="preserve" x="415" y="234" font-size="12" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">rmsprop</text>
+<line x1="135" y1="137" x2="135" y2="188" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="135" y1="247" x2="135" y2="298" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="211" y1="323" x2="328" y2="323" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="609" y1="323" x2="502" y2="323" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="415" y1="299" x2="415" y2="248" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/>
+<line x1="329" y1="218" x2="212" y2="218" stroke="#f6a54c" stroke-width="2" stroke-dasharray="" marker-end="url(#ae8871e)"/>
+<text xml:space="preserve" x="270" y="208" font-size="12.5" fill="#f6a54c" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">update weights</text>
+<text xml:space="preserve" x="425" y="278" font-size="12.5" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">loss score</text>
+<text xml:space="preserve" x="610" y="200" font-size="14" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Only the model box changed:</text>
+<text xml:space="preserve" x="610" y="222" font-size="14" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">dense layers → conv layers.</text>
+<text xml:space="preserve" x="610" y="242" font-size="14" fill="#a3aec8" text-anchor="start" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Loss, optimizer and targets stay.</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><rect x="55" y="85" width="160" height="56" rx="11" fill="none" stroke="#e8ecf6" stroke-width="3" opacity="1" ></rect></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><rect x="55" y="185" width="160" height="66" rx="11" fill="none" stroke="#e8ecf6" stroke-width="3" opacity="1" ></rect></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><rect x="55" y="295" width="160" height="56" rx="11" fill="none" stroke="#e8ecf6" stroke-width="3" opacity="1" ></rect></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><rect x="325" y="295" width="180" height="56" rx="11" fill="none" stroke="#e8ecf6" stroke-width="3" opacity="1" ></rect></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><rect x="325" y="185" width="180" height="66" rx="11" fill="none" stroke="#e8ecf6" stroke-width="3" opacity="1" ></rect></g>
+<rect x="20" y="376" width="820" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="404" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">A batch of 64 images, shape (64, 28, 28, 1)</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0;0;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="404" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The ConvNet maps the images to class scores</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="404" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Softmax: 10 probabilities per image</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;1;0;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="404" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">categorical_crossentropy compares them with the one-hot labels</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1;0" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="404" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The optimizer moves every trainable weight to reduce the loss</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;0;0;0;1" calcMode="discrete" dur="21.6s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="404" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Repeat for every batch, 5 epochs: 99.2% training accuracy, 99.3% on the test set</text></g>
+</svg>

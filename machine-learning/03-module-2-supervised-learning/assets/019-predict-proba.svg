@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380" role="img" aria-labelledby="t d">
+<title id="t">predict or predict_proba?</title><desc id="d">Probabilities from the slide for a flower with petal length 5 and width 2.</desc>
+<defs><marker id="a5b6785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a3aec8"/></marker></defs>
+<rect width="860" height="380" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">predict or predict_proba?</text>
+<text xml:space="preserve" x="150" y="112" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">setosa</text>
+<rect x="162" y="92" width="300" height="30" rx="4" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="162" y="92" width="1.5" height="30" rx="4" fill="#F5C542" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="474" y="113" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.0000</text>
+<text xml:space="preserve" x="150" y="162" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">versicolor</text>
+<rect x="162" y="142" width="300" height="30" rx="4" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="162" y="142" width="17.25" height="30" rx="4" fill="#3b6fd4" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="474" y="163" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.0575</text>
+<text xml:space="preserve" x="150" y="212" font-size="15" fill="#e8ecf6" text-anchor="end" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">virginica</text>
+<rect x="162" y="192" width="300" height="30" rx="4" fill="#1b2438" stroke="#3d4963" stroke-width="1" opacity="1" ></rect>
+<rect x="162" y="192" width="282.75" height="30" rx="4" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect>
+<text xml:space="preserve" x="474" y="213" font-size="15" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">0.9425</text>
+<text xml:space="preserve" x="312" y="264" font-size="15" fill="#b596f2" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">predict_proba([[5, 2]])</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="10.8s" repeatCount="indefinite"/><line x1="560" y1="158" x2="620" y2="158" stroke="#a3aec8" stroke-width="2" stroke-dasharray="" marker-end="url(#a5b6785)"/><rect x="630" y="130" width="190" height="56" rx="8" fill="#4a9e3f" stroke="none" stroke-width="0" opacity="1" ></rect><text xml:space="preserve" x="725" y="156" font-size="18" fill="#fff" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">class 2</text><text xml:space="preserve" x="725" y="174" font-size="16" fill="#fff" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">virginica</text><text xml:space="preserve" x="725" y="216" font-size="15" fill="#b596f2" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">predict([[5, 2]])</text></g>
+<rect x="20" y="300" width="820" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="10.8s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="328" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">All class probabilities. You decide what to do with them</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="10.8s" repeatCount="indefinite"/><text xml:space="preserve" x="430" y="328" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">The final answer: argmax already applied (or the 0.5 threshold with two classes)</text></g>
+</svg>

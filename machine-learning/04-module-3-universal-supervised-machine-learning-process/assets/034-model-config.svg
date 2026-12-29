@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-labelledby="t d">
+<title id="t">What is a model configuration?</title><desc id="d">Model type, hyperparameters and data pipeline together form one candidate.</desc>
+<defs></defs>
+<rect width="920" height="420" rx="12" fill="#0f1626"/>
+<text xml:space="preserve" x="24" y="34" font-size="20" fill="#e8ecf6" text-anchor="start" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">What is a model configuration?</text>
+<rect x="40" y="72" width="260" height="130" rx="10" fill="#1b2438" stroke="#7aa5f5" stroke-width="2" opacity="1" ></rect>
+<text xml:space="preserve" x="170" y="98" font-size="16" fill="#7aa5f5" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">model type</text>
+<text xml:space="preserve" x="170" y="122" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">logistic regression</text>
+<text xml:space="preserve" x="170" y="142" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">SVM</text>
+<text xml:space="preserve" x="170" y="162" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">k-nearest neighbours</text>
+<text xml:space="preserve" x="170" y="182" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">neural network</text>
+<rect x="330" y="72" width="260" height="130" rx="10" fill="#1b2438" stroke="#f6a54c" stroke-width="2" opacity="1" ></rect>
+<text xml:space="preserve" x="460" y="98" font-size="16" fill="#f6a54c" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">hyperparameters</text>
+<text xml:space="preserve" x="460" y="122" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">number of layers</text>
+<text xml:space="preserve" x="460" y="142" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">learning rate, optimizer</text>
+<text xml:space="preserve" x="460" y="162" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">kernel, C, γ</text>
+<text xml:space="preserve" x="460" y="182" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">…</text>
+<rect x="620" y="72" width="260" height="130" rx="10" fill="#1b2438" stroke="#35d0b4" stroke-width="2" opacity="1" ></rect>
+<text xml:space="preserve" x="750" y="98" font-size="16" fill="#35d0b4" text-anchor="middle" font-weight="700" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">data pipeline</text>
+<text xml:space="preserve" x="750" y="122" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">which features</text>
+<text xml:space="preserve" x="750" y="142" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">new features</text>
+<text xml:space="preserve" x="750" y="162" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">normalize or not</text>
+<text xml:space="preserve" x="750" y="182" font-size="14" fill="#e8ecf6" text-anchor="middle" font-weight="400" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">filter samples</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><rect x="40" y="222" width="840" height="46" rx="8" fill="#182b49" stroke="#7aa5f5" stroke-width="2" opacity="1" ></rect><text xml:space="preserve" x="58" y="251" font-size="15.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">config 1:  neural network  +  2 layers, RMSprop  +  features A</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><rect x="40" y="280" width="840" height="46" rx="8" fill="#4b3319" stroke="#f6a54c" stroke-width="2" opacity="1" ></rect><text xml:space="preserve" x="58" y="309" font-size="15.5" fill="#e8ecf6" text-anchor="start" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">config 2:  SVM  +  RBF kernel, C = 0.1  +  all features, normalized</text></g>
+<rect x="20" y="348" width="880" height="44" rx="8" fill="#182848" stroke="none" stroke-width="0" opacity="1" ></rect>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="460" y="376" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Three groups of decisions</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="460" y="376" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">One choice from each group is one configuration</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1" calcMode="discrete" dur="13.5s" repeatCount="indefinite"/><text xml:space="preserve" x="460" y="376" font-size="15" fill="#e8ecf6" text-anchor="middle" font-weight="600" font-family="'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Change anything and you have another candidate that must be compared</text></g>
+</svg>
